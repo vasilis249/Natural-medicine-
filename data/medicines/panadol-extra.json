@@ -1,0 +1,102 @@
+{
+  "id": "NM-0001",
+  "brand": "Panadol Extra",
+  "dosage_form": "film-coated tablet",
+  "markets": ["GR", "EU", "UK"],
+  "indication": "Mild to moderate pain (headache, migraine, toothache, period pain, muscle pain) and fever",
+  "composition_per_unit": [
+    { "ingredient_id": "paracetamol", "mg": 500 },
+    { "ingredient_id": "caffeine", "mg": 65 }
+  ],
+  "label_dosing": {
+    "dose": "2 tablets (1000 mg paracetamol + 130 mg caffeine)",
+    "interval_h": 4,
+    "max_units_per_24h": 8
+  },
+
+  "natural_formula": {
+    "name": "NM-0001-N (natural counterpart of Panadol Extra)",
+    "status": "pilot - design proposal, not clinically tested as a combination",
+    "per_dose": {
+      "oral_capsules": [
+        {
+          "replaces": "caffeine 65 mg",
+          "mapping_type": "identical_compound",
+          "botanical": "Paullinia cupana (guarana) seed dry extract",
+          "standardisation": "22% caffeine",
+          "amount_mg": 295,
+          "delivers": { "caffeine_mg": 65 },
+          "calculation": "65 mg / 0.22 = 295 mg extract",
+          "equivalence": "exact (same molecule)"
+        },
+        {
+          "replaces": "paracetamol (pain, fever)",
+          "mapping_type": "functional_analog",
+          "botanical": "Salix spp. (willow) bark dry extract",
+          "standardisation": "15% total salicin",
+          "amount_mg": 800,
+          "delivers": { "salicin_mg": 120 },
+          "calculation": "120 mg / 0.15 = 800 mg extract; 2 doses/day = 240 mg salicin (clinical-trial dose)",
+          "equivalence": "partial - slower onset, weaker; not a mg-for-mg replacement"
+        },
+        {
+          "replaces": "paracetamol (headache / migraine component)",
+          "mapping_type": "functional_analog",
+          "botanical": "Zingiber officinale (ginger) rhizome powder",
+          "standardisation": "dried powder (optionally 5% gingerols extract)",
+          "amount_mg": 250,
+          "delivers": {},
+          "calculation": "dose used in the ginger-vs-sumatriptan trial",
+          "equivalence": "partial (migraine-type headache)"
+        }
+      ],
+      "total_oral_mass_mg": 1345,
+      "capsule_plan": "3 x size-0 capsules per dose",
+      "topical_companion": {
+        "replaces": "paracetamol 1000 mg for tension-type headache",
+        "mapping_type": "functional_analog",
+        "botanical": "Mentha x piperita essential oil",
+        "preparation": "10 g peppermint oil + 90% ethanol to 100 g (10% w/w)",
+        "application": "spread across forehead and temples; repeat after 15 and 30 min",
+        "equivalence": "clinical - no significant difference vs 1000 mg paracetamol in RCT"
+      }
+    },
+    "max_doses_per_24h": 2,
+    "max_daily_totals": { "caffeine_mg": 130, "salicin_mg": 240 }
+  },
+
+  "equivalence_summary": {
+    "caffeine": "100% - identical molecule, exact dose",
+    "paracetamol_headache": "good - peppermint oil topical (RCT vs paracetamol 1000 mg)",
+    "paracetamol_general_pain": "moderate - willow bark, slower onset",
+    "paracetamol_fever": "weak - no herb matches paracetamol here"
+  },
+
+  "safety": {
+    "contraindications": [
+      "Under 18 years (willow salicylates: Reye's syndrome risk)",
+      "Pregnancy and breast-feeding",
+      "Allergy to aspirin/salicylates, or aspirin-induced asthma",
+      "Active stomach ulcer, bleeding disorders",
+      "Severe kidney or liver impairment"
+    ],
+    "interactions": [
+      "Anticoagulants/antiplatelets (warfarin, clopidogrel, aspirin): willow + ginger add bleeding risk",
+      "NSAIDs and methotrexate (salicylates)",
+      "Fluvoxamine, ciprofloxacin (raise caffeine)"
+    ],
+    "topical_peppermint": [
+      "Never on the face of infants/young children (menthol can cause breathing problems)",
+      "Keep away from eyes, mucosa, broken skin"
+    ]
+  },
+
+  "references": [
+    { "topic": "peppermint vs paracetamol", "doi": "10.1007/s001150050040", "source": "PubMed PMID 8805113" },
+    { "topic": "willow bark clinical dose", "doi": "10.1016/s0002-9343(00)00442-3", "source": "PubMed PMID 10936472" },
+    { "topic": "salicin pharmacokinetics", "doi": "10.1007/s002280100325", "source": "PubMed PMID 11599656" },
+    { "topic": "ginger vs sumatriptan", "doi": "10.1002/ptr.4996", "source": "PubMed PMID 23657930" },
+    { "topic": "caffeine as analgesic adjuvant", "doi": "10.1002/14651858.CD009281.pub3", "source": "PubMed PMID 25502052" },
+    { "topic": "herbal monographs (willow bark, peppermint oil, ginger)", "source": "EMA/HMPC community herbal monographs - verify current versions" }
+  ]
+}

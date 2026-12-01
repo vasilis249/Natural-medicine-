@@ -1,0 +1,54 @@
+{
+  "id": "paracetamol",
+  "inn": "Paracetamol (acetaminophen)",
+  "iupac": "N-(4-hydroxyphenyl)acetamide",
+  "formula": "C8H9NO2",
+  "molar_mass_g_mol": 151.16,
+  "cas": "103-90-2",
+  "atc": "N02BE01",
+  "pharmacology": {
+    "mechanism": "Central COX inhibition (weak peripheral effect, so little anti-inflammatory action); metabolite AM404 acts on TRPV1/CB1 in the brain; strengthens descending serotonergic pain-blocking pathways",
+    "actions": ["analgesic", "antipyretic"],
+    "not_actions": ["anti-inflammatory (clinically weak)", "antiplatelet"]
+  },
+  "natural_origin": {
+    "mapping_type": "functional_analog",
+    "note": "Paracetamol is fully synthetic. No plant produces it or a precursor at useful levels. Any natural replacement works through a DIFFERENT mechanism, so doses are taken from the herb's own clinical trials and monographs, NOT converted mg-for-mg.",
+    "candidates": [
+      {
+        "plant": "Mentha x piperita (peppermint)",
+        "preparation": "10% essential oil in ethanol, applied to forehead and temples",
+        "route": "topical",
+        "target_action": "tension-type headache",
+        "evidence": "RCT, 41 patients/164 attacks: no significant difference vs 1000 mg paracetamol (Göbel 1996, doi:10.1007/s001150050040)",
+        "evidence_grade": "B",
+        "rank": 1
+      },
+      {
+        "plant": "Salix alba / S. purpurea / S. fragilis (willow)",
+        "part": "bark",
+        "marker": "salicin (C13H18O7, 286.28 g/mol)",
+        "route": "oral",
+        "target_action": "pain, fever (traditional)",
+        "dose_basis": "240 mg salicin/day in 2 doses (Chrubasik 2000, doi:10.1016/s0002-9343(00)00442-3)",
+        "evidence": "Beat placebo for low-back pain; effect builds over ~1 week. 240 mg salicin gives salicylate exposure equal to only ~87 mg aspirin (Schmid 2001, doi:10.1007/s002280100325) - other polyphenols probably add to the effect.",
+        "evidence_grade": "B (pain) / C (fever)",
+        "rank": 2
+      },
+      {
+        "plant": "Zingiber officinale (ginger)",
+        "part": "rhizome powder",
+        "route": "oral",
+        "target_action": "migraine attack, nausea",
+        "evidence": "RCT n=100: ginger powder similar to sumatriptan for acute migraine (Maghbooli 2014, doi:10.1002/ptr.4996)",
+        "evidence_grade": "B (migraine)",
+        "rank": 3
+      }
+    ],
+    "gap": "Fever: no herb has evidence close to paracetamol's antipyretic effect."
+  },
+  "safety": {
+    "adult_max_per_day_mg": 4000,
+    "cautions": ["liver disease", "chronic alcohol use", "low body weight"]
+  }
+}

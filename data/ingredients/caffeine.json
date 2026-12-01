@@ -1,0 +1,59 @@
+{
+  "id": "caffeine",
+  "inn": "Caffeine",
+  "iupac": "1,3,7-trimethylpurine-2,6-dione",
+  "formula": "C8H10N4O2",
+  "molar_mass_g_mol": 194.19,
+  "cas": "58-08-2",
+  "atc": "N06BC01",
+  "pharmacology": {
+    "mechanism": "Non-selective adenosine A1/A2A receptor antagonist; cerebral vasoconstriction; increases absorption and analgesic effect of paracetamol/NSAIDs",
+    "role_in_combinations": "Analgesic adjuvant",
+    "evidence_as_adjuvant": "Cochrane: >=100 mg caffeine added to a standard analgesic gives a small benefit, NNT ~14 (doi:10.1002/14651858.CD009281.pub3)"
+  },
+  "natural_origin": {
+    "mapping_type": "identical_compound",
+    "note": "Natural caffeine and synthetic caffeine are the same molecule. Dose can be matched exactly once the botanical material is standardised (lab assay of caffeine %).",
+    "sources": [
+      {
+        "plant": "Paullinia cupana (guarana)",
+        "part": "seed",
+        "marker": "caffeine",
+        "typical_content_pct": [2.5, 6.0],
+        "standardised_extract_pct": [10, 22],
+        "preferred": true,
+        "reason": "Highest natural caffeine concentration, small dose mass, widely available standardised"
+      },
+      {
+        "plant": "Camellia sinensis (green/black tea)",
+        "part": "leaf",
+        "marker": "caffeine",
+        "typical_content_pct": [2.0, 4.0],
+        "preferred": false,
+        "reason": "Also contains L-theanine (calming) - useful, but bulkier dose"
+      },
+      {
+        "plant": "Coffea arabica / Coffea canephora",
+        "part": "seed (bean)",
+        "marker": "caffeine",
+        "typical_content_pct": [1.0, 2.5],
+        "preferred": false,
+        "reason": "Green coffee extract possible; strong chlorogenic acid load"
+      },
+      {
+        "plant": "Ilex paraguariensis (yerba mate)",
+        "part": "leaf",
+        "marker": "caffeine",
+        "typical_content_pct": [0.7, 1.7],
+        "preferred": false,
+        "reason": "Low concentration"
+      }
+    ]
+  },
+  "safety": {
+    "adult_max_per_day_mg": 400,
+    "pregnancy_max_per_day_mg": 200,
+    "cautions": ["arrhythmia", "uncontrolled hypertension", "anxiety/insomnia", "hyperthyroidism"],
+    "interactions": ["fluvoxamine and ciprofloxacin (raise caffeine levels)", "other stimulants", "lithium"]
+  }
+}
