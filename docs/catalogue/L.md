@@ -25,7 +25,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); high-dose anti
 
 ANTINEOPLASTICS: several originate from plants, but only the pharmaceutical is safe and effective.
 
-Brands: Lantarel (DE), Metex (DE), Methotrexate (GR), Metoject (GB), Otrexup (US), Trexall (US)
+Brands: Lantarel (DE), Metex (DE), Metoject (GB), Otrexup (US), Trexall (US)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); high-dose antioxidant supplements during chemo/radiotherapy; turmeric (interacts with some agents); grapefruit; echinacea; any herb without oncologist approval
 
@@ -753,7 +753,7 @@ Avoid: St John's wort (transplant rejection via low ciclosporin/tacrolimus); ech
 
 IMMUNOSUPPRESSANTS: transplant rejection and autoimmune flares if replaced.
 
-Brands: Imuran (GB), Imuran (GR), Imuran (US), Imurel (FR)
+Brands: Imuran (GB), Imuran (US), Imurel (FR)
 
 Avoid: St John's wort (transplant rejection via low ciclosporin/tacrolimus); echinacea (immune stimulation); ashwagandha; berberine (raises ciclosporin); grapefruit
 

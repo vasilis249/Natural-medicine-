@@ -116,7 +116,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); rosemary/ginkg
 
 HORMONAL CONTRACEPTIVES: no botanical prevents pregnancy. | Oestrogens (HRT): for hot flushes botanicals may help; HRT also prevents osteoporosis.
 
-Brands: Microgynon (DE), Microgynon (GR), Microgynon 30 (GB), Rigevidon (GB)
+Brands: Microgynon (DE), Microgynon 30 (GB), Rigevidon (GB)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); rosemary/ginkgo/garlic do not matter; St John's wort DOES cause contraceptive failure
 
@@ -144,7 +144,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); rosemary/ginkg
 
 HORMONAL CONTRACEPTIVES: no botanical prevents pregnancy. | Oestrogens (HRT): for hot flushes botanicals may help; HRT also prevents osteoporosis.
 
-Brands: Marvelon (GB), Marvelon (GR)
+Brands: Marvelon (GB)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); rosemary/ginkgo/garlic do not matter; St John's wort DOES cause contraceptive failure
 
@@ -158,7 +158,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); rosemary/ginkg
 
 HORMONAL CONTRACEPTIVES: no botanical prevents pregnancy. | Oestrogens (HRT): for hot flushes botanicals may help; HRT also prevents osteoporosis.
 
-Brands: Femodette (GB), Harmonet (GR)
+Brands: Femodette (GB)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); rosemary/ginkgo/garlic do not matter; St John's wort DOES cause contraceptive failure
 
@@ -172,7 +172,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); rosemary/ginkg
 
 HORMONAL CONTRACEPTIVES: no botanical prevents pregnancy. | Oestrogens (HRT): for hot flushes botanicals may help; HRT also prevents osteoporosis.
 
-Brands: Femodene (GB), Gynera (GR), Minulet (DE)
+Brands: Femodene (GB), Minulet (DE)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); rosemary/ginkgo/garlic do not matter; St John's wort DOES cause contraceptive failure
 
@@ -186,7 +186,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); rosemary/ginkg
 
 HORMONAL CONTRACEPTIVES: no botanical prevents pregnancy. | Oestrogens (HRT): for hot flushes botanicals may help; HRT also prevents osteoporosis.
 
-Brands: Eloine (GB), Yaz (GR), Yaz (US)
+Brands: Eloine (GB), Yaz (US)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); rosemary/ginkgo/garlic do not matter; St John's wort DOES cause contraceptive failure
 
@@ -214,7 +214,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); rosemary/ginkg
 
 Oestrogens (HRT): for hot flushes botanicals may help; HRT also prevents osteoporosis. | Progestogens (endometrial protection, bleeding disorders, pregnancy support).
 
-Brands: Valette (DE), Valette (GR)
+Brands: Valette (DE)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
 
@@ -328,7 +328,7 @@ Brands: AndroGel (US), Nebido (DE), Nebido (GB), Testogel (GB), Testogel (GR), T
 
 Oestrogens (HRT): for hot flushes botanicals may help; HRT also prevents osteoporosis.
 
-Brands: Climara (US), Elleste Solo (GB), Estrace (US), Estradot (DE), Estradot (GR), Evorel (GB), Oestrogel (GB), Vagifem (GB), Vagifem (US)
+Brands: Climara (US), Elleste Solo (GB), Estrace (US), Estradot (DE), Evorel (GB), Oestrogel (GB), Vagifem (GB), Vagifem (US)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
 
@@ -350,7 +350,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
 
 Oestrogens (HRT): for hot flushes botanicals may help; HRT also prevents osteoporosis.
 
-Brands: Ovestin (GB), Ovestin (GR), Ovestin (NL)
+Brands: Ovestin (GB), Ovestin (NL)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
 
@@ -411,7 +411,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
 
 Progestogens (endometrial protection, bleeding disorders, pregnancy support).
 
-Brands: Provera (GB), Provera (GR), Provera (US)
+Brands: Provera (GB), Provera (US)
 
 | Product | Natural formula |
 |---|---|
@@ -451,7 +451,7 @@ Brands: Duphaston (GB), Duphaston (GR), Duphaston (IN), Duphaston (NL)
 
 Progestogens (endometrial protection, bleeding disorders, pregnancy support).
 
-Brands: Visanne (DE), Visanne (GR), Zalkya (GB)
+Brands: Visanne (DE), Zalkya (GB)
 
 | Product | Natural formula |
 |---|---|

@@ -111,7 +111,7 @@ Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation); krat
 
 OPIOIDS: severe pain and dependence; stopping abruptly causes withdrawal; poppy/kratom are dangerous.
 
-Brands: OxyContin (GB), OxyContin (GR), OxyContin (US), OxyNorm (GB), Roxicodone (US)
+Brands: OxyContin (GB), OxyContin (US), OxyNorm (GB), Roxicodone (US)
 
 Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)
 
@@ -148,7 +148,7 @@ Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation); krat
 
 ANTIDOTES: poisoning emergencies. | OPIOIDS: severe pain and dependence; stopping abruptly causes withdrawal; poppy/kratom are dangerous.
 
-Brands: Targin (DE), Targin (GR), Targinact (GB)
+Brands: Targin (DE), Targinact (GB)
 
 Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)
 
@@ -665,7 +665,7 @@ Brands: Neo-Melubrina (MX), Nolotil (ES), Novalgin (DE), Novalgina (BR)
 |---|---|
 | metamizole sodium 500 mg tablet | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
 | metamizole sodium 500 mg/mL injection | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
-| metamizole sodium 500 mg/mL oral drops | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
+| metamizole sodium 500 mg/mL oral drops |  |
 
 ## paracetamol 250 mg + propyphenazone 150 mg + caffeine 50 mg `N02BB54`
 
@@ -673,7 +673,7 @@ Brands: Neo-Melubrina (MX), Nolotil (ES), Novalgin (DE), Novalgina (BR)
 
 Non-opioid analgesics/antipyretics: botanical options for headache and musculoskeletal pain. | Psychostimulants and nootropics (ADHD, narcolepsy): no botanical equivalent.
 
-Brands: Saridon (GR), Saridon (IN), Saridon (IT)
+Brands: Saridon (IN), Saridon (IT)
 
 Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 
@@ -694,13 +694,13 @@ Brands: Apotel (GR), Calonal (JP), Calpol (GB), Crocin (IN), Dafalgan (FR), Depo
 | paracetamol 10 mg/mL injection | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
 | paracetamol 1000 mg effervescent tablet | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
 | paracetamol 1000 mg tablet | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
-| paracetamol 120 mg/5 mL oral suspension | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
-| paracetamol 125 mg suppository | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
-| paracetamol 250 mg suppository | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
-| paracetamol 250 mg/5 mL oral suspension | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
+| paracetamol 120 mg/5 mL oral suspension |  |
+| paracetamol 125 mg suppository |  |
+| paracetamol 250 mg suppository |  |
+| paracetamol 250 mg/5 mL oral suspension |  |
 | paracetamol 325 mg tablet | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
 | paracetamol 500 mg effervescent tablet | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
-| paracetamol 500 mg suppository | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
+| paracetamol 500 mg suppository |  |
 | paracetamol 500 mg tablet | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
 | paracetamol 650 mg tablet | Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Ginger (Zingiber officinale) - **250 mg dried powder at headache onset**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside** |
 
@@ -1076,7 +1076,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizur
 
 ANTIEPILEPTICS: stopping causes seizures and status epilepticus (can be fatal).
 
-Brands: Klonopin (US), Rivotril (GB), Rivotril (GR)
+Brands: Klonopin (US), Rivotril (GB)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizure reports, lowers valproate/phenytoin); high-dose sage, rosemary, eucalyptus oil (thujone/camphor); evening primrose oil (seizure threshold - weak); unlicensed CBD products
 
@@ -1205,7 +1205,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizur
 
 ANTIEPILEPTICS: stopping causes seizures and status epilepticus (can be fatal).
 
-Brands: Topamax (GB), Topamax (GR), Topamax (US)
+Brands: Topamax (GB), Topamax (US)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizure reports, lowers valproate/phenytoin); high-dose sage, rosemary, eucalyptus oil (thujone/camphor); evening primrose oil (seizure threshold - weak); unlicensed CBD products
 
@@ -1402,7 +1402,7 @@ Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St Jo
 
 ANTI-PARKINSON drugs: abrupt stop risks a life-threatening hyperthermia syndrome.
 
-Brands: Sinemet (GB), Sinemet (GR), Sinemet (US)
+Brands: Sinemet (GB), Sinemet (US)
 
 Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St John's wort with MAO-B inhibitors
 
@@ -1444,7 +1444,7 @@ Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St Jo
 
 ANTI-PARKINSON drugs: abrupt stop risks a life-threatening hyperthermia syndrome.
 
-Brands: Madopar (GB), Madopar (GR), Sinemet (GB), Sinemet (GR), Sinemet (US)
+Brands: Madopar (GB), Madopar (GR), Sinemet (GB), Sinemet (US)
 
 Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St John's wort with MAO-B inhibitors
 
@@ -1508,7 +1508,7 @@ Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St Jo
 
 ANTI-PARKINSON drugs: abrupt stop risks a life-threatening hyperthermia syndrome.
 
-Brands: Mirapex (US), Mirapexin (GB), Sifrol (DE), Sifrol (GR)
+Brands: Mirapex (US), Mirapexin (GB), Sifrol (DE)
 
 Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St John's wort with MAO-B inhibitors
 
@@ -1878,7 +1878,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephed
 
 ANTIPSYCHOTICS: relapse of psychosis; no botanical equivalent.
 
-Brands: Dogmatil (FR), Dogmatil (GR)
+Brands: Dogmatil (FR)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 
@@ -1924,7 +1924,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephed
 
 ANTIPSYCHOTICS: relapse of psychosis; no botanical equivalent.
 
-Brands: Levopraid (GR), Levopraid (IT)
+Brands: Levopraid (IT)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 
@@ -2235,7 +2235,7 @@ Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
 
 Hypnotics/sedatives: botanicals for mild insomnia; long-term z-drugs/benzodiazepines need a supervised taper.
 
-Brands: Halcion (GR), Halcion (US)
+Brands: Halcion (US)
 
 Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
 
@@ -2250,7 +2250,7 @@ Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
 
 Hypnotics/sedatives: botanicals for mild insomnia; long-term z-drugs/benzodiazepines need a supervised taper.
 
-Brands: Noctamid (DE), Noctamid (GR)
+Brands: Noctamid (DE)
 
 Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
 
@@ -2465,7 +2465,7 @@ Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin synd
 
 ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
 
-Brands: Amitriptyline (GB), Elavil (US), Saroten (DE), Saroten (GR)
+Brands: Amitriptyline (GB), Elavil (US), Saroten (DE)
 
 Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
 
@@ -2536,7 +2536,7 @@ Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin synd
 | Product | Natural formula |
 |---|---|
 | fluoxetine 20 mg capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
-| fluoxetine 20 mg/5 mL oral solution | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| fluoxetine 20 mg/5 mL oral solution |  |
 
 ## citalopram `N06AB04`
 
@@ -2719,7 +2719,7 @@ Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin synd
 
 ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
 
-Brands: Stablon (FR), Stablon (GR)
+Brands: Stablon (FR)
 
 Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
 
@@ -2764,7 +2764,7 @@ Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin synd
 
 ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
 
-Brands: Edronax (GB), Edronax (GR)
+Brands: Edronax (GB)
 
 Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
 
@@ -2901,7 +2901,7 @@ Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 
 Psychostimulants and nootropics (ADHD, narcolepsy): no botanical equivalent.
 
-Brands: Concerta (GB), Concerta (US), Ritalin (GB), Ritalin (GR), Ritalin (US)
+Brands: Concerta (GB), Concerta (US), Ritalin (GB), Ritalin (US)
 
 Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 
@@ -2991,7 +2991,7 @@ Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 
 Psychostimulants and nootropics (ADHD, narcolepsy): no botanical equivalent.
 
-Brands: Nootropil (BE), Nootropil (GR)
+Brands: Nootropil (BE)
 
 Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 
@@ -3160,7 +3160,7 @@ Avoid: ginkgo
 
 Anti-dementia drugs: ginkgo EGb 761 has modest evidence; it may be used alongside, not instead.
 
-Brands: Tanakan (FR), Tanakan (GR), Tebonin (DE)
+Brands: Tanakan (FR), Tebonin (DE)
 
 Avoid: ginkgo
 
@@ -3223,7 +3223,7 @@ Brands: NiQuitin (GB), Nicoderm CQ (US), Nicorette (GB), Nicorette (GR), Nicoret
 
 Nicotine replacement: nicotine comes from tobacco, but only licensed replacement products are safe.
 
-Brands: Champix (GB), Champix (GR), Chantix (US)
+Brands: Champix (GB), Chantix (US)
 
 | Product | Natural formula |
 |---|---|
@@ -3363,7 +3363,7 @@ Brands: Betaserc (GR), Betaserc (NL), Serc (FR), Serc (GB)
 
 Antivertigo preparations.
 
-Brands: Stugeron (GB), Stugeron (GR)
+Brands: Stugeron (GB)
 
 | Product | Natural formula |
 |---|---|
@@ -3376,7 +3376,7 @@ Brands: Stugeron (GB), Stugeron (GR)
 
 Antivertigo preparations.
 
-Brands: Sibelium (BE), Sibelium (GR)
+Brands: Sibelium (BE)
 
 | Product | Natural formula |
 |---|---|

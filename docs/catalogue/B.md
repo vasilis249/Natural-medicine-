@@ -9,7 +9,7 @@ Status key: see [coverage](../coverage.md). Doses are adult doses. Not medical a
 
 ANTITHROMBOTICS: stopping or replacing them can cause stroke, heart attack or pulmonary embolism.
 
-Brands: Coumadin (US), Jantoven (US), Marevan (GB), Marevan (NO), Panwarfin (GR)
+Brands: Coumadin (US), Jantoven (US), Marevan (GB), Marevan (NO)
 
 Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; willow bark / meadowsweet; high-dose fish/algal oil; St John's wort (lowers warfarin/DOAC levels); vitamin K2/natto and green-vegetable binges (warfarin); cranberry (warfarin); dong quai; feverfew
 
@@ -141,7 +141,7 @@ Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; 
 
 ANTITHROMBOTICS: stopping or replacing them can cause stroke, heart attack or pulmonary embolism.
 
-Brands: Hibor (ES), Zibor (GR)
+Brands: Hibor (ES)
 
 Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; willow bark / meadowsweet; high-dose fish/algal oil; St John's wort (lowers warfarin/DOAC levels); vitamin K2/natto and green-vegetable binges (warfarin); cranberry (warfarin); dong quai; feverfew
 
@@ -421,7 +421,7 @@ Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; 
 
 ANTITHROMBOTICS: stopping or replacing them can cause stroke, heart attack or pulmonary embolism.
 
-Brands: Lixiana (GB), Lixiana (GR), Lixiana (JP), Savaysa (US)
+Brands: Lixiana (GB), Lixiana (JP), Savaysa (US)
 
 Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; willow bark / meadowsweet; high-dose fish/algal oil; St John's wort (lowers warfarin/DOAC levels); vitamin K2/natto and green-vegetable binges (warfarin); cranberry (warfarin); dong quai; feverfew
 
@@ -527,14 +527,14 @@ Avoid: tea, coffee, calcium with iron doses
 
 Iron deficiency needs medicinal iron; plants supply only non-haem iron.
 
-Brands: Ferrum Hausmann (GR), Maltofer (CH)
+Brands: Maltofer (CH)
 
 Avoid: tea, coffee, calcium with iron doses
 
 | Product | Natural formula |
 |---|---|
 | iron polymaltose 100 mg chewable tablet | Acerola cherry (Malpighia emarginata) - **dose calculated from target vitamin C**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
-| iron polymaltose 50 mg/mL oral drops | Acerola cherry (Malpighia emarginata) - **dose calculated from target vitamin C**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+| iron polymaltose 50 mg/mL oral drops |  |
 
 ## ferric maltol `B03AB10`
 
@@ -570,7 +570,7 @@ Avoid: tea, coffee, calcium with iron doses
 
 Iron deficiency needs medicinal iron; plants supply only non-haem iron.
 
-Brands: Venofer (GB), Venofer (GR), Venofer (US)
+Brands: Venofer (GB), Venofer (US)
 
 Avoid: tea, coffee, calcium with iron doses
 

@@ -1,11 +1,12 @@
 # Coverage
 
-Total records: **11,098**
+Total records: **19,149**
 
 | Record type | Count |
 |---|---|
+| gr_product | 8,181 |
 | who_substance | 5,678 |
-| brand_product | 2,953 |
+| brand_product | 2,823 |
 | product | 2,122 |
 | combination | 345 |
 
@@ -13,14 +14,14 @@ Total records: **11,098**
 
 | Status | Meaning | Count |
 |---|---|---|
-| `identical` | Natural source of the SAME molecule - exact dose possible | 104 |
-| `is_botanical` | The medicine IS a herbal preparation | 68 |
-| `functional` | Botanical alternative with evidence (self-care conditions) | 2,020 |
-| `supervised_alternative` | Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself | 1,510 |
-| `adjunct_only` | Botanicals may support alongside the medicine - never instead | 549 |
-| `no_equivalent` | No reliable botanical equivalent - use the medicine | 903 |
-| `not_applicable` | Not applicable (diagnostic, vaccine, IV fluid, contrast, radiopharmaceutical) | 571 |
-| `do_not_substitute` | CRITICAL - do not substitute; replacing it can cause serious harm | 5,373 |
+| `identical` | Natural source of the SAME molecule - exact dose possible | 188 |
+| `is_botanical` | The medicine IS a herbal preparation | 74 |
+| `functional` | Botanical alternative with evidence (self-care conditions) | 2,929 |
+| `supervised_alternative` | Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself | 3,184 |
+| `adjunct_only` | Botanicals may support alongside the medicine - never instead | 945 |
+| `no_equivalent` | No reliable botanical equivalent - use the medicine | 1,311 |
+| `not_applicable` | Not applicable (diagnostic, vaccine, IV fluid, contrast, radiopharmaceutical) | 875 |
+| `do_not_substitute` | CRITICAL - do not substitute; replacing it can cause serious harm | 9,643 |
 
 ## WHO ATC substances by anatomical group
 
@@ -64,3 +65,4 @@ Botanical monographs in library: 88
 - products_extra.txt: 'clorazepate' -> N05BA05 'potassium clorazepate' (by hint)
 - products_extra.txt: 'amylmetacresol' -> R02AA03 'dichlorobenzyl alcohol' (by hint)
 - products_extra.txt: 'methylene blue' -> V03AB17 'methylthioninium chloride' (by hint)
+- 130 curated Greek brand entries removed (not in official bulletins) - see docs/greece_removed_brands.txt

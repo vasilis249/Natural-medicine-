@@ -451,7 +451,7 @@ Brands: Emverm (US), Vermox (GB), Vermox (GR)
 
 Anthelmintics: pumpkin seed and garlic are traditional vermifuges without reliable efficacy.
 
-Brands: Albenza (US), Eskazole (GB), Zentel (FR), Zentel (GR)
+Brands: Albenza (US), Eskazole (GB), Zentel (FR)
 
 | Product | Natural formula |
 |---|---|
@@ -463,7 +463,7 @@ Brands: Albenza (US), Eskazole (GB), Zentel (FR), Zentel (GR)
 
 Anthelmintics: pumpkin seed and garlic are traditional vermifuges without reliable efficacy.
 
-Brands: Combantrin (FR), Combantrin (GR)
+Brands: Combantrin (FR)
 
 | Product | Natural formula |
 |---|---|
@@ -487,7 +487,7 @@ Brands: Stromectol (FR), Stromectol (US)
 
 Scabies and lice treatments.
 
-Brands: Elimite (US), Lyclear (GB), Nix (US), Permethrin (GR)
+Brands: Elimite (US), Lyclear (GB), Nix (US)
 
 | Product | Natural formula |
 |---|---|

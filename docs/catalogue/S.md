@@ -9,7 +9,7 @@ Status key: see [coverage](../coverage.md). Doses are adult doses. Not medical a
 
 Ophthalmological medicines: never put herbal preparations in the eye (contamination, injury).
 
-Brands: Chloramphenicol (GR), Chloromycetin (GB), Optrex Infected Eyes (GB)
+Brands: Chloromycetin (GB), Optrex Infected Eyes (GB)
 
 | Product | Natural formula |
 |---|---|
@@ -46,7 +46,7 @@ Brands: Fucithalmic (GB)
 
 Ophthalmological medicines: never put herbal preparations in the eye (contamination, injury).
 
-Brands: Nettacin (GR), Nettacin (IT)
+Brands: Nettacin (IT)
 
 | Product | Natural formula |
 |---|---|
@@ -241,7 +241,7 @@ Brands: Isopto Carpine (US), Vuity (US)
 
 GLAUCOMA drugs: untreated glaucoma causes irreversible blindness.
 
-Brands: Diamox (GB), Diamox (GR), Diamox (US)
+Brands: Diamox (GB), Diamox (US)
 
 | Product | Natural formula |
 |---|---|
@@ -278,7 +278,7 @@ Brands: Azopt (GB), Azopt (US)
 
 GLAUCOMA drugs: untreated glaucoma causes irreversible blindness.
 
-Brands: Timoptic (US), Timoptol (GB), Timoptol (GR)
+Brands: Timoptic (US), Timoptol (GB)
 
 | Product | Natural formula |
 |---|---|

@@ -9,7 +9,7 @@ Status key: see [coverage](../coverage.md). Doses are adult doses. Not medical a
 
 Mouth and teeth: botanicals for minor inflammation and temporary toothache.
 
-Brands: Corsodyl (GB), Corsodyl (GR), Peridex (US)
+Brands: Corsodyl (GB), Peridex (US)
 
 | Product | Natural formula |
 |---|---|
@@ -41,7 +41,7 @@ Avoid: peppermint oil (relaxes oesophageal sphincter - worsens reflux)
 
 | Product | Natural formula |
 |---|---|
-| magnesium hydroxide 400 mg/5 mL oral suspension | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)** |
+| magnesium hydroxide 400 mg/5 mL oral suspension |  |
 
 ## calcium carbonate `A02AC01`
 
@@ -65,7 +65,7 @@ Avoid: peppermint oil (relaxes oesophageal sphincter - worsens reflux)
 
 Antacids: mild heartburn and dyspepsia.
 
-Brands: Rennie (DE), Rennie (GB), Rennie (GR)
+Brands: Rennie (DE), Rennie (GB)
 
 Avoid: peppermint oil (relaxes oesophageal sphincter - worsens reflux)
 
@@ -86,7 +86,7 @@ Avoid: peppermint oil (relaxes oesophageal sphincter - worsens reflux)
 | Product | Natural formula |
 |---|---|
 | magaldrate 800 mg chewable tablet | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)** |
-| magaldrate 800 mg/10 mL oral suspension | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)** |
+| magaldrate 800 mg/10 mL oral suspension |  |
 
 ## hydrotalcite `A02AD04`
 
@@ -267,7 +267,7 @@ Avoid: peppermint oil (worsens reflux)
 
 | Product | Natural formula |
 |---|---|
-| sodium alginate 1000 mg + potassium bicarbonate 200 mg | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals** |
+| sodium alginate 1000 mg + potassium bicarbonate 200 mg |  |
 
 ## sodium alginate 500 mg + sodium bicarbonate 267 mg + calcium carbonate 160 mg `A02BX`
 
@@ -281,7 +281,7 @@ Avoid: peppermint oil (worsens reflux); peppermint oil (relaxes oesophageal sphi
 
 | Product | Natural formula |
 |---|---|
-| sodium alginate 500 mg + sodium bicarbonate 267 mg + calcium carbonate 160 mg | Lithothamnion red-algae calcium (~31% Ca) - **205 mg**<br>Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals** |
+| sodium alginate 500 mg + sodium bicarbonate 267 mg + calcium carbonate 160 mg | Lithothamnion red-algae calcium (~31% Ca) - **205 mg** |
 
 ## sucralfate `A02BX02`
 
@@ -296,7 +296,7 @@ Avoid: peppermint oil (worsens reflux)
 | Product | Natural formula |
 |---|---|
 | sucralfate 1 g tablet | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals** |
-| sucralfate 1 g/5 mL oral suspension | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals** |
+| sucralfate 1 g/5 mL oral suspension |  |
 
 ## alginic acid `A02BX13`
 
@@ -310,7 +310,7 @@ Avoid: peppermint oil (worsens reflux)
 
 | Product | Natural formula |
 |---|---|
-| alginic acid 500 mg/10 mL oral suspension | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals** |
+| alginic acid 500 mg/10 mL oral suspension |  |
 
 ## mebeverine `A03AA04`
 
@@ -331,7 +331,7 @@ Brands: Colofac (GB), Duspatal (NL), Duspatalin (FR), Duspatalin (GR)
 
 Antispasmodics for IBS and functional bowel spasm.
 
-Brands: Debridat (FR), Debridat (GR)
+Brands: Debridat (FR)
 
 | Product | Natural formula |
 |---|---|
@@ -357,7 +357,7 @@ Brands: Bentyl (US), Merbentyl (GB)
 
 Antispasmodics for IBS and functional bowel spasm.
 
-Brands: Spasmomen (GR), Spasmomen (IT)
+Brands: Spasmomen (IT)
 
 | Product | Natural formula |
 |---|---|
@@ -400,7 +400,7 @@ Brands: Gas-X (US), Infacol (GB), Lefax (DE), Mylicon (US)
 | Product | Natural formula |
 |---|---|
 | silicones 125 mg chewable tablet | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
-| silicones 40 mg/mL oral drops | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
+| silicones 40 mg/mL oral drops | Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g** |
 | silicones 80 mg chewable tablet | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
 
 ## menthae piperitae aetheroleum `A03AX15`
@@ -460,11 +460,11 @@ Brands: Maxolon (GB), Paspertin (DE), Primperan (FR), Primperan (GR), Reglan (US
 
 Prokinetics for nausea and dyspepsia.
 
-Brands: Cilroton (GR), Domstal (IN), Motilium (FR), Motilium (GB), Motilium (GR)
+Brands: Cilroton (GR), Domstal (IN), Motilium (FR), Motilium (GB)
 
 | Product | Natural formula |
 |---|---|
-| domperidone 1 mg/mL oral suspension | Ginger (Zingiber officinale) - **500 mg–1 g dried powder (motion sickness: 1 g 30–60 min before travel)**<br>Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily** |
+| domperidone 1 mg/mL oral suspension |  |
 | domperidone 10 mg tablet | Ginger (Zingiber officinale) - **500 mg–1 g dried powder (motion sickness: 1 g 30–60 min before travel)**<br>Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily** |
 
 ## itopride `A03FA07`
@@ -585,7 +585,7 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 
 | Product | Natural formula |
 |---|---|
-| bisacodyl 10 mg suppository | Senna (Senna alexandrina) - **15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g** |
+| bisacodyl 10 mg suppository | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g** |
 | bisacodyl 5 mg tablet | Senna (Senna alexandrina) - **15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g** |
 
 ## senna glycosides `A06AB06`
@@ -601,7 +601,7 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 | Product | Natural formula |
 |---|---|
 | senna glycosides 7.5 mg tablet | Senna (Senna alexandrina) - **15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g** |
-| senna glycosides 7.5 mg/5 mL syrup | Senna (Senna alexandrina) - **15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g** |
+| senna glycosides 7.5 mg/5 mL syrup | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g** |
 
 ## sodium picosulfate `A06AB08`
 
@@ -609,13 +609,13 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 
 Stimulant laxatives: senna is itself the botanical drug.
 
-Brands: Dulcolax Pico (GB), Guttalax (GR), Laxoberal (DE)
+Brands: Dulcolax Pico (GB), Laxoberal (DE)
 
 Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)
 
 | Product | Natural formula |
 |---|---|
-| sodium picosulfate 7.5 mg/mL oral drops | Senna (Senna alexandrina) - **15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g** |
+| sodium picosulfate 7.5 mg/mL oral drops | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g** |
 
 ## sodium picosulfate 10 mg + magnesium oxide 3.5 g + citric acid, (anhydrous) 10.97 g `A06AB58`
 
@@ -667,7 +667,7 @@ Brands: Bifiteral (DE), Duphalac (GB), Duphalac (GR)
 
 | Product | Natural formula |
 |---|---|
-| lactulose 3.3 g/5 mL oral solution | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Linseed (flaxseed) (Linum usitatissimum) - **10 g 2–3 times daily** |
+| lactulose 3.3 g/5 mL oral solution | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g** |
 
 ## lactitol `A06AD12`
 
@@ -687,7 +687,7 @@ Brands: Importal (FR), Lactitol (GB)
 
 Osmotic laxatives: fibre is the natural first-line alternative for chronic constipation.
 
-Brands: Forlax (FR), Forlax (GR), MiraLAX (US)
+Brands: Forlax (FR), MiraLAX (US)
 
 | Product | Natural formula |
 |---|---|
@@ -736,7 +736,7 @@ Brands: Movicol, Movicolon Liquid (WHO-DDD-list)
 
 IV solutions, blood substitutes and perfusion fluids. | Osmotic laxatives: fibre is the natural first-line alternative for chronic constipation. | Potassium supplements correct dangerous hypokalaemia; dose must be exact.
 
-Brands: Movicol (DE), Movicol (GB), Movicol (GR)
+Brands: Movicol (DE), Movicol (GB)
 
 | Product | Natural formula |
 |---|---|
@@ -814,7 +814,7 @@ Brands: Motegrity (US), Resolor (GB)
 
 Intestinal anti-infectives (e.g. vancomycin for C. difficile, rifaximin).
 
-Brands: Mycostatin (GR), Mycostatin (US), Nystan (GB)
+Brands: Mycostatin (US), Nystan (GB)
 
 | Product | Natural formula |
 |---|---|
@@ -839,7 +839,7 @@ Brands: Vancocin (GB), Vancocin (US)
 
 Intestinal anti-infectives (e.g. vancomycin for C. difficile, rifaximin).
 
-Brands: Normix (GR), Normix (IT), Targaxan (GB), Xifaxan (US)
+Brands: Normix (IT), Targaxan (GB), Xifaxan (US)
 
 | Product | Natural formula |
 |---|---|
@@ -882,7 +882,7 @@ Brands: Pepto-Bismol (US)
 | Product | Natural formula |
 |---|---|
 | bismuth subsalicylate 262 mg tablet | Medicinal charcoal (Activated charcoal (coconut shell / wood)) - **1–2 g 3 times daily (diarrhoea); 50 g (poisoning, hospital)**<br>Dried bilberry fruit (Vaccinium myrtillus) - **per EMA monograph (verify)** |
-| bismuth subsalicylate 262 mg/15 mL oral suspension | Medicinal charcoal (Activated charcoal (coconut shell / wood)) - **1–2 g 3 times daily (diarrhoea); 50 g (poisoning, hospital)**<br>Dried bilberry fruit (Vaccinium myrtillus) - **per EMA monograph (verify)** |
+| bismuth subsalicylate 262 mg/15 mL oral suspension |  |
 
 ## sodium chloride 2.6 g + glucose 13.5 g + potassium chloride 1.5 g + sodium citrate 2.9 g `A07CA`
 
@@ -941,7 +941,7 @@ Brands: Budenofalk (DE), Budenofalk (GB), Entocort (GB), Entocort EC (US), Uceri
 
 IBD therapy (mesalazine, budesonide): relapse risk if replaced.
 
-Brands: Azulfidine (US), Salazopyrin (GB), Salazopyrin (GR)
+Brands: Azulfidine (US), Salazopyrin (GB)
 
 | Product | Natural formula |
 |---|---|
@@ -1238,7 +1238,7 @@ Avoid: berberine, fenugreek, cinnamon (hypoglycaemia)
 
 Sulfonylureas: high hypoglycaemia risk when combined with glucose-lowering herbs.
 
-Brands: Glurenorm (DE), Glurenorm (GR)
+Brands: Glurenorm (DE)
 
 Avoid: berberine, fenugreek, cinnamon (hypoglycaemia)
 
@@ -1268,7 +1268,7 @@ Avoid: berberine, fenugreek, cinnamon (hypoglycaemia)
 
 Sulfonylureas: high hypoglycaemia risk when combined with glucose-lowering herbs.
 
-Brands: Amaryl (DE), Amaryl (GB), Amaryl (GR), Amaryl (US)
+Brands: Amaryl (DE), Amaryl (GB), Amaryl (US)
 
 Avoid: berberine, fenugreek, cinnamon (hypoglycaemia)
 
@@ -1285,7 +1285,7 @@ Avoid: berberine, fenugreek, cinnamon (hypoglycaemia)
 
 Oral antidiabetics: berberine has evidence in early type 2 diabetes; only with doctor and glucose monitoring. | Sulfonylureas: high hypoglycaemia risk when combined with glucose-lowering herbs.
 
-Brands: Glucovance (FR), Glucovance (GR)
+Brands: Glucovance (FR)
 
 Avoid: berberine, fenugreek, cinnamon (hypoglycaemia); combining berberine with sulfonylureas/insulin (hypoglycaemia)
 
@@ -1425,7 +1425,7 @@ Avoid: combining berberine with sulfonylureas/insulin (hypoglycaemia)
 
 Oral antidiabetics: berberine has evidence in early type 2 diabetes; only with doctor and glucose monitoring.
 
-Brands: Glucobay (DE), Glucobay (GB), Glucobay (GR), Precose (US)
+Brands: Glucobay (DE), Glucobay (GB), Precose (US)
 
 Avoid: combining berberine with sulfonylureas/insulin (hypoglycaemia)
 
@@ -1456,7 +1456,7 @@ Avoid: combining berberine with sulfonylureas/insulin (hypoglycaemia)
 
 Oral antidiabetics: berberine has evidence in early type 2 diabetes; only with doctor and glucose monitoring.
 
-Brands: Januvia (DE), Januvia (GB), Januvia (GR), Januvia (US), Xelevia (GR)
+Brands: Januvia (DE), Januvia (GB), Januvia (GR), Januvia (US)
 
 Avoid: combining berberine with sulfonylureas/insulin (hypoglycaemia)
 
@@ -1703,7 +1703,7 @@ Brands: Drisdol (US)
 
 Vitamins: many have identical natural sources (fruit, algae, lichen, fermentation). Deficiency states and malabsorption need the medicinal dose.
 
-Brands: Alpha D3 (GR), Doss (DE), One-Alpha (GB)
+Brands: Doss (DE), One-Alpha (GB)
 
 | Product | Natural formula |
 |---|---|
@@ -1717,7 +1717,7 @@ Brands: Alpha D3 (GR), Doss (DE), One-Alpha (GB)
 
 Vitamins: many have identical natural sources (fruit, algae, lichen, fermentation). Deficiency states and malabsorption need the medicinal dose.
 
-Brands: Rocaltrol (GB), Rocaltrol (GR), Rocaltrol (US)
+Brands: Rocaltrol (GB), Rocaltrol (US)
 
 | Product | Natural formula |
 |---|---|
@@ -1738,7 +1738,7 @@ Brands: Calcirol (IN), Dekristol (DE), Fultium-D3 (GB), InVita D3 (GB), Uvedose 
 | colecalciferol 2000 IU capsule | Lichen (Cladonia spp.) vitamin D3 - **2000 IU** |
 | colecalciferol 25000 IU capsule | Lichen (Cladonia spp.) vitamin D3 - **25000 IU** |
 | colecalciferol 400 IU capsule | Lichen (Cladonia spp.) vitamin D3 - **400 IU** |
-| colecalciferol 400 IU/drop oral drops | Lichen vitamin D3 (Cladonia spp. (reindeer lichen)) - **dose calculated from target IU** |
+| colecalciferol 400 IU/drop oral drops |  |
 | colecalciferol 50000 IU capsule | Lichen (Cladonia spp.) vitamin D3 - **50000 IU** |
 
 ## thiamine (vit b1) `A11DA01`
@@ -1771,7 +1771,7 @@ Vitamins: many have identical natural sources (fruit, algae, lichen, fermentatio
 
 Vitamins: many have identical natural sources (fruit, algae, lichen, fermentation). Deficiency states and malabsorption need the medicinal dose.
 
-Brands: Cebion (DE), Cebion (IT), Redoxon (GB), Redoxon (GR)
+Brands: Cebion (DE), Cebion (IT), Redoxon (GB)
 
 | Product | Natural formula |
 |---|---|

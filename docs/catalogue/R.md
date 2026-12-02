@@ -71,7 +71,7 @@ Brands: Lomusol (FR), Rynacrom (GB)
 
 Nasal decongestants and nasal steroids/antiallergics.
 
-Brands: Allergodil (DE), Allergodil (GR), Astelin (US), Rhinolast (GB)
+Brands: Allergodil (DE), Astelin (US), Rhinolast (GB)
 
 | Product | Natural formula |
 |---|---|
@@ -96,7 +96,7 @@ Brands: Beconase (GB), Beconase (US)
 
 Nasal decongestants and nasal steroids/antiallergics.
 
-Brands: Rhinocort (GB), Rhinocort (GR), Rhinocort (US)
+Brands: Rhinocort (GB), Rhinocort (US)
 
 | Product | Natural formula |
 |---|---|
@@ -109,7 +109,7 @@ Brands: Rhinocort (GB), Rhinocort (GR), Rhinocort (US)
 
 Nasal decongestants and nasal steroids/antiallergics.
 
-Brands: Flixonase (GB), Flixonase (GR), Flonase (US)
+Brands: Flixonase (GB), Flonase (US)
 
 | Product | Natural formula |
 |---|---|
@@ -271,7 +271,7 @@ Brands: Strefen (GB), Strepfen (US)
 
 ASTHMA/COPD inhalers and tablets: asthma attacks can be fatal; no herb replaces controller or reliever inhalers.
 
-Brands: Aerolin (GR), Airomir (GB), ProAir (US), Ventolin (GB), Ventolin (GR), Ventolin HFA (US), Ventoline (FR)
+Brands: Aerolin (GR), Airomir (GB), ProAir (US), Ventolin (GB), Ventolin HFA (US), Ventoline (FR)
 
 Avoid: echinacea/chamomile in Asteraceae-allergic asthmatics
 
@@ -1076,7 +1076,7 @@ Avoid: echinacea/chamomile in Asteraceae-allergic asthmatics
 
 ASTHMA/COPD inhalers and tablets: asthma attacks can be fatal; no herb replaces controller or reliever inhalers.
 
-Brands: Becotide (GR), Clenil (GB), Qvar (GB), Qvar (US)
+Brands: Clenil (GB), Qvar (GB), Qvar (US)
 
 Avoid: echinacea/chamomile in Asteraceae-allergic asthmatics
 
@@ -1261,7 +1261,7 @@ Avoid: echinacea/chamomile in Asteraceae-allergic asthmatics
 
 ASTHMA/COPD inhalers and tablets: asthma attacks can be fatal; no herb replaces controller or reliever inhalers.
 
-Brands: Ansimar (GR), Ansimar (IT)
+Brands: Ansimar (IT)
 
 Avoid: echinacea/chamomile in Asteraceae-allergic asthmatics
 
@@ -1382,7 +1382,7 @@ Brands: Mucinex (US), Robitussin (US)
 
 | Product | Natural formula |
 |---|---|
-| guaifenesin 100 mg/5 mL syrup | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
+| guaifenesin 100 mg/5 mL syrup | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily** |
 | guaifenesin 1200 mg modified-release tablet/capsule | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
 | guaifenesin 600 mg modified-release tablet/capsule | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
 
@@ -1397,7 +1397,7 @@ Brands: Bronchostop (GB), Prospan (DE), Prospan (GR)
 | Product | Natural formula |
 |---|---|
 | hederae helicis folium 65 mg effervescent tablet | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
-| hederae helicis folium 7 mg/mL syrup | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
+| hederae helicis folium 7 mg/mL syrup | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily** |
 
 ## cineole `R05CA13`
 
@@ -1436,7 +1436,7 @@ Brands: Bisolvon (DE), Bisolvon (GR)
 
 | Product | Natural formula |
 |---|---|
-| bromhexine 4 mg/5 mL syrup | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
+| bromhexine 4 mg/5 mL syrup | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily** |
 | bromhexine 8 mg tablet | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
 
 ## carbocisteine `R05CB03`
@@ -1445,11 +1445,11 @@ Brands: Bisolvon (DE), Bisolvon (GR)
 
 Expectorants and mucolytics (ambroxol, bromhexine, acetylcysteine, guaifenesin).
 
-Brands: Mucodyne (GB), Mucodyne (JP), Rhinathiol (FR), Rhinathiol (GR)
+Brands: Mucodyne (GB), Mucodyne (JP), Rhinathiol (FR)
 
 | Product | Natural formula |
 |---|---|
-| carbocisteine 250 mg/5 mL oral solution | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
+| carbocisteine 250 mg/5 mL oral solution | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily** |
 | carbocisteine 375 mg capsule | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
 
 ## ambroxol `R05CB06`
@@ -1462,10 +1462,10 @@ Brands: Mucosan (ES), Mucosolvan (DE), Mucosolvan (GR), Mucosolvan (IT)
 
 | Product | Natural formula |
 |---|---|
-| ambroxol 15 mg/5 mL syrup | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
+| ambroxol 15 mg/5 mL syrup | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily** |
 | ambroxol 20 mg lozenge | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
 | ambroxol 30 mg tablet | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
-| ambroxol 30 mg/5 mL syrup | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
+| ambroxol 30 mg/5 mL syrup | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily** |
 
 ## erdosteine `R05CB15`
 
@@ -1515,7 +1515,7 @@ Brands: Benylin Dry (GB), Delsym (US), Robitussin CoughGels (US)
 
 | Product | Natural formula |
 |---|---|
-| dextromethorphan 15 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
+| dextromethorphan 15 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily** |
 | dextromethorphan 30 mg/5 mL modified-release tablet/capsule | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
 
 ## pentoxyverine `R05DB05`
@@ -1528,7 +1528,7 @@ Brands: Sedotussin (DE)
 
 | Product | Natural formula |
 |---|---|
-| pentoxyverine 10 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
+| pentoxyverine 10 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily** |
 
 ## butamirate `R05DB13`
 
@@ -1541,7 +1541,7 @@ Brands: Sinecod (CH), Sinecod (GR), Sinekod (RU)
 | Product | Natural formula |
 |---|---|
 | butamirate 50 mg modified-release tablet/capsule | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
-| butamirate 7.5 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
+| butamirate 7.5 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily** |
 
 ## cloperastine `R05DB21`
 
@@ -1553,7 +1553,7 @@ Brands: Flutox (ES), Seki (IT)
 
 | Product | Natural formula |
 |---|---|
-| cloperastine 17.7 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
+| cloperastine 17.7 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily** |
 
 ## levodropropizine `R05DB27`
 
@@ -1565,7 +1565,7 @@ Brands: Levotuss (GR), Levotuss (IT)
 
 | Product | Natural formula |
 |---|---|
-| levodropropizine 30 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
+| levodropropizine 30 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily** |
 
 ## guaifenesin 100 mg + dextromethorphan 10 mg `R05FA02`
 
@@ -1577,7 +1577,7 @@ Brands: Robitussin DM (US)
 
 | Product | Natural formula |
 |---|---|
-| guaifenesin 100 mg + dextromethorphan 10 mg | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily**<br>Honey (Honey (multifloral)) - **2.5–10 mL before bedtime** |
+| guaifenesin 100 mg + dextromethorphan 10 mg | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily** |
 
 ## diphenhydramine `R06AA02`
 
@@ -1598,7 +1598,7 @@ Brands: Benadryl (US), Nytol (GB)
 
 Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
 
-Brands: Tavegil (DE), Tavegyl (GR)
+Brands: Tavegil (DE)
 
 | Product | Natural formula |
 |---|---|
@@ -1623,7 +1623,7 @@ Brands: Donormyl (FR), Unisom (US)
 
 Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
 
-Brands: Dramamine (GR), Dramamine (US), Vomex A (DE)
+Brands: Dramamine (US), Vomex A (DE)
 
 | Product | Natural formula |
 |---|---|
@@ -1664,7 +1664,7 @@ Brands: Fenistil (DE), Fenistil (GR)
 | Product | Natural formula |
 |---|---|
 | dimetindene 1 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
-| dimetindene 1 mg/mL oral drops | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+| dimetindene 1 mg/mL oral drops |  |
 
 ## chlorphenamine `R06AB04`
 
@@ -1711,11 +1711,11 @@ Brands: Antivert (US), Bonamine (DE), Bonine (US)
 
 Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
 
-Brands: Reactine (CA), Ziptek (GR), Zirtek (GB), Zyrtec (DE), Zyrtec (US)
+Brands: Reactine (CA), Zirtek (GB), Zyrtec (DE), Zyrtec (US)
 
 | Product | Natural formula |
 |---|---|
-| cetirizine 1 mg/mL oral solution | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+| cetirizine 1 mg/mL oral solution |  |
 | cetirizine 10 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 
 ## levocetirizine `R06AE09`
@@ -1750,7 +1750,7 @@ Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 
 Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
 
-Brands: Periactin (GR), Periactin (US)
+Brands: Periactin (US)
 
 | Product | Natural formula |
 |---|---|
@@ -1766,7 +1766,7 @@ Brands: Claritin (US), Clarityn (GB), Clarityne (FR), Clarityne (GR)
 
 | Product | Natural formula |
 |---|---|
-| loratadine 1 mg/mL syrup | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+| loratadine 1 mg/mL syrup |  |
 | loratadine 10 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 
 ## ketotifen `R06AX17`
@@ -1775,7 +1775,7 @@ Brands: Claritin (US), Clarityn (GB), Clarityne (FR), Clarityne (GR)
 
 Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
 
-Brands: Zaditen (DE), Zaditen (GR)
+Brands: Zaditen (DE)
 
 | Product | Natural formula |
 |---|---|
@@ -1800,7 +1800,7 @@ Brands: Ebastel (ES), Kestin (FR), Kestine (GR)
 
 Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
 
-Brands: Mizollen (FR), Mizollen (GR)
+Brands: Mizollen (FR)
 
 | Product | Natural formula |
 |---|---|
@@ -1812,7 +1812,7 @@ Brands: Mizollen (FR), Mizollen (GR)
 
 Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
 
-Brands: Allegra (US), Telfast (AU), Telfast (GB), Telfast (GR)
+Brands: Allegra (US), Telfast (AU), Telfast (GB)
 
 | Product | Natural formula |
 |---|---|
@@ -1830,7 +1830,7 @@ Brands: Aerius (FR), Aerius (GR), Clarinex (US), Neoclarityn (GB)
 
 | Product | Natural formula |
 |---|---|
-| desloratadine 0.5 mg/mL oral solution | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+| desloratadine 0.5 mg/mL oral solution |  |
 | desloratadine 5 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 
 ## rupatadine `R06AX28`

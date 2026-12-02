@@ -14,6 +14,7 @@ CRITICAL = ["A02BB", "A10A", "B01", "C01A", "C01B", "C03C", "C07", "G03A", "H02"
             "L01", "L02", "L04", "N02A", "N03", "N04", "N05A", "N07BC", "P01B", "R03", "S01E"]
 
 fail = []
+ADULT_ONLY = {k for k, b in B.items() if any("under 18" in c or "under 12" in c for c in b["contraindications"])}
 recs = [json.loads(l) for l in open(os.path.join(ROOT, "data/medicines.jsonl"), encoding="utf-8")]
 ids = set()
 for r in recs:
@@ -31,6 +32,10 @@ for r in recs:
     if any(code.startswith(c) for c in CRITICAL) and st != "do_not_substitute":
         # aspirin analgesic, nicotine etc. live outside these prefixes; anything here must be critical
         fail.append(f"{r['id']} {r['name'][:50]} ({code}): critical class but status {st}")
+    if nf and str(nf.get("children", "")).startswith("Children's product"):
+        for c in nf["components"]:
+            if c["botanical"] in ADULT_ONLY and not c["type"].startswith("exact"):
+                fail.append(f"{r['id']} {r['name'][:40]}: adult-only botanical {c['botanical']} in a children's product")
     if nf:
         for c in nf["components"]:
             if c["botanical"] and c["botanical"] not in B:

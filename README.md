@@ -3,14 +3,15 @@
 This project maps conventional medicines to their botanical or natural counterparts, **with doses**. It also says
 honestly where **no** natural substitute exists and which herbs are dangerous alongside a medicine.
 
-**11,098 records**, international (built on the WHO ATC/DDD index):
+**19,149 records**: international (built on the WHO ATC/DDD index) plus **every EOF-authorised medicine on the Greek market**:
 
 | Record type | Count | What it is |
 |---|---|---|
+| Greek product (EOF) | 8,181 | Every product in the Greek Ministry of Health price bulletins (9,665 packs) with EOF code, barcode, retail price, Rx/OTC status, licence holder: see [docs/greece.md](docs/greece.md) |
 | WHO substance | 5,678 | Every substance in the WHO ATC index, with the WHO defined daily dose where one exists |
 | Product | 2,122 | A real marketed strength and form, e.g. *paracetamol 500 mg tablet* |
 | Combination | 345 | Fixed-dose combinations, e.g. *Panadol Extra = paracetamol 500 mg + caffeine 65 mg* |
-| Brand product | 2,953 | International brand × market, e.g. *Depon (GR)*, *Doliprane (FR)*, *Tylenol (US)* |
+| Brand product | 2,823 | International brand × market, e.g. *Depon (GR)*, *Doliprane (FR)*, *Tylenol (US)* |
 
 See [docs/coverage.md](docs/coverage.md) for the full statistics.
 
@@ -68,8 +69,11 @@ To add or correct data, edit `data/curated/*.txt` (products, strengths, brands, 
 - Chemistry is computed with RDKit from InChI in DrugBank open data (CC BY-NC 4.0). Only derived values are stored.
 - Botanical doses come from EMA/HMPC community herbal monographs, ESCOP, Commission E and the cited clinical
   trials. The key trials were checked against PubMed.
-- Brand names are well-known international examples. **Verify them against each national medicines registry**
-  (e.g. EOF for Greece, MHRA, FDA) before you publish them.
+- **Greece:** Greek Ministry of Health price bulletins of EOF-authorised medicines (consolidated bulletin 09-2026;
+  ΜΗ.ΣΥ.ΦΑ. catalogue 2025 plus new non-prescription bulletins to Q1 2026), imported with `build/import_gr.py`.
+  Curated Greek brand entries not found there were removed (`docs/greece_removed_brands.txt`).
+- International brand names (outside Greece) are well-known examples. **Verify them against each national
+  medicines registry** (MHRA, FDA, ANSM…) before you publish them.
 
 > **Research reference only. This is not medical advice.** Natural formulas are not bioequivalent to the original
 > medicines unless the status is `identical`. Never stop or change a prescribed medicine without your doctor.

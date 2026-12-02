@@ -27,6 +27,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 from botanicals import B  # noqa: E402
+from greek import build_greek  # noqa: E402
 from class_rules import R, match as rule_match  # noqa: E402
 import identical  # noqa: E402
 
@@ -159,11 +160,19 @@ def identical_dose(name, value, unit):
     return None
 
 
+# botanicals with an established use in children (others are adult-only in this database)
+CHILD_OK = {"honey_oral", "ivy_leaf", "thyme", "marshmallow", "chamomile", "colloidal_oat", "calendula", "aloe_gel",
+            "fennel_caraway", "psyllium"}
+PAEDIATRIC = {"sus", "sol", "syr", "drops", "supp", "paed"}  # liquids/suppositories: mostly children's use
+
+
 def natural_formula(mapping, ingredients, form_code):
     """ingredients: list of (name, value(float|None), unit)."""
     st = mapping["status"]
     if st in ("do_not_substitute", "not_applicable", "no_equivalent"):
         return None
+    if form_code in PAEDIATRIC:
+        mapping = dict(mapping, botanicals=[b for b in mapping["botanicals"] if b["botanical"] in CHILD_OK])
     parts = []
     for nm, val, unit in ingredients:
         d = identical_dose(nm, val, unit) if val is not None else None
@@ -178,14 +187,22 @@ def natural_formula(mapping, ingredients, form_code):
                       "amount": b["dose"], "max_per_day": b["max_per_day"], "route": b["route"],
                       "evidence_grade": b["evidence_grade"], "dois": b.get("dois", [])})
     if not parts:
+        if form_code in PAEDIATRIC:
+            return {"components": [], "children": "No botanical alternative is established for children for this "
+                    "medicine. Use the medicine as directed by a doctor or pharmacist."}
         return None
     f = {"components": parts[:5]}
     if st == "supervised_alternative":
         f["condition"] = "Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own."
     if st == "adjunct_only":
         f["condition"] = "Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist."
-    if form_code in LIQUID_ORAL or form_code == "supp":
-        f["children"] = "Paediatric form: botanical doses above are for adults; most are not established for children."
+    if form_code in PAEDIATRIC:
+        f["children"] = ("Children's product / oral liquid: only botanicals with established use in children are listed; "
+                         "doses must be "
+                         "adjusted for age and weight by a pharmacist. Adult-only herbs (e.g. willow bark, an aspirin "
+                         "relative) are deliberately excluded.")
+    elif form_code in LIQUID_ORAL:
+        f["children"] = "If given to a child: the botanical doses above are adult doses and most are not established for children."
     return f
 
 
@@ -419,6 +436,30 @@ def main():
         combo_record(r["atc_code"], ings, r["dosage_form"].split(",")[0].strip(),
                      [("WHO-DDD-list", brand)] if brand and brand != "NA" else [], "WHO DDD combinations list")
 
+    # 4. Greek market: every EOF-authorised medicine in the Ministry of Health price bulletins ------
+    gr_records, gr_brands = build_greek(ROOT, subst, map_substance, natural_formula)
+    records += gr_records
+    # curated Greek brands: keep only those confirmed by the official bulletins (the GR layer supersedes them)
+    removed_gr = []
+    if gr_records:
+        kept = []
+        for r in records:
+            if r["type"] == "brand_product" and r["market"] == "GR":
+                if r["brand"].split()[0].upper() in gr_brands:
+                    r["gr_registry"] = "confirmed in Greek MoH/EOF price bulletin"
+                else:
+                    removed_gr.append(f"{r['brand']} ({r['ingredients'][0]['name']})")
+                    continue
+            if r.get("brands") and r["type"] in ("product", "combination"):
+                r["brands"] = [b for b in r["brands"] if b["market"] != "GR" or b["brand"].split()[0].upper() in gr_brands]
+            kept.append(r)
+        records[:] = kept
+    with open(os.path.join(ROOT, "docs/greece_removed_brands.txt"), "w", encoding="utf-8") as f:
+        f.write("# Curated Greek brand entries removed: not found in the current Greek MoH/EOF price bulletins\n")
+        f.write("\n".join(sorted(set(removed_gr))) + "\n")
+    problems.append(f"{len(set(removed_gr))} curated Greek brand entries removed (not in official bulletins) - "
+                    "see docs/greece_removed_brands.txt")
+
     # ------------------------------------------------------------------ write
     os.makedirs(os.path.join(ROOT, "docs/catalogue"), exist_ok=True)
     with open(os.path.join(ROOT, "data/medicines.jsonl"), "w", encoding="utf-8") as f:
@@ -443,11 +484,60 @@ def main():
                         "; ".join(m.get("avoid_with_this_medicine", [])[:4])])
 
     write_docs(records, names, problems)
+    write_greece(records, names, removed_gr)
     print(f"records: {len(records)}")
     print(Counter(r["type"] for r in records))
     print(f"problems: {len(problems)}")
     for p in problems:
         print("  ", p)
+
+
+def write_greece(records, names, removed):
+    gr = [r for r in records if r["type"] == "gr_product"]
+    if not gr:
+        return
+    packs = [p for r in gr for p in r["packs"]]
+    st = Counter(r["mapping"]["status"] for r in gr)
+    grp = Counter((r["atc"] or "?")[0] for r in gr)
+    L = ["# Greek market (EOF-authorised medicines)", "",
+         "Source: Greek Ministry of Health price bulletins, which list every EOF-authorised medicine with a set price:",
+         "", "- *Επικαιροποίηση Δελτίου Τιμών Φαρμάκων* 09-2026 (consolidated bulletin, prescription and hospital medicines) -",
+         "  https://www.moh.gov.gr/articles/times-farmakwn/deltia-timwn",
+         "- *Αναθεώρηση Καταλόγου ΜΗ.ΣΥ.ΦΑ. 2025* plus the quarterly *Νέα ΜΗ.ΣΥ.ΦΑ.* bulletins up to Q1 2026 "
+         "(non-prescription medicines) - https://www.moh.gov.gr/articles/times-farmakwn/deltia-timwn-mhsyfa", "",
+         f"**{len(gr):,} products** (EOF code without pack digits) from **{len(packs):,} packs**; "
+         f"{sum(1 for r in gr if r['prescription'] != 'yes'):,} non-prescription (ΜΗ.ΣΥ.ΦΑ.) products; "
+         f"{sum(1 for p in packs if p['reimbursed'] == 'no'):,} non-reimbursed packs.", "",
+         "Each record keeps the EOF code, barcode, pack description, retail price (€), reimbursement flag, active "
+         "substance(s), ATC code and marketing authorisation holder, and is mapped to its natural counterpart like every "
+         "other record.", "", "## Natural-mapping status of Greek products", "", "| Status | Products |", "|---|---|"]
+    L += [f"| `{k}` | {v:,} |" for k, v in st.most_common()]
+    L += ["", "## By ATC group", "", "| Group | Products |", "|---|---|"]
+    L += [f"| {k} {names.get(k, '').title()} | {v:,} |" for k, v in sorted(grp.items())]
+    L += ["", "## Examples", "", "| Product | Price (€) | Rx | Status | Natural formula |", "|---|---|---|---|---|"]
+    for key in ("ALGINE", "DEPON TAB", "PANADOL EXTRA", "APOTEL SYR 120", "GLUCOPHAGE", "LEXOTANIL", "XOZAL",
+                "SINTROM", "EUTHYROX", "PROSPAN ORAL"):
+        for r in gr:
+            if r["name"].upper().startswith(key):
+                nf = r["natural_formula"]
+                cell = "<br>".join(f"{c['source'].split(' - ')[0]} - {c['amount']}" for c in nf["components"][:3]) if nf else "—"
+                if nf and not nf["components"]:
+                    cell = nf.get("children", "—")
+                L.append(f"| {r['name']} | {r['packs'][0]['retail_price_eur']} | {r['prescription']} | "
+                         f"`{r['mapping']['status']}` | {cell} |")
+                break
+    L += ["", "## Children's products", "",
+          "Oral liquids, drops, suspensions, suppositories and products named for children/infants (βρεφικό, παιδικό) only "
+          "receive botanicals with established use in children. Adult-only herbs such as willow bark (a salicylate) are "
+          "excluded; `build/validate.py` enforces this.", "",
+          "## Curated Greek brands checked against the bulletins", "",
+          f"{len(set(removed))} earlier curated Greek brand entries were not found in the current bulletins (withdrawn, "
+          "renamed, or sold under another name in Greece, e.g. glimepiride is Dialosa/Adinsulin-S, not Amaryl) and were "
+          "removed: see [greece_removed_brands.txt](greece_removed_brands.txt).", "",
+          "## Refresh", "", "```bash",
+          "python3 -I build/import_gr.py data/sources/gr_moh_bulletin.csv RX.xlsx OTC_2025.xlsx OTC_Q*.xlsx",
+          "python3 build/build.py && python3 build/validate.py && python3 build/export_web.py", "```"]
+    open(os.path.join(ROOT, "docs/greece.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 
 
 def write_docs(records, names, problems):

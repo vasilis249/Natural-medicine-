@@ -73,8 +73,8 @@ ul.av{margin:0;padding-left:20px;font-size:14px}
 <h1>Natural Medicine Formulary</h1>
 <p id="lead">Loading the formulary…</p>
 <form class="ctl" id="f" role="search">
-<input id="q" type="search" placeholder="Medicine, brand, ATC code or plant, e.g. Panadol, metformin, ginger" autocomplete="off" aria-label="Search">
-<select id="ty" aria-label="Record type"><option value="">All records</option><option value="P">Products with strength</option><option value="C">Combinations</option><option value="B">Brands</option><option value="W">WHO substances</option></select>
+<input id="q" type="search" placeholder="Medicine, brand, barcode, ATC code or plant, e.g. Depon, metformin, ginger" autocomplete="off" aria-label="Search">
+<select id="ty" aria-label="Record type"><option value="">All records</option><option value="G">Greek products (EOF)</option><option value="P">Products with strength</option><option value="C">Combinations</option><option value="B">Brands</option><option value="W">WHO substances</option></select>
 <select id="mk" aria-label="Market"><option value="">All markets</option></select>
 </form>
 </header>
@@ -93,13 +93,14 @@ ul.av{margin:0;padding-left:20px;font-size:14px}
 <script>
 {
 const ST=[["identical","Same molecule from a natural source","#13703f"],["is_botanical","The medicine is itself herbal","#4a8f2a"],["functional","Botanical alternative with evidence","#0f7c86"],["supervised_alternative","Mild cases only, with a doctor","#c08a12"],["adjunct_only","Alongside the medicine, never instead","#b59a3a"],["no_equivalent","No reliable botanical equivalent","#7d848d"],["not_applicable","Not applicable (diagnostic, vaccine, IV)","#a9afb7"],["do_not_substitute","Critical: do not substitute","#c62a21"]];
-const TY={P:"Product",C:"Combination",B:"Brand",W:"WHO substance"};
+const TY={G:"Greek product (EOF)",P:"Product",C:"Combination",B:"Brand",W:"WHO substance"};
 const MK={US:"United States",GB:"United Kingdom",GR:"Greece",DE:"Germany",FR:"France",IT:"Italy",ES:"Spain",IN:"India",JP:"Japan",AU:"Australia",BR:"Brazil",MX:"Mexico",NL:"Netherlands",SE:"Sweden",CA:"Canada",CH:"Switzerland",NO:"Norway",IE:"Ireland",DK:"Denmark",BE:"Belgium",RU:"Russia","WHO-DDD-list":"WHO DDD list"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
-let D=[],byId=new Map(),off=new Set(),hits=[],shown=0,cur=null;
+let D=[],LK={rules:[],bots:{}},byId=new Map(),off=new Set(),hits=[],shown=0,cur=null;
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
-function hay(r){return norm([r.n,r.b,r.a,r.g,r.i,(r.f||[]).map(c=>c[0]).join(" ")].join(" "))}
+const bot=id=>LK.bots[id]||[id,"oral","",[]];
+function hay(r){return norm([r.n,r.b,r.a,r.g,r.i,r.u,r.z,(r.pk||[]).map(p=>p[0]+" "+p[1]).join(" "),(r.f||[]).map(c=>bot(c[0])[0]).join(" ")].join(" "))}
 function search(){
   const q=norm($("q").value.trim()),ty=$("ty").value,mk=$("mk").value,toks=q.split(/\s+/).filter(Boolean);
   const res=[];
@@ -112,7 +113,7 @@ function search(){
       const nm=norm(r.b||r.n);
       sc=nm.startsWith(q)?0:nm.includes(q)?1:2;
     }
-    res.push([sc,"PCBW".indexOf(r.t),r]);
+    res.push([sc,"GPCBW".indexOf(r.t),r]);
   }
   res.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2].n.localeCompare(b[2].n));
   const all=res.map(x=>x[2]);
@@ -127,7 +128,7 @@ function drawBar(rs){
 }
 function more(){
   const chunk=hits.slice(shown,shown+60);shown+=chunk.length;
-  $("list").insertAdjacentHTML("beforeend",chunk.map(r=>`<li><button type="button" data-i="${esc(r.i)}" class="${cur===r.i?"sel":""}"><span class="dot" style="background:${ST[r.s][2]}"></span><span><span class="nm">${esc(r.b?r.b:r.n)}</span><br><span class="sub">${esc(r.b?r.n.replace(r.b,"").replace(/^\s*\(|\)\s*$/g,"")+" · "+(MK[r.m]||r.m):(r.g||ST[r.s][1]).slice(0,90))}</span></span><span class="tag">${TY[r.t]}<br>${esc(r.a)}</span></button></li>`).join(""));
+  $("list").insertAdjacentHTML("beforeend",chunk.map(r=>`<li><button type="button" data-i="${esc(r.i)}" class="${cur===r.i?"sel":""}"><span class="dot" style="background:${ST[r.s][2]}"></span><span><span class="nm">${esc(r.b?r.b:r.n)}</span><br><span class="sub">${esc(r.t==="G"?r.n.replace(r.b,"").trim()+(r.pk&&r.pk[0][3]?" · €"+r.pk[0][3]:"")+(r.y==="yes"?" · Rx":" · OTC"):r.b?r.n.replace(r.b,"").replace(/^\s*\(|\)\s*$/g,"")+" · "+(MK[r.m]||r.m):(r.g||ST[r.s][1]).slice(0,90))}</span></span><span class="tag">${TY[r.t]}<br>${esc(r.a)}</span></button></li>`).join(""));
   $("more").hidden=shown>=hits.length;
 }
 function sheet(id){
@@ -135,25 +136,30 @@ function sheet(id){
   const r=r0.t==="B"&&r0.p?byId.get(r0.p)||r0:r0,s=ST[r0.s];
   document.querySelectorAll("#list button").forEach(b=>b.classList.toggle("sel",b.dataset.i===id));
   let h=`<button id="back" type="button">Back to results</button><h2>${esc(r0.b||r.n)}</h2>`;
-  if(r0.b)h+=`<div class="sub">${esc(MK[r0.m]||r0.m)} brand · ${esc(r.n)}</div>`;
+  if(r0.t==="G")h+=`<div class="sub">${esc(r.n)}</div>`;else if(r0.b)h+=`<div class="sub">${esc(MK[r0.m]||r0.m)} brand · ${esc(r.n)}</div>`;
   h+=`<span class="badge" style="background:${s[2]}">${esc(s[1])}</span>`;
   h+=`<dl class="meta"><dt>Record</dt><dd>${esc(r0.i)} · ${TY[r0.t]}</dd><dt>ATC</dt><dd>${esc(r.a)}</dd>`;
   if(r.x)h+=`<dt>Chemistry</dt><dd>${esc(r.x)}</dd>`;
   if(r.d)h+=`<dt>WHO daily dose</dt><dd>${esc(r.d)}</dd>`;
   if(r0.q)h+=`<dt>Strengths</dt><dd>${esc(r0.q)}</dd>`;
   if(r.g)h+=`<dt>Brands</dt><dd>${esc(r.g)}</dd>`;
+  if(r.u)h+=`<dt>Active substance</dt><dd>${esc(r.u)}</dd>`;
+  if(r.y)h+=`<dt>Prescription</dt><dd>${esc(r.y)}</dd>`;
+  if(r.z)h+=`<dt>Licence holder</dt><dd>${esc(r.z)}</dd>`;
   h+=`</dl>`;
+  if(r.pk)h+=`<h3>Packs on the Greek market</h3><div class="scroll"><table class="stack"><thead><tr><th>EOF code</th><th>Barcode</th><th>Pack</th><th>Retail €</th><th>Reimbursed</th></tr></thead><tbody>`+r.pk.map(p=>`<tr><td data-l="EOF code">${esc(p[0])}</td><td data-l="Barcode">${esc(p[1])}</td><td data-l="Pack">${esc(p[2])}</td><td data-l="Retail €" class="amt">${esc(p[3])}</td><td data-l="Reimbursed">${esc(p[4])}</td></tr>`).join("")+`</tbody></table></div><p class="sub">Source: Greek Ministry of Health price bulletins (EOF-authorised medicines).</p>`;
   if(r.h)h+=`<h3>Active ingredients</h3><ul class="av">${r.h.map(x=>`<li>${esc(x[0])} ${esc(x[1])} <span class="sub">· ${esc(ST[x[2]][1])}</span></li>`).join("")}</ul>`;
   if(r0.s===7)h+=`<div class="warn"><b>Do not replace this medicine with plants.</b> Stopping or substituting it can cause serious harm. Botanicals below, if any, are listed only as interactions to avoid.</div>`;
   if(r.f){
     h+=`<h3>Natural formula (adult dose)</h3><div class="scroll"><table class="stack"><thead><tr><th>Botanical</th><th>Amount per dose</th><th>Route</th><th>Evidence</th><th>Replaces</th></tr></thead><tbody>`+
-    r.f.map(c=>`<tr><td data-l="Botanical">${esc(c[0])}${c[5]?`<div class="sub">${esc(c[5])}</div>`:""}${c[6]?`<div class="sub">${esc(c[6])}</div>`:""}${(c[7]||[]).map(d=>`<div class="sub"><a href="https://doi.org/${esc(d)}">doi:${esc(d)}</a></div>`).join("")}</td><td class="amt" data-l="Amount">${esc(c[1])}</td><td data-l="Route">${esc(c[2])}</td><td data-l="Evidence">${esc(c[3])}</td><td data-l="Replaces">${esc(c[4])}</td></tr>`).join("")+`</tbody></table></div>`;
+    r.f.map(c=>{const b=bot(c[0]);return `<tr><td data-l="Botanical">${esc(b[0])}${c[3]?`<div class="sub">${esc(c[3])}</div>`:""}${c[4]?`<div class="sub">${esc(c[4])}</div>`:""}${(b[3]||[]).map(d=>`<div class="sub"><a href="https://doi.org/${esc(d)}">doi:${esc(d)}</a></div>`).join("")}</td><td class="amt" data-l="Amount">${esc(c[1])}</td><td data-l="Route">${esc(b[1])}</td><td data-l="Evidence">${esc(b[2])}</td><td data-l="Replaces">${esc(c[2])}</td></tr>`}).join("")+`</tbody></table></div>`;
   }
   if(r.c)h+=`<div class="note">${esc(r.c)}</div>`;
   if(r.k)h+=`<div class="note">${esc(r.k)}</div>`;
-  if(r.v)h+=`<h3>Herbs and supplements to avoid with this medicine</h3><ul class="av">${r.v.map(v=>`<li>${esc(v)}</li>`).join("")}</ul>`;
-  if(r.r)h+=`<h3>Why</h3><p style="font-size:14px;margin:0">${esc(r.r)}</p>`;
-  if(r.e)h+=`<p class="sub">${esc(r.e)}</p>`;
+  const ru=r.r!=null?LK.rules[r.r]||[]:[];
+  if(ru[1]&&ru[1].length)h+=`<h3>Herbs and supplements to avoid with this medicine</h3><ul class="av">${ru[1].map(v=>`<li>${esc(v)}</li>`).join("")}</ul>`;
+  if(ru[0])h+=`<h3>Why</h3><p style="font-size:14px;margin:0">${esc(ru[0])}</p>`;
+  if(ru[2])h+=`<p class="sub">${esc(ru[2])}</p>`;
   if(r.o)h+=`<h3>Natural origin of the molecule</h3><p style="font-size:14px;margin:0">${esc(r.o)}</p>`;
   h+=`<p class="small">Evidence grades: A = systematic reviews, B = randomised trials, C = traditional use or mixed results, D = negative. Research reference, not medical advice: never change a prescribed medicine without your doctor.</p>`;
   $("sheet").innerHTML=h;
@@ -170,13 +176,14 @@ $("ty").addEventListener("change",search);$("mk").addEventListener("change",sear
 $("f").addEventListener("submit",e=>e.preventDefault());
 window.addEventListener("hashchange",()=>{const id=location.hash.slice(1);if(byId.has(id))sheet(id)});
 async function load(){
+  LK=await (await fetch("lookups.json")).json();
   const res=await fetch("medicines.json");const rd=res.body.getReader();const parts=[];let got=0;
   for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$("lead").textContent=`Loading the formulary… ${(got/1048576).toFixed(1)} MB`}
   const txt=new TextDecoder().decode(await new Blob(parts).arrayBuffer());
   D=JSON.parse(txt);D.forEach(r=>{r._h=hay(r);byId.set(r.i,r)});
   const counts={};D.forEach(r=>{if(r.m)counts[r.m]=(counts[r.m]||0)+1});
   $("mk").insertAdjacentHTML("beforeend",Object.keys(counts).sort((a,b)=>counts[b]-counts[a]).map(k=>`<option value="${esc(k)}">${esc(MK[k]||k)} (${counts[k]})</option>`).join(""));
-  $("lead").textContent=`${D.length.toLocaleString()} medicines, combinations, international brands and WHO substances, each mapped to its botanical counterpart with doses, or marked as one you must not substitute.`;
+  $("lead").textContent=`${D.length.toLocaleString()} medicines: every EOF-authorised Greek product, international products, combinations, brands and WHO substances, each mapped to its botanical counterpart with doses, or marked as one you must not substitute.`;
   const h=location.hash.slice(1);
   if(byId.has(h)){search();sheet(h)}else{$("q").value="Panadol";search();sheet("NM-C00001")}
 }

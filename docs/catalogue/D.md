@@ -49,7 +49,7 @@ Brands: Pevaryl (FR), Pevaryl (GB), Pevaryl (GR)
 
 Topical antifungals for athlete's foot and fungal skin infections.
 
-Brands: Nizoral (GB), Nizoral (GR), Nizoral (US)
+Brands: Nizoral (GB), Nizoral (US)
 
 | Product | Natural formula |
 |---|---|
@@ -62,7 +62,7 @@ Brands: Nizoral (GB), Nizoral (GR), Nizoral (US)
 
 Topical antifungals for athlete's foot and fungal skin infections.
 
-Brands: Canesten Extra (DE), Mycospor (GR)
+Brands: Canesten Extra (DE)
 
 | Product | Natural formula |
 |---|---|
@@ -74,7 +74,7 @@ Brands: Canesten Extra (DE), Mycospor (GR)
 
 Topical antifungals for athlete's foot and fungal skin infections.
 
-Brands: Dermofix (ES), Dermofix (GR), Ertaczo (US)
+Brands: Dermofix (ES), Ertaczo (US)
 
 | Product | Natural formula |
 |---|---|
@@ -90,7 +90,7 @@ Brands: Compound W (US), Occlusal (GB), Salactol (GB)
 
 | Product | Natural formula |
 |---|---|
-| salicylic acid 17 % oral solution | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
+| salicylic acid 17 % oral solution |  |
 | salicylic acid 40 % plaster | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
 
 ## ciclopirox `D01AE14`
@@ -99,7 +99,7 @@ Brands: Compound W (US), Occlusal (GB), Salactol (GB)
 
 Topical antifungals for athlete's foot and fungal skin infections.
 
-Brands: Batrafen (DE), Batrafen (GR), Penlac (US)
+Brands: Batrafen (DE), Penlac (US)
 
 | Product | Natural formula |
 |---|---|
@@ -187,7 +187,7 @@ Brands: Balneum (GB), Calmurid (GB), Eucerin UreaRepair (DE)
 
 Wound and ulcer preparations.
 
-Brands: Bepanthen (DE), Bepanthol (GR)
+Brands: Bepanthen (DE)
 
 | Product | Natural formula |
 |---|---|
@@ -247,7 +247,7 @@ Brands: Neutrogena T/Gel (US), Polytar (GB)
 
 Topical antipsoriatics (mild psoriasis).
 
-Brands: Daivonex (DE), Daivonex (GR), Dovonex (GB), Dovonex (US)
+Brands: Daivonex (DE), Dovonex (GB), Dovonex (US)
 
 | Product | Natural formula |
 |---|---|
@@ -272,7 +272,7 @@ Brands: Tazorac (US), Zorac (GB)
 
 Topical antipsoriatics (mild psoriasis). | Topical corticosteroids: for MILD eczema/dermatitis botanicals may help; moderate–severe eczema needs steroids.
 
-Brands: Daivobet (GR), Dovobet (GB), Enstilar (GB), Taclonex (US)
+Brands: Dovobet (GB), Enstilar (GB), Taclonex (US)
 
 | Product | Natural formula |
 |---|---|
@@ -375,7 +375,7 @@ Brands: Condyline (GB), Warticon (GB)
 | Product | Natural formula |
 |---|---|
 | podophyllotoxin 0.15 % cream | Lemon balm cream (Melissa officinalis) - **apply 2–4 times daily from first tingle** |
-| podophyllotoxin 0.5 % oral solution | Lemon balm cream (Melissa officinalis) - **apply 2–4 times daily from first tingle** |
+| podophyllotoxin 0.5 % oral solution |  |
 
 ## imiquimod `D06BB10`
 
@@ -409,7 +409,7 @@ Brands: Cortizone-10 (US), Fenistil Hydrocort (DE), Hc45 (GB)
 
 Topical corticosteroids: for MILD eczema/dermatitis botanicals may help; moderate–severe eczema needs steroids.
 
-Brands: Eumovate (GB), Eumovate (GR)
+Brands: Eumovate (GB)
 
 | Product | Natural formula |
 |---|---|
@@ -506,7 +506,7 @@ Brands: Cutivate (GB), Cutivate (US)
 
 Topical corticosteroids: for MILD eczema/dermatitis botanicals may help; moderate–severe eczema needs steroids.
 
-Brands: Dermatop (DE), Dermatop (GR)
+Brands: Dermatop (DE)
 
 | Product | Natural formula |
 |---|---|
@@ -518,7 +518,7 @@ Brands: Dermatop (DE), Dermatop (GR)
 
 Topical corticosteroids: for MILD eczema/dermatitis botanicals may help; moderate–severe eczema needs steroids.
 
-Brands: Clobex (US), Dermoval (FR), Dermovate (GB), Dermovate (GR), Temovate (US)
+Brands: Clobex (US), Dermoval (FR), Dermovate (GB), Temovate (US)
 
 | Product | Natural formula |
 |---|---|
@@ -546,9 +546,9 @@ Brands: Hibiclens (US), Hibiscrub (GB)
 
 | Product | Natural formula |
 |---|---|
-| chlorhexidine 0.5 % oral solution | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily**<br>Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily** |
-| chlorhexidine 2 % oral solution | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily**<br>Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily** |
-| chlorhexidine 4 % oral solution | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily**<br>Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily** |
+| chlorhexidine 0.5 % oral solution |  |
+| chlorhexidine 2 % oral solution |  |
+| chlorhexidine 4 % oral solution |  |
 
 ## povidone-iodine `D08AG02`
 
@@ -561,7 +561,7 @@ Brands: Betadine (GB), Betadine (GR), Betadine (US)
 | Product | Natural formula |
 |---|---|
 | povidone-iodine 10 % ointment | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily**<br>Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily** |
-| povidone-iodine 10 % oral solution | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily**<br>Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily** |
+| povidone-iodine 10 % oral solution |  |
 
 ## tretinoin `D10AD01`
 
@@ -583,7 +583,7 @@ Brands: Retin-A (GB), Retin-A (US)
 
 Topical acne treatments.
 
-Brands: Differin (GB), Differin (GR), Differin (US)
+Brands: Differin (GB), Differin (US)
 
 | Product | Natural formula |
 |---|---|
@@ -671,7 +671,7 @@ Brands: Azelex (US), Finacea (GB), Finacea (US), Skinoren (DE), Skinoren (GB)
 
 Systemic isotretinoin (severe acne; strictly teratogenic - pregnancy prevention programme).
 
-Brands: Absorica (US), Claravis (US), Curacne (FR), Roaccutane (GB), Roaccutane (GR)
+Brands: Absorica (US), Claravis (US), Curacne (FR), Roaccutane (GB)
 
 | Product | Natural formula |
 |---|---|
@@ -727,8 +727,8 @@ Brands: Regaine (GB), Regaine (GR), Rogaine (US)
 
 | Product | Natural formula |
 |---|---|
-| minoxidil 2 % oral solution | Rosemary oil (Salvia rosmarinus) - **apply to scalp twice daily** |
-| minoxidil 5 % oral solution | Rosemary oil (Salvia rosmarinus) - **apply to scalp twice daily** |
+| minoxidil 2 % oral solution |  |
+| minoxidil 5 % oral solution |  |
 
 ## finasteride `D11AX10`
 

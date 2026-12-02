@@ -187,7 +187,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Isocillin (DE), Penicillin V (GR), Penicillin VK (US)
+Brands: Isocillin (DE), Penicillin VK (US)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -283,7 +283,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Tazocin (GB), Tazocin (GR), Zosyn (US)
+Brands: Tazocin (GB), Zosyn (US)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -410,7 +410,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Ceporex (GR), Keflex (GB), Keflex (US)
+Brands: Keflex (GB), Keflex (US)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -442,7 +442,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Duricef (US), Moxacef (GR)
+Brands: Duricef (US)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -457,7 +457,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Ceftin (US), Zinacef (GB), Zinacef (US), Zinnat (GB), Zinnat (GR)
+Brands: Ceftin (US), Zinacef (GB), Zinacef (US), Zinnat (GB)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -523,7 +523,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Fortaz (US), Fortum (GB), Fortum (GR), Tazicef (US)
+Brands: Fortaz (US), Fortum (GB), Tazicef (US)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -538,7 +538,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Monocef (IN), Rocephin (GB), Rocephin (GR), Rocephin (US)
+Brands: Monocef (IN), Rocephin (GB), Rocephin (US)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -571,7 +571,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Orelox (FR), Orelox (GR), Vantin (US)
+Brands: Orelox (FR), Vantin (US)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -601,7 +601,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Maxipime (GR), Maxipime (US)
+Brands: Maxipime (US)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -859,7 +859,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Ery-Tab (US), Erythrocin (GB), Erythrocin (GR), Erythrocin (US)
+Brands: Ery-Tab (US), Erythrocin (GB), Erythrocin (US)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -874,7 +874,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Rulid (FR), Rulid (GR)
+Brands: Rulid (FR)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -969,7 +969,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Amikin (GR), Amikin (US)
+Brands: Amikin (US)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -1015,7 +1015,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Noroxin (GR), Noroxin (US)
+Brands: Noroxin (US)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 
@@ -1289,7 +1289,7 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 
 ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
 
-Brands: Monuril (FR), Monuril (GB), Monuril (GR), Monurol (US)
+Brands: Monuril (FR), Monuril (GB), Monurol (US)
 
 Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
 

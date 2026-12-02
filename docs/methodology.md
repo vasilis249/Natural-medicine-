@@ -13,6 +13,11 @@
 4. **Brands.** Well-known international brands per market (US, GB, GR, DE, FR, IT, ES, IN, JP and others), each
    linked to its product record.
 
+5. **Greece (official).** All 9,665 packs in the Greek Ministry of Health price bulletins of EOF-authorised
+   medicines, grouped by EOF code (5-digit product + 2-digit presentation) into 8,181 products. The ATC code and
+   active substance come from the bulletin. Strengths are parsed from the EOF description, so same-molecule doses
+   are calculated per product.
+
 Products and brands are linked to the WHO record by exact substance name, with the ATC code as a tie-breaker.
 Build notes list every ingredient that could not be matched exactly.
 
@@ -57,7 +62,10 @@ no single formula.
   rather than implying an alternative exists.
 - Combination status = the most restrictive of (the therapeutic class of the product, each active ingredient).
   Electrolytes and buffer salts are excluded.
-- Paediatric forms (syrups, suspensions, drops, suppositories) carry a note that the botanical doses are for adults.
+- Children's forms (oral liquids, drops, suspensions, suppositories, and products named for children/infants)
+  only receive botanicals with established use in children (honey ≥1 year, ivy, thyme, marshmallow, chamomile,
+  fennel, oat, calendula, aloe, psyllium) plus same-molecule matches. Adult-only herbs such as willow bark are
+  excluded, and the validator enforces this.
 - Supervised and adjunct statuses carry an explicit condition text.
 
 ## 5. Evidence grades
@@ -71,8 +79,8 @@ no single formula.
 
 ## 6. Known limitations
 
-- Brand-to-market assignments come from expert knowledge, not a registry download (FDA, EMA and EOF data could
-  not be reached from the build environment). Verify them before you publish.
+- Greek products come from the official bulletins. Brand-to-market assignments for other countries come from expert
+  knowledge, not a registry download. Verify them before you publish.
 - Functional botanicals are not bioequivalent. Onset, strength and safety differ from the drug they replace.
 - Botanical doses assume standardised extracts. Raw herbs vary several-fold in active content.
 - No botanical in this database is established for children unless stated.
@@ -82,7 +90,6 @@ no single formula.
 
 ## 7. Next steps
 
-- Load national registries (EOF Greece, EMA, FDA NDC) when network access allows, to verify brands and add
-  generics. That would take the product count well past 10,000 marketed products.
+- Load further national registries (EMA, FDA NDC) the same way as Greece.
 - Pharmacist/physician review of the class rules, starting with the `supervised_alternative` classes.
 - Extend the botanical library (currently 88), e.g. with Greek and Mediterranean herbs that have EMA monographs.

@@ -9,7 +9,7 @@ Status key: see [coverage](../coverage.md). Doses are adult doses. Not medical a
 
 Cardiac glycosides: foxglove is lethally toxic; narrow therapeutic window.
 
-Brands: Lanoxin (GB), Lanoxin (GR), Lanoxin (US)
+Brands: Lanoxin (GB), Lanoxin (US)
 
 Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia); St John's wort (CYP3A4/P-gp induction lowers drug levels); hawthorn (additive); Siberian ginseng (assay interference)
 
@@ -26,7 +26,7 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 
 ANTIARRHYTHMICS: life-threatening arrhythmias if replaced.
 
-Brands: Rythmol (US), Rytmonorm (DE), Rytmonorm (GR)
+Brands: Rythmol (US), Rytmonorm (DE)
 
 Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia); guarana, ephedra, bitter orange (synephrine), high-dose caffeine; St John's wort (CYP3A4/P-gp induction lowers drug levels)
 
@@ -124,7 +124,7 @@ Brands: Bramox (GB), ProAmatine (US)
 
 Cardiac stimulants (adrenaline, dobutamine): emergency medicines.
 
-Brands: Anapen (DE), EpiPen (GB), EpiPen (GR), EpiPen (US), Jext (GB)
+Brands: Anapen (DE), EpiPen (GB), EpiPen (US), Jext (GB)
 
 | Product | Natural formula |
 |---|---|
@@ -139,7 +139,7 @@ Brands: Anapen (DE), EpiPen (GB), EpiPen (GR), EpiPen (US), Jext (GB)
 
 Nitrates/vasodilators for angina: chest pain needs medical treatment.
 
-Brands: GTN spray (GB), Nitrolingual (GR), Nitrolingual (US), Nitrostat (US), Transiderm-Nitro (GB)
+Brands: GTN spray (GB), Nitrolingual (US), Nitrostat (US), Transiderm-Nitro (GB)
 
 Avoid: hawthorn (additive hypotension); PDE-5 inhibitor-adulterated 'herbal' sexual products (fatal hypotension)
 
@@ -273,7 +273,7 @@ Brands: Ranexa (GB), Ranexa (US)
 
 Centrally acting antihypertensives: abrupt stop of clonidine causes rebound hypertensive crisis.
 
-Brands: Aldomet (GB), Aldomet (GR), Aldomet (US)
+Brands: Aldomet (GB), Aldomet (US)
 
 Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 
@@ -460,7 +460,7 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 
 Thiazide diuretics (hypertension): botanicals only for mild cases with monitoring.
 
-Brands: Esidrex (FR), Hydrochlorothiazide (GR), Microzide (US)
+Brands: Esidrex (FR), Microzide (US)
 
 Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)
 
@@ -521,7 +521,7 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 
 Thiazide-like diuretics (indapamide, chlortalidone).
 
-Brands: Fludex (FR), Lozol (US), Natrilix (GB), Natrilix (GR)
+Brands: Fludex (FR), Lozol (US), Natrilix (GB)
 
 Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)
 
@@ -645,7 +645,7 @@ Avoid: potassium-rich 'herbal' salts; liquorice root
 
 Peripheral vasodilators (claudication).
 
-Brands: Trental (GB), Trental (GR), Trental (US)
+Brands: Trental (GB), Trental (US)
 
 Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; willow bark / meadowsweet; high-dose fish/algal oil; St John's wort (lowers warfarin/DOAC levels); vitamin K2/natto and green-vegetable binges (warfarin); cranberry (warfarin); dong quai; feverfew
 
@@ -701,7 +701,7 @@ Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 
 BETA-BLOCKERS: used after heart attack, in heart failure and arrhythmia; abrupt stop causes rebound tachycardia/angina. For uncomplicated hypertension a doctor may consider other options.
 
-Brands: Betapace (US), Sotacor (GB), Sotahexal (GR)
+Brands: Betapace (US), Sotacor (GB)
 
 Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 
@@ -940,7 +940,7 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); grapefruit (ra
 
 Dihydropyridine calcium-channel blockers (amlodipine etc.) for hypertension.
 
-Brands: Adalat (DE), Adalat (GB), Adalat (GR), Adalat CC (US), Procardia (US)
+Brands: Adalat (DE), Adalat (GB), Adalat CC (US), Procardia (US)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); grapefruit (raises felodipine/nifedipine levels)
 
@@ -1301,7 +1301,7 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 
 ACE inhibitors/ARBs: also protect kidneys and heart (heart failure, diabetes, after heart attack) - there botanicals cannot replace them. For uncomplicated stage-1 hypertension only, with a doctor. | Dihydropyridine calcium-channel blockers (amlodipine etc.) for hypertension.
 
-Brands: Ramipril/Amlodipine (GR), Tonotec (DE)
+Brands: Tonotec (DE)
 
 Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia); potassium-rich salt substitutes (hyperkalaemia); St John's wort (CYP3A4/P-gp induction lowers drug levels); grapefruit (raises felodipine/nifedipine levels)
 
@@ -1486,7 +1486,7 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 
 ACE inhibitors/ARBs: also protect kidneys and heart (heart failure, diabetes, after heart attack) - there botanicals cannot replace them. For uncomplicated stage-1 hypertension only, with a doctor. | Thiazide diuretics (hypertension): botanicals only for mild cases with monitoring.
 
-Brands: Micardis HCT (US), MicardisPlus (GB), MicardisPlus (GR)
+Brands: Micardis HCT (US), MicardisPlus (GB)
 
 Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia); potassium-rich salt substitutes (hyperkalaemia)
 
@@ -1632,7 +1632,7 @@ Avoid: red yeast rice together with a statin (double dose); berberine (CYP inter
 
 STATINS: after a heart attack/stroke or with diabetes they reduce death; never replace there. For low-risk primary prevention a doctor may consider natural options.
 
-Brands: Lescol (GB), Lescol (GR), Lescol (US)
+Brands: Lescol (GB), Lescol (US)
 
 Avoid: red yeast rice together with a statin (double dose); berberine (CYP interactions); grapefruit (simvastatin, atorvastatin)
 
@@ -1883,7 +1883,7 @@ Avoid: red yeast rice together with a statin (double dose); berberine (CYP inter
 
 Other lipid agents (ezetimibe blocks cholesterol absorption - plant sterols act similarly). | STATINS: after a heart attack/stroke or with diabetes they reduce death; never replace there. For low-risk primary prevention a doctor may consider natural options.
 
-Brands: Ezetimibe/Rosuvastatine (FR), Rosuvastatin/Ezetimibe (GR)
+Brands: Ezetimibe/Rosuvastatine (FR)
 
 Avoid: red yeast rice together with a statin (double dose); berberine (CYP interactions); grapefruit (simvastatin, atorvastatin)
 
