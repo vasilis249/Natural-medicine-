@@ -29,6 +29,30 @@ Brands: Otriven (DE), Otrivin (GR), Otrivine (FR), Otrivine (GB)
 | xylometazoline 0.05 % nasal spray | 1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily**<br>Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 | xylometazoline 0.1 % nasal spray | 1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily**<br>Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 
+## naphazoline `R01AA08`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Nasal decongestants and nasal steroids/antiallergics.
+
+Brands: Derinox (FR), Privin (DE)
+
+| Product | Natural formula |
+|---|---|
+| naphazoline 0.05 % nasal spray | 1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily**<br>Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+
+## tramazoline `R01AA09`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Nasal decongestants and nasal steroids/antiallergics.
+
+Brands: Ellatun (DE)
+
+| Product | Natural formula |
+|---|---|
+| tramazoline 0.12 % nasal spray | 1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily**<br>Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+
 ## cromoglicic acid `R01AC01`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -53,6 +77,18 @@ Brands: Allergodil (DE), Allergodil (GR), Astelin (US), Rhinolast (GB)
 |---|---|
 | azelastine 0.1 % nasal spray | 1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily**<br>Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 | azelastine 0.15 % nasal spray | 1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily**<br>Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+
+## beclometasone `R01AD01`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Nasal decongestants and nasal steroids/antiallergics.
+
+Brands: Beconase (GB), Beconase (US)
+
+| Product | Natural formula |
+|---|---|
+| beclometasone 50 µg/dose nasal spray | 1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily**<br>Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 
 ## budesonide `R01AD05`
 
@@ -192,6 +228,30 @@ Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 | Product | Natural formula |
 |---|---|
 | phenylephrine 10 mg tablet | 1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
+
+## amylmetacresol `R02AA03`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Throat preparations.
+
+Brands: Strepsils (GB), Strepsils (GR)
+
+| Product | Natural formula |
+|---|---|
+| amylmetacresol 0.6 mg lozenge | Sage (Salvia officinalis) - **tea 1–3 g up to 3 times daily / gargle**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
+
+## benzocaine `R02AD01`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Throat preparations.
+
+Brands: Cepacol (US)
+
+| Product | Natural formula |
+|---|---|
+| benzocaine 8 mg lozenge | Sage (Salvia officinalis) - **tea 1–3 g up to 3 times daily / gargle**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
 
 ## flurbiprofen `R02AX01`
 
@@ -1180,6 +1240,49 @@ Avoid: echinacea/chamomile in Asteraceae-allergic asthmatics
 | theophylline 300 mg modified-release tablet/capsule | — |
 | theophylline 400 mg modified-release tablet/capsule | — |
 
+## aminophylline `R03DA05`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ASTHMA/COPD inhalers and tablets: asthma attacks can be fatal; no herb replaces controller or reliever inhalers.
+
+Brands: Phyllocontin (GB)
+
+Avoid: echinacea/chamomile in Asteraceae-allergic asthmatics
+
+| Product | Natural formula |
+|---|---|
+| aminophylline 225 mg modified-release tablet/capsule | — |
+| aminophylline 25 mg/mL injection | — |
+
+## doxofylline `R03DA11`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ASTHMA/COPD inhalers and tablets: asthma attacks can be fatal; no herb replaces controller or reliever inhalers.
+
+Brands: Ansimar (GR), Ansimar (IT)
+
+Avoid: echinacea/chamomile in Asteraceae-allergic asthmatics
+
+| Product | Natural formula |
+|---|---|
+| doxofylline 400 mg tablet | — |
+
+## zafirlukast `R03DC01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ASTHMA/COPD inhalers and tablets: asthma attacks can be fatal; no herb replaces controller or reliever inhalers.
+
+Brands: Accolate (US)
+
+Avoid: echinacea/chamomile in Asteraceae-allergic asthmatics
+
+| Product | Natural formula |
+|---|---|
+| zafirlukast 20 mg tablet | — |
+
 ## montelukast `R03DC03`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -1254,6 +1357,20 @@ Avoid: echinacea/chamomile in Asteraceae-allergic asthmatics
 | Product | Natural formula |
 |---|---|
 | benralizumab 30 mg prefilled pen/syringe | — |
+
+## tezepelumab `R03DX11`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ASTHMA/COPD inhalers and tablets: asthma attacks can be fatal; no herb replaces controller or reliever inhalers.
+
+Brands: Tezspire (GB), Tezspire (US)
+
+Avoid: echinacea/chamomile in Asteraceae-allergic asthmatics
+
+| Product | Natural formula |
+|---|---|
+| tezepelumab 210 mg prefilled pen/syringe | — |
 
 ## guaifenesin `R05CA03`
 
@@ -1350,6 +1467,18 @@ Brands: Mucosan (ES), Mucosolvan (DE), Mucosolvan (GR), Mucosolvan (IT)
 | ambroxol 30 mg tablet | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
 | ambroxol 30 mg/5 mL syrup | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
 
+## erdosteine `R05CB15`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Expectorants and mucolytics (ambroxol, bromhexine, acetylcysteine, guaifenesin).
+
+Brands: Erdotin (GB), Erdotin (IT)
+
+| Product | Natural formula |
+|---|---|
+| erdosteine 300 mg capsule | Ivy leaf (Hedera helix) - **35 mg twice daily (adults)**<br>Thyme (Thymus vulgaris / T. zygis) - **1–2 g herb as tea 3 times daily**<br>Pelargonium (umckaloabo) (Pelargonium sidoides) - **30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
+
 ## codeine `R05DA04`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -1364,6 +1493,18 @@ Brands: Codeine phosphate (GB)
 | codeine 30 mg tablet | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
 | codeine 60 mg tablet | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
 
+## noscapine `R05DA07`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Cough suppressants (dextromethorphan, codeine).
+
+Brands: Tussanil (CH)
+
+| Product | Natural formula |
+|---|---|
+| noscapine 15 mg tablet | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
+
 ## dextromethorphan `R05DA09`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -1377,6 +1518,18 @@ Brands: Benylin Dry (GB), Delsym (US), Robitussin CoughGels (US)
 | dextromethorphan 15 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
 | dextromethorphan 30 mg/5 mL modified-release tablet/capsule | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
 
+## pentoxyverine `R05DB05`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Cough suppressants (dextromethorphan, codeine).
+
+Brands: Sedotussin (DE)
+
+| Product | Natural formula |
+|---|---|
+| pentoxyverine 10 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
+
 ## butamirate `R05DB13`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -1389,6 +1542,18 @@ Brands: Sinecod (CH), Sinecod (GR), Sinekod (RU)
 |---|---|
 | butamirate 50 mg modified-release tablet/capsule | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
 | butamirate 7.5 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
+
+## cloperastine `R05DB21`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Cough suppressants (dextromethorphan, codeine).
+
+Brands: Flutox (ES), Seki (IT)
+
+| Product | Natural formula |
+|---|---|
+| cloperastine 17.7 mg/5 mL syrup | Honey (Honey (multifloral)) - **2.5–10 mL before bedtime**<br>Marshmallow root (Althaea officinalis) - **0.5–1 g root as cold macerate up to 4 times daily**<br>Greek mountain tea (Sideritis scardica / S. clandestina / S. raeseri) - **2–4 g in 150 mL boiling water, 3 times daily** |
 
 ## levodropropizine `R05DB27`
 
@@ -1427,6 +1592,18 @@ Brands: Benadryl (US), Nytol (GB)
 | diphenhydramine 25 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 | diphenhydramine 50 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 
+## clemastine `R06AA04`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
+
+Brands: Tavegil (DE), Tavegyl (GR)
+
+| Product | Natural formula |
+|---|---|
+| clemastine 1 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+
 ## doxylamine `R06AA09`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -1439,6 +1616,18 @@ Brands: Donormyl (FR), Unisom (US)
 |---|---|
 | doxylamine 12.5 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 | doxylamine 25 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+
+## dimenhydrinate `R06AA11`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
+
+Brands: Dramamine (GR), Dramamine (US), Vomex A (DE)
+
+| Product | Natural formula |
+|---|---|
+| dimenhydrinate 50 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 
 ## doxylamine 10 mg + pyridoxine (vit B6) 10 mg `R06AA59`
 
@@ -1463,6 +1652,19 @@ Brands: Embagyn (WHO-DDD-list)
 | Product | Natural formula |
 |---|---|
 | doxylamine 20 mg + pyridoxine (vit B6) 20 mg | — |
+
+## dimetindene `R06AB03`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
+
+Brands: Fenistil (DE), Fenistil (GR)
+
+| Product | Natural formula |
+|---|---|
+| dimetindene 1 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+| dimetindene 1 mg/mL oral drops | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 
 ## chlorphenamine `R06AB04`
 
@@ -1489,6 +1691,19 @@ Brands: Phenergan (FR), Phenergan (GB), Phenergan (US)
 |---|---|
 | promethazine 10 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 | promethazine 25 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+
+## meclozine `R06AE05`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
+
+Brands: Antivert (US), Bonamine (DE), Bonine (US)
+
+| Product | Natural formula |
+|---|---|
+| meclozine 12.5 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+| meclozine 25 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 
 ## cetirizine `R06AE07`
 
@@ -1529,6 +1744,18 @@ Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 |---|---|
 | cetirizine 5 mg + pseudoephedrine 120 mg | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily**<br>1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)) - **200 mg 3 times daily** |
 
+## cyproheptadine `R06AX02`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
+
+Brands: Periactin (GR), Periactin (US)
+
+| Product | Natural formula |
+|---|---|
+| cyproheptadine 4 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+
 ## loratadine `R06AX13`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -1566,6 +1793,18 @@ Brands: Ebastel (ES), Kestin (FR), Kestine (GR)
 |---|---|
 | ebastine 10 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 | ebastine 20 mg tablet | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
+
+## mizolastine `R06AX25`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antihistamines: for allergic rhinitis butterbur Ze 339 matched cetirizine in an RCT. Never for anaphylaxis (needs adrenaline).
+
+Brands: Mizollen (FR), Mizollen (GR)
+
+| Product | Natural formula |
+|---|---|
+| mizolastine 10 mg modified-release tablet/capsule | Butterbur (PA-free extract) (Petasites hybridus) - **Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily** |
 
 ## fexofenadine `R06AX26`
 

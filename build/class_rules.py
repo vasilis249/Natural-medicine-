@@ -54,6 +54,8 @@ rule("A02B", SUP, "PPIs/H2 blockers: botanicals only for mild, uncomplicated dys
      [("sea_algae_alginate", "reflux"), ("mastic", "functional dyspepsia"), ("liquorice_dgl", "mucosal protection"),
       ("artichoke", "fullness/bloating")], ["peppermint oil (worsens reflux)"],
      "Alarm symptoms (weight loss, vomiting blood, black stools, difficulty swallowing, age >55 new symptoms) need a doctor.")
+rule("A02BB", DNS, "Prostaglandins (misoprostol): NSAID-ulcer prevention and obstetric use; causes miscarriage - "
+     "never self-substitute or self-medicate.")
 rule("A02BX", FN, "Other reflux/ulcer agents (alginates, sucralfate, bismuth): alginate is itself a seaweed product.",
      [("sea_algae_alginate", "reflux raft"), ("mastic", "functional dyspepsia"), ("liquorice_dgl", "mucosal protection")],
      ["peppermint oil (worsens reflux)"], "Confirmed peptic ulcer needs medical treatment.")

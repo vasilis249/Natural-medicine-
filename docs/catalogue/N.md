@@ -3,6 +3,19 @@
 Status key: see [coverage](../coverage.md). Doses are adult doses. Not medical advice.
 
 
+## ketamine `N01AX03`
+
+**Not applicable (diagnostic, vaccine, IV fluid, contrast, radiopharmaceutical)**
+
+General and local anaesthetics: procedural medicines.
+
+Brands: Ketalar (GB), Ketalar (US)
+
+| Product | Natural formula |
+|---|---|
+| ketamine 10 mg/mL injection | — |
+| ketamine 50 mg/mL injection | — |
+
 ## propofol `N01AX10`
 
 **Not applicable (diagnostic, vaccine, IV fluid, contrast, radiopharmaceutical)**
@@ -112,6 +125,23 @@ Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation); krat
 | oxycodone 5 mg tablet | — |
 | oxycodone 80 mg modified-release tablet/capsule | — |
 
+## dihydrocodeine `N02AA08`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+OPIOIDS: severe pain and dependence; stopping abruptly causes withdrawal; poppy/kratom are dangerous.
+
+Brands: DF118 Forte (GB), DHC Continus (GB)
+
+Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)
+
+| Product | Natural formula |
+|---|---|
+| dihydrocodeine 120 mg modified-release tablet/capsule | — |
+| dihydrocodeine 30 mg tablet | — |
+| dihydrocodeine 60 mg modified-release tablet/capsule | — |
+| dihydrocodeine 90 mg modified-release tablet/capsule | — |
+
 ## oxycodone 10 mg + naloxone 5 mg `N02AA55`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -125,6 +155,20 @@ Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation); krat
 | Product | Natural formula |
 |---|---|
 | oxycodone 10 mg + naloxone 5 mg | — |
+
+## pethidine `N02AB02`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+OPIOIDS: severe pain and dependence; stopping abruptly causes withdrawal; poppy/kratom are dangerous.
+
+Brands: Demerol (US), Pethidine (GB)
+
+Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)
+
+| Product | Natural formula |
+|---|---|
+| pethidine 50 mg/mL injection | — |
 
 ## fentanyl `N02AB03`
 
@@ -179,6 +223,20 @@ Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation); krat
 | buprenorphine 5 µg/h transdermal patch | — |
 | buprenorphine 52.5 µg/h transdermal patch | — |
 | buprenorphine 70 µg/h transdermal patch | — |
+
+## nalbuphine `N02AF02`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+OPIOIDS: severe pain and dependence; stopping abruptly causes withdrawal; poppy/kratom are dangerous.
+
+Brands: Nubain (US)
+
+Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)
+
+| Product | Natural formula |
+|---|---|
+| nalbuphine 10 mg/mL injection | — |
 
 ## morphine 10 mg + scopolamine 0.4 mg `N02AG01`
 
@@ -937,6 +995,21 @@ Avoid: St John's wort with triptans (serotonin syndrome)
 |---|---|
 | fremanezumab 225 mg prefilled pen/syringe | Ginger (Zingiber officinale) - **250 mg dried powder at migraine onset**<br>Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Feverfew (Tanacetum parthenium) - **100 mg once daily**<br>Butterbur (PA-free extract) (Petasites hybridus) - **PA-free root extract 75 mg twice daily** |
 
+## pizotifen `N02CX01`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antimigraine preparations.
+
+Brands: Sanomigran (GB)
+
+Avoid: St John's wort with triptans (serotonin syndrome)
+
+| Product | Natural formula |
+|---|---|
+| pizotifen 0.5 mg tablet | Ginger (Zingiber officinale) - **250 mg dried powder at migraine onset**<br>Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Feverfew (Tanacetum parthenium) - **100 mg once daily**<br>Butterbur (PA-free extract) (Petasites hybridus) - **PA-free root extract 75 mg twice daily** |
+| pizotifen 1.5 mg tablet | Ginger (Zingiber officinale) - **250 mg dried powder at migraine onset**<br>Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min**<br>Feverfew (Tanacetum parthenium) - **100 mg once daily**<br>Butterbur (PA-free extract) (Petasites hybridus) - **PA-free root extract 75 mg twice daily** |
+
 ## phenobarbital `N03AA02`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -953,6 +1026,21 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizur
 | phenobarbital 15 mg tablet | — |
 | phenobarbital 30 mg tablet | — |
 | phenobarbital 60 mg tablet | — |
+
+## primidone `N03AA03`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIEPILEPTICS: stopping causes seizures and status epilepticus (can be fatal).
+
+Brands: Mysoline (GB), Mysoline (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizure reports, lowers valproate/phenytoin); high-dose sage, rosemary, eucalyptus oil (thujone/camphor); evening primrose oil (seizure threshold - weak); unlicensed CBD products
+
+| Product | Natural formula |
+|---|---|
+| primidone 250 mg tablet | — |
+| primidone 50 mg tablet | — |
 
 ## phenytoin `N03AB02`
 
@@ -1030,6 +1118,38 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizur
 | oxcarbazepine 300 mg tablet | — |
 | oxcarbazepine 600 mg tablet | — |
 
+## rufinamide `N03AF03`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIEPILEPTICS: stopping causes seizures and status epilepticus (can be fatal).
+
+Brands: Banzel (US), Inovelon (GB)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizure reports, lowers valproate/phenytoin); high-dose sage, rosemary, eucalyptus oil (thujone/camphor); evening primrose oil (seizure threshold - weak); unlicensed CBD products
+
+| Product | Natural formula |
+|---|---|
+| rufinamide 100 mg tablet | — |
+| rufinamide 200 mg tablet | — |
+| rufinamide 400 mg tablet | — |
+
+## eslicarbazepine `N03AF04`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIEPILEPTICS: stopping causes seizures and status epilepticus (can be fatal).
+
+Brands: Aptiom (US), Zebinix (GB)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizure reports, lowers valproate/phenytoin); high-dose sage, rosemary, eucalyptus oil (thujone/camphor); evening primrose oil (seizure threshold - weak); unlicensed CBD products
+
+| Product | Natural formula |
+|---|---|
+| eslicarbazepine 200 mg tablet | — |
+| eslicarbazepine 400 mg tablet | — |
+| eslicarbazepine 800 mg tablet | — |
+
 ## valproic acid `N03AG01`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -1046,6 +1166,21 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizur
 | valproic acid 300 mg modified-release tablet/capsule | — |
 | valproic acid 500 mg modified-release tablet/capsule | — |
 | valproic acid 500 mg tablet | — |
+
+## vigabatrin `N03AG04`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIEPILEPTICS: stopping causes seizures and status epilepticus (can be fatal).
+
+Brands: Sabril (GB), Sabril (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizure reports, lowers valproate/phenytoin); high-dose sage, rosemary, eucalyptus oil (thujone/camphor); evening primrose oil (seizure threshold - weak); unlicensed CBD products
+
+| Product | Natural formula |
+|---|---|
+| vigabatrin 500 mg sachet | — |
+| vigabatrin 500 mg tablet | — |
 
 ## lamotrigine `N03AX09`
 
@@ -1115,18 +1250,34 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizur
 | zonisamide 25 mg capsule | — |
 | zonisamide 50 mg capsule | — |
 
+## stiripentol `N03AX17`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIEPILEPTICS: stopping causes seizures and status epilepticus (can be fatal).
+
+Brands: Diacomit (GB), Diacomit (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizure reports, lowers valproate/phenytoin); high-dose sage, rosemary, eucalyptus oil (thujone/camphor); evening primrose oil (seizure threshold - weak); unlicensed CBD products
+
+| Product | Natural formula |
+|---|---|
+| stiripentol 250 mg capsule | — |
+| stiripentol 500 mg capsule | — |
+
 ## lacosamide `N03AX18`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
 
 ANTIEPILEPTICS: stopping causes seizures and status epilepticus (can be fatal).
 
-Brands: Vimpat (GB), Vimpat (US)
+Brands: Vimpat (US)
 
 Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); ginkgo (seizure reports, lowers valproate/phenytoin); high-dose sage, rosemary, eucalyptus oil (thujone/camphor); evening primrose oil (seizure threshold - weak); unlicensed CBD products
 
 | Product | Natural formula |
 |---|---|
+| lacosamide 10 mg/mL injection | — |
 | lacosamide 100 mg tablet | — |
 | lacosamide 150 mg tablet | — |
 | lacosamide 200 mg tablet | — |
@@ -1371,6 +1522,20 @@ Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St Jo
 | pramipexole 0.7 mg tablet | — |
 | pramipexole 1.05 mg modified-release tablet/capsule | — |
 
+## apomorphine `N04BC07`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTI-PARKINSON drugs: abrupt stop risks a life-threatening hyperthermia syndrome.
+
+Brands: APO-go (GB), Apokyn (US)
+
+Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St John's wort with MAO-B inhibitors
+
+| Product | Natural formula |
+|---|---|
+| apomorphine 10 mg/mL prefilled pen/syringe | — |
+
 ## rotigotine `N04BC09`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -1417,6 +1582,35 @@ Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St Jo
 |---|---|
 | rasagiline 1 mg tablet | — |
 
+## safinamide `N04BD03`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTI-PARKINSON drugs: abrupt stop risks a life-threatening hyperthermia syndrome.
+
+Brands: Xadago (GB), Xadago (US)
+
+Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St John's wort with MAO-B inhibitors
+
+| Product | Natural formula |
+|---|---|
+| safinamide 100 mg tablet | — |
+| safinamide 50 mg tablet | — |
+
+## tolcapone `N04BX01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTI-PARKINSON drugs: abrupt stop risks a life-threatening hyperthermia syndrome.
+
+Brands: Tasmar (US)
+
+Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St John's wort with MAO-B inhibitors
+
+| Product | Natural formula |
+|---|---|
+| tolcapone 100 mg tablet | — |
+
 ## entacapone `N04BX02`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -1430,6 +1624,21 @@ Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St Jo
 | Product | Natural formula |
 |---|---|
 | entacapone 200 mg tablet | — |
+
+## opicapone `N04BX04`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTI-PARKINSON drugs: abrupt stop risks a life-threatening hyperthermia syndrome.
+
+Brands: Ongentys (GB), Ongentys (US)
+
+Avoid: Mucuna pruriens self-medication (uncontrolled levodopa dose); kava; St John's wort with MAO-B inhibitors
+
+| Product | Natural formula |
+|---|---|
+| opicapone 25 mg capsule | — |
+| opicapone 50 mg capsule | — |
 
 ## chlorpromazine `N05AA01`
 
@@ -1446,6 +1655,66 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephed
 | chlorpromazine 100 mg tablet | — |
 | chlorpromazine 25 mg tablet | — |
 | chlorpromazine 50 mg tablet | — |
+
+## levomepromazine `N05AA02`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIPSYCHOTICS: relapse of psychosis; no botanical equivalent.
+
+Brands: Nozinan (FR), Nozinan (GB)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| levomepromazine 25 mg tablet | — |
+| levomepromazine 25 mg/mL injection | — |
+
+## fluphenazine `N05AB02`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIPSYCHOTICS: relapse of psychosis; no botanical equivalent.
+
+Brands: Modecate (GB), Prolixin (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| fluphenazine 25 mg/mL depot injection | — |
+
+## perphenazine `N05AB03`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIPSYCHOTICS: relapse of psychosis; no botanical equivalent.
+
+Brands: Trilafon (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| perphenazine 2 mg tablet | — |
+| perphenazine 4 mg tablet | — |
+| perphenazine 8 mg tablet | — |
+
+## prochlorperazine `N05AB04`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIPSYCHOTICS: relapse of psychosis; no botanical equivalent.
+
+Brands: Buccastem (GB), Compro (US), Stemetil (GB)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| prochlorperazine 3 mg buccal tablet | — |
+| prochlorperazine 5 mg tablet | — |
 
 ## haloperidol `N05AD01`
 
@@ -1497,6 +1766,40 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephed
 | lurasidone 20 mg tablet | — |
 | lurasidone 40 mg tablet | — |
 | lurasidone 80 mg tablet | — |
+
+## flupentixol `N05AF01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIPSYCHOTICS: relapse of psychosis; no botanical equivalent.
+
+Brands: Depixol (GB), Fluanxol (DE), Fluanxol (GB)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| flupentixol 0.5 mg tablet | — |
+| flupentixol 1 mg tablet | — |
+| flupentixol 20 mg/mL depot injection | — |
+| flupentixol 3 mg tablet | — |
+
+## zuclopenthixol `N05AF05`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIPSYCHOTICS: relapse of psychosis; no botanical equivalent.
+
+Brands: Ciatyl-Z (DE), Clopixol (GB)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| zuclopenthixol 10 mg tablet | — |
+| zuclopenthixol 2 mg tablet | — |
+| zuclopenthixol 200 mg/mL depot injection | — |
+| zuclopenthixol 25 mg tablet | — |
 
 ## clozapine `N05AH02`
 
@@ -1554,6 +1857,21 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephed
 | quetiapine 400 mg modified-release tablet/capsule | — |
 | quetiapine 50 mg modified-release tablet/capsule | — |
 
+## asenapine `N05AH05`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIPSYCHOTICS: relapse of psychosis; no botanical equivalent.
+
+Brands: Saphris (US), Sycrest (GB)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| asenapine 10 mg sublingual tablet | — |
+| asenapine 5 mg sublingual tablet | — |
+
 ## sulpiride `N05AL01`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -1568,6 +1886,20 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephed
 |---|---|
 | sulpiride 200 mg tablet | — |
 | sulpiride 50 mg tablet | — |
+
+## tiapride `N05AL03`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIPSYCHOTICS: relapse of psychosis; no botanical equivalent.
+
+Brands: Tiapridal (FR), Tiapridex (DE)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| tiapride 100 mg tablet | — |
 
 ## amisulpride `N05AL05`
 
@@ -1585,6 +1917,20 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephed
 | amisulpride 200 mg tablet | — |
 | amisulpride 400 mg tablet | — |
 | amisulpride 50 mg tablet | — |
+
+## levosulpiride `N05AL07`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIPSYCHOTICS: relapse of psychosis; no botanical equivalent.
+
+Brands: Levopraid (GR), Levopraid (IT)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| levosulpiride 25 mg tablet | — |
 
 ## lithium `N05AN01`
 
@@ -1675,6 +2021,24 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephed
 | cariprazine 4.5 mg capsule | — |
 | cariprazine 6 mg capsule | — |
 
+## brexpiprazole `N05AX16`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIPSYCHOTICS: relapse of psychosis; no botanical equivalent.
+
+Brands: Rexulti (GB), Rexulti (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| brexpiprazole 0.5 mg tablet | — |
+| brexpiprazole 1 mg tablet | — |
+| brexpiprazole 2 mg tablet | — |
+| brexpiprazole 3 mg tablet | — |
+| brexpiprazole 4 mg tablet | — |
+
 ## diazepam `N05BA01`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -1694,6 +2058,22 @@ Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
 | diazepam 5 mg tablet | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | diazepam 5 mg/mL injection | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
+## chlordiazepoxide `N05BA02`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Anxiolytics: lavender oil (Silexan) has RCT evidence comparable to lorazepam/paroxetine for GAD. Benzodiazepines must be tapered by a doctor (abrupt stop can cause seizures).
+
+Brands: Librium (GB), Librium (US)
+
+Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
+
+| Product | Natural formula |
+|---|---|
+| chlordiazepoxide 10 mg capsule | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| chlordiazepoxide 25 mg capsule | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| chlordiazepoxide 5 mg capsule | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
 ## oxazepam `N05BA04`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -1709,6 +2089,21 @@ Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
 | oxazepam 10 mg tablet | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | oxazepam 15 mg tablet | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | oxazepam 30 mg tablet | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## clorazepate `N05BA05`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Anxiolytics: lavender oil (Silexan) has RCT evidence comparable to lorazepam/paroxetine for GAD. Benzodiazepines must be tapered by a doctor (abrupt stop can cause seizures).
+
+Brands: Tranxene (FR), Tranxene (GR)
+
+Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
+
+| Product | Natural formula |
+|---|---|
+| clorazepate 10 mg capsule | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| clorazepate 5 mg capsule | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
 ## lorazepam `N05BA06`
 
@@ -1741,6 +2136,20 @@ Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
 | bromazepam 1.5 mg tablet | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | bromazepam 3 mg tablet | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | bromazepam 6 mg tablet | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## clobazam `N05BA09`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Anxiolytics: lavender oil (Silexan) has RCT evidence comparable to lorazepam/paroxetine for GAD. Benzodiazepines must be tapered by a doctor (abrupt stop can cause seizures).
+
+Brands: Frisium (GB), Frisium (GR), Onfi (US)
+
+Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
+
+| Product | Natural formula |
+|---|---|
+| clobazam 10 mg tablet | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
 ## alprazolam `N05BA12`
 
@@ -1805,6 +2214,50 @@ Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
 | Product | Natural formula |
 |---|---|
 | lavandulae aetheroleum 80 mg capsule | Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
+
+## nitrazepam `N05CD02`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Hypnotics/sedatives: botanicals for mild insomnia; long-term z-drugs/benzodiazepines need a supervised taper.
+
+Brands: Mogadon (GB)
+
+Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
+
+| Product | Natural formula |
+|---|---|
+| nitrazepam 5 mg tablet | Valerian + hops (Valeriana officinalis + Humulus lupulus) - **500 mg valerian + 120 mg hops extract before bedtime**<br>Valerian root (Valeriana officinalis) - **400–600 mg 30–60 min before bedtime**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## triazolam `N05CD05`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Hypnotics/sedatives: botanicals for mild insomnia; long-term z-drugs/benzodiazepines need a supervised taper.
+
+Brands: Halcion (GR), Halcion (US)
+
+Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
+
+| Product | Natural formula |
+|---|---|
+| triazolam 0.125 mg tablet | Valerian + hops (Valeriana officinalis + Humulus lupulus) - **500 mg valerian + 120 mg hops extract before bedtime**<br>Valerian root (Valeriana officinalis) - **400–600 mg 30–60 min before bedtime**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| triazolam 0.25 mg tablet | Valerian + hops (Valeriana officinalis + Humulus lupulus) - **500 mg valerian + 120 mg hops extract before bedtime**<br>Valerian root (Valeriana officinalis) - **400–600 mg 30–60 min before bedtime**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## lormetazepam `N05CD06`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Hypnotics/sedatives: botanicals for mild insomnia; long-term z-drugs/benzodiazepines need a supervised taper.
+
+Brands: Noctamid (DE), Noctamid (GR)
+
+Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
+
+| Product | Natural formula |
+|---|---|
+| lormetazepam 1 mg tablet | Valerian + hops (Valeriana officinalis + Humulus lupulus) - **500 mg valerian + 120 mg hops extract before bedtime**<br>Valerian root (Valeriana officinalis) - **400–600 mg 30–60 min before bedtime**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| lormetazepam 2 mg tablet | Valerian + hops (Valeriana officinalis + Humulus lupulus) - **500 mg valerian + 120 mg hops extract before bedtime**<br>Valerian root (Valeriana officinalis) - **400–600 mg 30–60 min before bedtime**<br>Passionflower (Passiflora incarnata) - **tea 1–2 g up to 4 times daily / extract per monograph**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
 ## temazepam `N05CD07`
 
@@ -1976,6 +2429,36 @@ Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin synd
 | clomipramine 25 mg capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | clomipramine 75 mg modified-release tablet/capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
+## opipramol `N06AA05`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
+
+Brands: Insidon (DE)
+
+Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
+
+| Product | Natural formula |
+|---|---|
+| opipramol 100 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| opipramol 50 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## trimipramine `N06AA06`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
+
+Brands: Stangyl (DE), Surmontil (FR)
+
+Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
+
+| Product | Natural formula |
+|---|---|
+| trimipramine 100 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| trimipramine 25 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
 ## amitriptyline `N06AA09`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -2006,6 +2489,39 @@ Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin synd
 |---|---|
 | nortriptyline 10 mg capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | nortriptyline 25 mg capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## doxepin `N06AA12`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
+
+Brands: Aponal (DE), Silenor (US)
+
+Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
+
+| Product | Natural formula |
+|---|---|
+| doxepin 10 mg capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| doxepin 25 mg capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| doxepin 3 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| doxepin 50 mg capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| doxepin 6 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## dosulepin `N06AA16`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
+
+Brands: Prothiaden (GB)
+
+Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
+
+| Product | Natural formula |
+|---|---|
+| dosulepin 25 mg capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| dosulepin 75 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
 ## fluoxetine `N06AB03`
 
@@ -2103,6 +2619,20 @@ Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin synd
 | escitalopram 20 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | escitalopram 5 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
+## phenelzine `N06AF03`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
+
+Brands: Nardil (GB), Nardil (US)
+
+Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
+
+| Product | Natural formula |
+|---|---|
+| phenelzine 15 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
 ## moclobemide `N06AG02`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -2117,6 +2647,21 @@ Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin synd
 |---|---|
 | moclobemide 150 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | moclobemide 300 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## mianserin `N06AX03`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
+
+Brands: Mianserin (GB), Tolvon (NL)
+
+Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
+
+| Product | Natural formula |
+|---|---|
+| mianserin 10 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| mianserin 30 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
 ## trazodone `N06AX05`
 
@@ -2168,6 +2713,20 @@ Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin synd
 | bupropion 150 mg modified-release tablet/capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | bupropion 300 mg modified-release tablet/capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
+## tianeptine `N06AX14`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
+
+Brands: Stablon (FR), Stablon (GR)
+
+Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
+
+| Product | Natural formula |
+|---|---|
+| tianeptine 12.5 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
 ## venlafaxine `N06AX16`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -2183,6 +2742,35 @@ Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin synd
 | venlafaxine 150 mg modified-release tablet/capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | venlafaxine 37.5 mg modified-release tablet/capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | venlafaxine 75 mg modified-release tablet/capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## milnacipran `N06AX17`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
+
+Brands: Ixel (FR), Savella (US)
+
+Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
+
+| Product | Natural formula |
+|---|---|
+| milnacipran 25 mg capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| milnacipran 50 mg capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## reboxetine `N06AX18`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
+
+Brands: Edronax (GB), Edronax (GR)
+
+Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
+
+| Product | Natural formula |
+|---|---|
+| reboxetine 4 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
 ## duloxetine `N06AX21`
 
@@ -2229,6 +2817,22 @@ Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin synd
 | desvenlafaxine 100 mg modified-release tablet/capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | desvenlafaxine 50 mg modified-release tablet/capsule | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
+## vilazodone `N06AX24`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
+
+Brands: Viibryd (US)
+
+Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
+
+| Product | Natural formula |
+|---|---|
+| vilazodone 10 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| vilazodone 20 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| vilazodone 40 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
 ## hyperici herba `N06AX25`
 
 **The medicine IS a herbal preparation**
@@ -2261,6 +2865,35 @@ Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin synd
 | vortioxetine 15 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | vortioxetine 20 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | vortioxetine 5 mg tablet | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## esketamine `N06AX27`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ANTIDEPRESSANTS: for MILD–MODERATE depression St John's wort and saffron have evidence comparable to SSRIs. Severe depression, suicidal thoughts, bipolar disorder: doctor only. Switching needs a supervised taper.
+
+Brands: Spravato (GB), Spravato (US)
+
+Avoid: St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome)
+
+| Product | Natural formula |
+|---|---|
+| esketamine 28 mg nasal spray | St John's wort (Hypericum perforatum) - **300 mg three times daily**<br>Saffron (Crocus sativus) - **15 mg twice daily**<br>Lavender oil (Silexan) (Lavandula angustifolia) - **80 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## dexamfetamine `N06BA02`
+
+**No reliable botanical equivalent - use the medicine**
+
+Psychostimulants and nootropics (ADHD, narcolepsy): no botanical equivalent.
+
+Brands: Amfexa (GB), Zenzedi (US)
+
+Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| dexamfetamine 10 mg tablet | — |
+| dexamfetamine 5 mg tablet | — |
 
 ## methylphenidate `N06BA04`
 
@@ -2597,6 +3230,18 @@ Brands: Champix (GB), Champix (GR), Chantix (US)
 | varenicline 0.5 mg tablet | — |
 | varenicline 1 mg tablet | — |
 
+## cytisinicline `N07BA04`
+
+**No reliable botanical equivalent - use the medicine**
+
+Nicotine replacement: nicotine comes from tobacco, but only licensed replacement products are safe.
+
+Brands: Desmoxan (PL), Tabex (BG)
+
+| Product | Natural formula |
+|---|---|
+| cytisinicline 1.5 mg tablet | — |
+
 ## disulfiram `N07BB01`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -2724,6 +3369,19 @@ Brands: Stugeron (GB), Stugeron (GR)
 |---|---|
 | cinnarizine 15 mg tablet | Ginger (Zingiber officinale) - **500 mg–1 g dried powder (motion sickness: 1 g 30–60 min before travel)**<br>Ginkgo leaf extract (Ginkgo biloba) - **120 mg twice daily** |
 | cinnarizine 25 mg tablet | Ginger (Zingiber officinale) - **500 mg–1 g dried powder (motion sickness: 1 g 30–60 min before travel)**<br>Ginkgo leaf extract (Ginkgo biloba) - **120 mg twice daily** |
+
+## flunarizine `N07CA03`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antivertigo preparations.
+
+Brands: Sibelium (BE), Sibelium (GR)
+
+| Product | Natural formula |
+|---|---|
+| flunarizine 10 mg capsule | Ginger (Zingiber officinale) - **500 mg–1 g dried powder (motion sickness: 1 g 30–60 min before travel)**<br>Ginkgo leaf extract (Ginkgo biloba) - **120 mg twice daily** |
+| flunarizine 5 mg capsule | Ginger (Zingiber officinale) - **500 mg–1 g dried powder (motion sickness: 1 g 30–60 min before travel)**<br>Ginkgo leaf extract (Ginkgo biloba) - **120 mg twice daily** |
 
 ## riluzole `N07XX02`
 

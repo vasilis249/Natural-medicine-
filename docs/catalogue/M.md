@@ -39,6 +39,37 @@ Avoid: willow bark together with NSAIDs (stomach bleeding)
 | diclofenac 50 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
 | diclofenac 75 mg modified-release tablet/capsule | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
 
+## etodolac `M01AB08`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+NSAIDs: botanical anti-inflammatories for musculoskeletal pain and osteoarthritis.
+
+Brands: Lodine (IT), Lodine (US)
+
+Avoid: willow bark together with NSAIDs (stomach bleeding)
+
+| Product | Natural formula |
+|---|---|
+| etodolac 200 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+| etodolac 300 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+| etodolac 400 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+
+## ketorolac `M01AB15`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+NSAIDs: botanical anti-inflammatories for musculoskeletal pain and osteoarthritis.
+
+Brands: Toradol (GR), Toradol (IT), Toradol (US)
+
+Avoid: willow bark together with NSAIDs (stomach bleeding)
+
+| Product | Natural formula |
+|---|---|
+| ketorolac 10 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+| ketorolac 30 mg/mL injection | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+
 ## aceclofenac `M01AB16`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -67,6 +98,35 @@ Avoid: willow bark together with NSAIDs (stomach bleeding)
 |---|---|
 | piroxicam 10 mg capsule | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
 | piroxicam 20 mg capsule | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+
+## tenoxicam `M01AC02`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+NSAIDs: botanical anti-inflammatories for musculoskeletal pain and osteoarthritis.
+
+Brands: Tilcotil (FR), Tilcotil (GR)
+
+Avoid: willow bark together with NSAIDs (stomach bleeding)
+
+| Product | Natural formula |
+|---|---|
+| tenoxicam 20 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+
+## lornoxicam `M01AC05`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+NSAIDs: botanical anti-inflammatories for musculoskeletal pain and osteoarthritis.
+
+Brands: Telos (DE), Xefo (GR)
+
+Avoid: willow bark together with NSAIDs (stomach bleeding)
+
+| Product | Natural formula |
+|---|---|
+| lornoxicam 4 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+| lornoxicam 8 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
 
 ## meloxicam `M01AC06`
 
@@ -134,6 +194,21 @@ Avoid: willow bark together with NSAIDs (stomach bleeding)
 | ketoprofen 200 mg modified-release tablet/capsule | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
 | ketoprofen 50 mg capsule | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
 
+## flurbiprofen `M01AE09`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+NSAIDs: botanical anti-inflammatories for musculoskeletal pain and osteoarthritis.
+
+Brands: Ansaid (US), Froben (GB)
+
+Avoid: willow bark together with NSAIDs (stomach bleeding)
+
+| Product | Natural formula |
+|---|---|
+| flurbiprofen 100 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+| flurbiprofen 50 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+
 ## dexketoprofen `M01AE17`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -178,6 +253,35 @@ Avoid: willow bark together with NSAIDs (stomach bleeding); guarana, ephedra, bi
 |---|---|
 | ibuprofen 200 mg + pseudoephedrine 30 mg | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
 
+## mefenamic acid `M01AG01`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+NSAIDs: botanical anti-inflammatories for musculoskeletal pain and osteoarthritis.
+
+Brands: Meftal (IN), Ponstan (GB), Ponstan (GR)
+
+Avoid: willow bark together with NSAIDs (stomach bleeding)
+
+| Product | Natural formula |
+|---|---|
+| mefenamic acid 250 mg capsule | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+| mefenamic acid 500 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+
+## tolfenamic acid `M01AG02`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+NSAIDs: botanical anti-inflammatories for musculoskeletal pain and osteoarthritis.
+
+Brands: Clotam (GB)
+
+Avoid: willow bark together with NSAIDs (stomach bleeding)
+
+| Product | Natural formula |
+|---|---|
+| tolfenamic acid 200 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+
 ## celecoxib `M01AH01`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -192,6 +296,20 @@ Avoid: willow bark together with NSAIDs (stomach bleeding)
 |---|---|
 | celecoxib 100 mg capsule | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
 | celecoxib 200 mg capsule | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+
+## parecoxib `M01AH04`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+NSAIDs: botanical anti-inflammatories for musculoskeletal pain and osteoarthritis.
+
+Brands: Dynastat (GB), Dynastat (GR)
+
+Avoid: willow bark together with NSAIDs (stomach bleeding)
+
+| Product | Natural formula |
+|---|---|
+| parecoxib 40 mg injection | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
 
 ## etoricoxib `M01AH05`
 
@@ -209,6 +327,19 @@ Avoid: willow bark together with NSAIDs (stomach bleeding)
 | etoricoxib 30 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
 | etoricoxib 60 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
 | etoricoxib 90 mg tablet | Willow bark (Salix alba / S. purpurea / S. fragilis) - **800 mg (=120 mg salicin)**<br>Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Indian frankincense (Boswellia serrata) - **100–125 mg**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily** |
+
+## nabumetone `M01AX01`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Other anti-inflammatory agents (glucosamine, diacerein, etc.).
+
+Brands: Relafen (US), Relifex (GB)
+
+| Product | Natural formula |
+|---|---|
+| nabumetone 500 mg tablet | Avocado–soybean unsaponifiables (Persea americana + Glycine max) - **300 mg once daily**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Indian frankincense (Boswellia serrata) - **100–125 mg** |
+| nabumetone 750 mg tablet | Avocado–soybean unsaponifiables (Persea americana + Glycine max) - **300 mg once daily**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Indian frankincense (Boswellia serrata) - **100–125 mg** |
 
 ## glucosamine `M01AX05`
 
@@ -247,6 +378,19 @@ Brands: Art 50 (FR), Artrodar (GR)
 | Product | Natural formula |
 |---|---|
 | diacerein 50 mg capsule | Avocado–soybean unsaponifiables (Persea americana + Glycine max) - **300 mg once daily**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Indian frankincense (Boswellia serrata) - **100–125 mg** |
+
+## chondroitin sulfate `M01AX25`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Other anti-inflammatory agents (glucosamine, diacerein, etc.).
+
+Brands: Condral (IT), Structum (FR)
+
+| Product | Natural formula |
+|---|---|
+| chondroitin sulfate 400 mg capsule | Avocado–soybean unsaponifiables (Persea americana + Glycine max) - **300 mg once daily**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Indian frankincense (Boswellia serrata) - **100–125 mg** |
+| chondroitin sulfate 800 mg capsule | Avocado–soybean unsaponifiables (Persea americana + Glycine max) - **300 mg once daily**<br>Turmeric (curcuminoids) (Curcuma longa) - **500 mg**<br>Indian frankincense (Boswellia serrata) - **100–125 mg** |
 
 ## avocado and soyabean oil, unsaponifiables `M01AX26`
 
@@ -472,6 +616,34 @@ Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
 | cyclobenzaprine 10 mg tablet | Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Comfrey root (PA-free) (Symphytum officinale) - **apply 2–4 times daily**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 | cyclobenzaprine 5 mg tablet | Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Comfrey root (PA-free) (Symphytum officinale) - **apply 2–4 times daily**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 
+## eperisone `M03BX09`
+
+**Botanicals may support alongside the medicine - never instead**
+
+Central muscle relaxants: baclofen/tizanidine must not be stopped abruptly (withdrawal seizures).
+
+Brands: Expose (IT), Myonal (JP)
+
+Avoid: valerian, passionflower, kava, hops, lemon balm (additive sedation)
+
+| Product | Natural formula |
+|---|---|
+| eperisone 50 mg tablet | Devil's claw (Harpagophytum procumbens) - **extract equal to 50 mg harpagoside**<br>Comfrey root (PA-free) (Symphytum officinale) - **apply 2–4 times daily**<br>Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens) - **apply thinly 3–4 times daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+
+## dantrolene `M03CA01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Directly acting muscle relaxants (dantrolene: malignant hyperthermia).
+
+Brands: Dantrium (GB), Dantrium (US)
+
+| Product | Natural formula |
+|---|---|
+| dantrolene 100 mg capsule | — |
+| dantrolene 20 mg injection | — |
+| dantrolene 25 mg capsule | — |
+
 ## allopurinol `M04AA01`
 
 **No reliable botanical equivalent - use the medicine**
@@ -498,6 +670,18 @@ Brands: Adenuric (GB), Adenuric (GR), Uloric (US)
 | febuxostat 120 mg tablet | — |
 | febuxostat 40 mg tablet | — |
 | febuxostat 80 mg tablet | — |
+
+## probenecid `M04AB01`
+
+**No reliable botanical equivalent - use the medicine**
+
+Antigout preparations.
+
+Brands: Probenecid (US)
+
+| Product | Natural formula |
+|---|---|
+| probenecid 500 mg tablet | — |
 
 ## colchicine `M04AC01`
 
@@ -588,3 +772,17 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 |---|---|
 | denosumab 120 mg injection | — |
 | denosumab 60 mg prefilled pen/syringe | — |
+
+## romosozumab `M05BX06`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Bone disease drugs (bisphosphonates, denosumab): stopping raises fracture risk.
+
+Brands: Evenity (GB), Evenity (US)
+
+Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
+
+| Product | Natural formula |
+|---|---|
+| romosozumab 105 mg prefilled pen/syringe | — |

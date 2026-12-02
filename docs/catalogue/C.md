@@ -80,6 +80,44 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 |---|---|
 | dronedarone 400 mg tablet | — |
 
+## norepinephrine `C01CA03`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Cardiac stimulants (adrenaline, dobutamine): emergency medicines.
+
+Brands: Levophed (US)
+
+| Product | Natural formula |
+|---|---|
+| norepinephrine 1 mg/mL injection | — |
+
+## dobutamine `C01CA07`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Cardiac stimulants (adrenaline, dobutamine): emergency medicines.
+
+Brands: Dobutamine (US)
+
+| Product | Natural formula |
+|---|---|
+| dobutamine 12.5 mg/mL injection | — |
+
+## midodrine `C01CA17`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Cardiac stimulants (adrenaline, dobutamine): emergency medicines.
+
+Brands: Bramox (GB), ProAmatine (US)
+
+| Product | Natural formula |
+|---|---|
+| midodrine 10 mg tablet | — |
+| midodrine 2.5 mg tablet | — |
+| midodrine 5 mg tablet | — |
+
 ## epinephrine `C01CA24`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -145,6 +183,48 @@ Avoid: hawthorn (additive hypotension); PDE-5 inhibitor-adulterated 'herbal' sex
 | isosorbide mononitrate 30 mg modified-release tablet/capsule | — |
 | isosorbide mononitrate 40 mg tablet | — |
 | isosorbide mononitrate 60 mg modified-release tablet/capsule | — |
+
+## molsidomine `C01DX12`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Nitrates/vasodilators for angina: chest pain needs medical treatment.
+
+Brands: Corvasal (FR), Corvaton (DE)
+
+Avoid: hawthorn (additive hypotension); PDE-5 inhibitor-adulterated 'herbal' sexual products (fatal hypotension)
+
+| Product | Natural formula |
+|---|---|
+| molsidomine 2 mg tablet | — |
+| molsidomine 4 mg tablet | — |
+
+## nicorandil `C01DX16`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Nitrates/vasodilators for angina: chest pain needs medical treatment.
+
+Brands: Adancor (FR), Ikorel (GB)
+
+Avoid: hawthorn (additive hypotension); PDE-5 inhibitor-adulterated 'herbal' sexual products (fatal hypotension)
+
+| Product | Natural formula |
+|---|---|
+| nicorandil 10 mg tablet | — |
+| nicorandil 20 mg tablet | — |
+
+## adenosine `C01EB10`
+
+**Botanicals may support alongside the medicine - never instead**
+
+Other cardiac preparations.
+
+Brands: Adenocard (US), Adenocor (GB)
+
+| Product | Natural formula |
+|---|---|
+| adenosine 3 mg/mL injection | Hawthorn (Crataegus monogyna / C. laevigata) - **450 mg twice daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 
 ## trimetazidine `C01EB15`
 
@@ -217,6 +297,23 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 | clonidine 100 µg tablet | — |
 | clonidine 150 µg tablet | — |
 | clonidine 25 µg tablet | — |
+
+## guanfacine `C02AC02`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Centrally acting antihypertensives: abrupt stop of clonidine causes rebound hypertensive crisis.
+
+Brands: Intuniv (GB), Intuniv (US)
+
+Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia); guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| guanfacine 1 mg modified-release tablet/capsule | — |
+| guanfacine 2 mg modified-release tablet/capsule | — |
+| guanfacine 3 mg modified-release tablet/capsule | — |
+| guanfacine 4 mg modified-release tablet/capsule | — |
 
 ## moxonidine `C02AC05`
 
@@ -389,6 +486,35 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 | chlortalidone 25 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | chlortalidone 50 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
+## metolazone `C03BA08`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Thiazide-like diuretics (indapamide, chlortalidone).
+
+Brands: Zaroxolyn (US)
+
+Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)
+
+| Product | Natural formula |
+|---|---|
+| metolazone 2.5 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| metolazone 5 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## xipamide `C03BA10`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Thiazide-like diuretics (indapamide, chlortalidone).
+
+Brands: Aquaphor (DE)
+
+Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)
+
+| Product | Natural formula |
+|---|---|
+| xipamide 20 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
 ## indapamide `C03BA11`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -497,6 +623,21 @@ Avoid: potassium-rich 'herbal' salts; liquorice root
 | Product | Natural formula |
 |---|---|
 | amiloride 5 mg tablet | — |
+
+## triamterene `C03DB02`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Aldosterone antagonists/K-sparing diuretics (heart failure, hyperaldosteronism).
+
+Brands: Dyrenium (US)
+
+Avoid: potassium-rich 'herbal' salts; liquorice root
+
+| Product | Natural formula |
+|---|---|
+| triamterene 100 mg capsule | — |
+| triamterene 50 mg capsule | — |
 
 ## pentoxifylline `C04AD03`
 
@@ -637,6 +778,35 @@ Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
 | bisoprolol 2.5 mg tablet | — |
 | bisoprolol 5 mg tablet | — |
 
+## celiprolol `C07AB08`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+BETA-BLOCKERS: used after heart attack, in heart failure and arrhythmia; abrupt stop causes rebound tachycardia/angina. For uncomplicated hypertension a doctor may consider other options.
+
+Brands: Celectol (FR), Celectol (GB)
+
+Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| celiprolol 200 mg tablet | — |
+| celiprolol 400 mg tablet | — |
+
+## esmolol `C07AB09`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+BETA-BLOCKERS: used after heart attack, in heart failure and arrhythmia; abrupt stop causes rebound tachycardia/angina. For uncomplicated hypertension a doctor may consider other options.
+
+Brands: Brevibloc (GB), Brevibloc (US)
+
+Avoid: guarana, ephedra, bitter orange (synephrine), high-dose caffeine
+
+| Product | Natural formula |
+|---|---|
+| esmolol 10 mg/mL injection | — |
+
 ## nebivolol `C07AB12`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -733,6 +903,37 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); grapefruit (ra
 | felodipine 2.5 mg modified-release tablet/capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | felodipine 5 mg modified-release tablet/capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
+## isradipine `C08CA03`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Dihydropyridine calcium-channel blockers (amlodipine etc.) for hypertension.
+
+Brands: DynaCirc (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); grapefruit (raises felodipine/nifedipine levels)
+
+| Product | Natural formula |
+|---|---|
+| isradipine 2.5 mg capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| isradipine 5 mg capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## nicardipine `C08CA04`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Dihydropyridine calcium-channel blockers (amlodipine etc.) for hypertension.
+
+Brands: Cardene (US), Loxen (FR)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); grapefruit (raises felodipine/nifedipine levels)
+
+| Product | Natural formula |
+|---|---|
+| nicardipine 2.5 mg/mL injection | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| nicardipine 20 mg capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| nicardipine 30 mg capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
 ## nifedipine `C08CA05`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -750,6 +951,21 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); grapefruit (ra
 | nifedipine 30 mg modified-release tablet/capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | nifedipine 5 mg capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | nifedipine 60 mg modified-release tablet/capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## nimodipine `C08CA06`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Dihydropyridine calcium-channel blockers (amlodipine etc.) for hypertension.
+
+Brands: Nimotop (GB), Nimotop (GR), Nymalize (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); grapefruit (raises felodipine/nifedipine levels)
+
+| Product | Natural formula |
+|---|---|
+| nimodipine 0.2 mg/mL injection | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| nimodipine 30 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
 ## nitrendipine `C08CA08`
 
@@ -780,6 +996,21 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); grapefruit (ra
 |---|---|
 | lacidipine 2 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | lacidipine 4 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## manidipine `C08CA11`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Dihydropyridine calcium-channel blockers (amlodipine etc.) for hypertension.
+
+Brands: Artedil (ES), Vascoman (IT)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); grapefruit (raises felodipine/nifedipine levels)
+
+| Product | Natural formula |
+|---|---|
+| manidipine 10 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| manidipine 20 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
 ## lercanidipine `C08CA13`
 
@@ -937,6 +1168,73 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 | quinapril 40 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | quinapril 5 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
+## benazepril `C09AA07`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ACE inhibitors/ARBs: also protect kidneys and heart (heart failure, diabetes, after heart attack) - there botanicals cannot replace them. For uncomplicated stage-1 hypertension only, with a doctor.
+
+Brands: Cibacene (FR), Lotensin (US)
+
+Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia); potassium-rich salt substitutes (hyperkalaemia)
+
+| Product | Natural formula |
+|---|---|
+| benazepril 10 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| benazepril 20 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| benazepril 40 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| benazepril 5 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## cilazapril `C09AA08`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ACE inhibitors/ARBs: also protect kidneys and heart (heart failure, diabetes, after heart attack) - there botanicals cannot replace them. For uncomplicated stage-1 hypertension only, with a doctor.
+
+Brands: Dynorm (DE), Vascace (GB)
+
+Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia); potassium-rich salt substitutes (hyperkalaemia)
+
+| Product | Natural formula |
+|---|---|
+| cilazapril 0.5 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| cilazapril 1 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| cilazapril 2.5 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| cilazapril 5 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## fosinopril `C09AA09`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ACE inhibitors/ARBs: also protect kidneys and heart (heart failure, diabetes, after heart attack) - there botanicals cannot replace them. For uncomplicated stage-1 hypertension only, with a doctor.
+
+Brands: Fozitec (FR), Monopril (US)
+
+Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia); potassium-rich salt substitutes (hyperkalaemia)
+
+| Product | Natural formula |
+|---|---|
+| fosinopril 10 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| fosinopril 20 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| fosinopril 40 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## trandolapril `C09AA10`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ACE inhibitors/ARBs: also protect kidneys and heart (heart failure, diabetes, after heart attack) - there botanicals cannot replace them. For uncomplicated stage-1 hypertension only, with a doctor.
+
+Brands: Gopten (GB), Mavik (US), Odrik (FR)
+
+Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia); potassium-rich salt substitutes (hyperkalaemia)
+
+| Product | Natural formula |
+|---|---|
+| trandolapril 0.5 mg capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| trandolapril 1 mg capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| trandolapril 2 mg capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| trandolapril 4 mg capsule | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
 ## zofenopril `C09AA15`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -952,6 +1250,22 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 | zofenopril 15 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | zofenopril 30 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | zofenopril 7.5 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## imidapril `C09AA16`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ACE inhibitors/ARBs: also protect kidneys and heart (heart failure, diabetes, after heart attack) - there botanicals cannot replace them. For uncomplicated stage-1 hypertension only, with a doctor.
+
+Brands: Tanatril (GB)
+
+Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia); potassium-rich salt substitutes (hyperkalaemia)
+
+| Product | Natural formula |
+|---|---|
+| imidapril 10 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| imidapril 20 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| imidapril 5 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
 ## perindopril 5 mg + indapamide 1.25 mg `C09BA04`
 
@@ -1024,6 +1338,20 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 | losartan 100 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | losartan 25 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | losartan 50 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## eprosartan `C09CA02`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+ACE inhibitors/ARBs: also protect kidneys and heart (heart failure, diabetes, after heart attack) - there botanicals cannot replace them. For uncomplicated stage-1 hypertension only, with a doctor.
+
+Brands: Teveten (GB), Teveten (US)
+
+Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia); potassium-rich salt substitutes (hyperkalaemia)
+
+| Product | Natural formula |
+|---|---|
+| eprosartan 600 mg tablet | Garlic (aged garlic extract) (Allium sativum) - **600 mg twice daily**<br>Hibiscus (roselle) (Hibiscus sabdariffa) - **1.25–2.5 g calyces per cup, 3 cups daily**<br>Olive leaf extract (Olea europaea) - **500 mg twice daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
 ## valsartan `C09CA03`
 
@@ -1407,6 +1735,46 @@ Brands: Questran (GB), Questran (US)
 | Product | Natural formula |
 |---|---|
 | colestyramine 4 g sachet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## colesevelam `C10AC04`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Bile acid sequestrants.
+
+Brands: Cholestagel (GB), Welchol (US)
+
+| Product | Natural formula |
+|---|---|
+| colesevelam 625 mg tablet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## nicotinic acid `C10AD02`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Nicotinic acid.
+
+Brands: Niaspan (US)
+
+| Product | Natural formula |
+|---|---|
+| nicotinic acid 1000 mg modified-release tablet/capsule | Phytosterols (Plant sterols/stanols (from soy, pine, rapeseed)) - **0.8–1 g with a meal**<br>Algal oil (EPA + DHA) (Schizochytrium sp. / Ulkenia sp. (microalgae)) - **1 g EPA+DHA**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| nicotinic acid 375 mg modified-release tablet/capsule | Phytosterols (Plant sterols/stanols (from soy, pine, rapeseed)) - **0.8–1 g with a meal**<br>Algal oil (EPA + DHA) (Schizochytrium sp. / Ulkenia sp. (microalgae)) - **1 g EPA+DHA**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| nicotinic acid 500 mg modified-release tablet/capsule | Phytosterols (Plant sterols/stanols (from soy, pine, rapeseed)) - **0.8–1 g with a meal**<br>Algal oil (EPA + DHA) (Schizochytrium sp. / Ulkenia sp. (microalgae)) - **1 g EPA+DHA**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| nicotinic acid 750 mg modified-release tablet/capsule | Phytosterols (Plant sterols/stanols (from soy, pine, rapeseed)) - **0.8–1 g with a meal**<br>Algal oil (EPA + DHA) (Schizochytrium sp. / Ulkenia sp. (microalgae)) - **1 g EPA+DHA**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## icosapent ethyl `C10AX06`
+
+**Natural source of the SAME molecule - exact dose possible**
+
+Other lipid agents (ezetimibe blocks cholesterol absorption - plant sterols act similarly).
+
+Brands: Vascepa (US), Vazkepa (GB)
+
+| Product | Natural formula |
+|---|---|
+| icosapent ethyl 0.5 g capsule | Algal oil (EPA + DHA) (Schizochytrium sp. / Ulkenia sp. (microalgae)) - **1 g EPA+DHA**<br>Phytosterols (Plant sterols/stanols (from soy, pine, rapeseed)) - **0.8–1 g with a meal**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g** |
+| icosapent ethyl 1 g capsule | Algal oil (EPA + DHA) (Schizochytrium sp. / Ulkenia sp. (microalgae)) - **1 g EPA+DHA**<br>Phytosterols (Plant sterols/stanols (from soy, pine, rapeseed)) - **0.8–1 g with a meal**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g** |
 
 ## omega-3-triglycerides incl. other esters and acids `C10AX06`
 

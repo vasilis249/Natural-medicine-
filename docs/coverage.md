@@ -1,32 +1,32 @@
 # Coverage
 
-Total records: **10,229**
+Total records: **11,098**
 
 | Record type | Count |
 |---|---|
 | who_substance | 5,678 |
-| brand_product | 2,494 |
-| product | 1,712 |
+| brand_product | 2,953 |
+| product | 2,122 |
 | combination | 345 |
 
 ## Natural-mapping status (all records)
 
 | Status | Meaning | Count |
 |---|---|---|
-| `identical` | Natural source of the SAME molecule - exact dose possible | 100 |
-| `is_botanical` | The medicine IS a herbal preparation | 63 |
-| `functional` | Botanical alternative with evidence (self-care conditions) | 1,811 |
-| `supervised_alternative` | Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself | 1,355 |
-| `adjunct_only` | Botanicals may support alongside the medicine - never instead | 516 |
-| `no_equivalent` | No reliable botanical equivalent - use the medicine | 831 |
-| `not_applicable` | Not applicable (diagnostic, vaccine, IV fluid, contrast, radiopharmaceutical) | 567 |
-| `do_not_substitute` | CRITICAL - do not substitute; replacing it can cause serious harm | 4,986 |
+| `identical` | Natural source of the SAME molecule - exact dose possible | 104 |
+| `is_botanical` | The medicine IS a herbal preparation | 68 |
+| `functional` | Botanical alternative with evidence (self-care conditions) | 2,020 |
+| `supervised_alternative` | Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself | 1,510 |
+| `adjunct_only` | Botanicals may support alongside the medicine - never instead | 549 |
+| `no_equivalent` | No reliable botanical equivalent - use the medicine | 903 |
+| `not_applicable` | Not applicable (diagnostic, vaccine, IV fluid, contrast, radiopharmaceutical) | 571 |
+| `do_not_substitute` | CRITICAL - do not substitute; replacing it can cause serious harm | 5,373 |
 
 ## WHO ATC substances by anatomical group
 
 | Group | identical | is_botanical | functional | supervised_alternative | adjunct_only | no_equivalent | not_applicable | do_not_substitute |
 |---|---|---|---|---|---|---|---|---|
-| A Alimentary Tract And Metabolism | 17 | 12 | 236 | 91 | 73 | 91 | 0 | 186 |
+| A Alimentary Tract And Metabolism | 17 | 12 | 236 | 89 | 73 | 91 | 0 | 188 |
 | B Blood And Blood Forming Organs | 0 | 0 | 0 | 0 | 31 | 9 | 70 | 159 |
 | C Cardiovascular System | 9 | 2 | 33 | 297 | 65 | 1 | 0 | 250 |
 | D Dermatologicals | 3 | 2 | 330 | 0 | 37 | 0 | 0 | 23 |
@@ -53,3 +53,14 @@ Botanical monographs in library: 88
 - products_A_B_C.txt: 'methyldopa' -> C02AB01 'methyldopa (levorotatory)' (by hint)
 - products_D_G_H_J.txt: no ATC match for 'coal tar' (hint D05AA) - mapped by class
 - products_L_M_N.txt: 'orphenadrine' -> M03BC01 'orphenadrine (citrate)' (by hint)
+- products_extra.txt: no ATC match for 'bismuth subsalicylate' (hint A07BB) - mapped by class
+- products_extra.txt: 'hyoscine' -> A04AD01 'scopolamine' (by hint)
+- products_extra.txt: 'thiamine' -> A11DA01 'thiamine (vit B1)' (by hint)
+- products_extra.txt: 'iron polymaltose' -> B03AB05 'ferric oxide polymaltose complexes' (by hint)
+- products_extra.txt: 'icosapent ethyl' -> C10AX06 'omega-3-triglycerides incl. other esters and acids' (by hint)
+- products_extra.txt: 'urea' -> D02AE01 'carbamide' (by hint)
+- products_extra.txt: no ATC match for 'zinc oxide' (hint D02AB) - mapped by class
+- products_extra.txt: no ATC match for 'crotamiton' (hint D04AX) - mapped by class
+- products_extra.txt: 'clorazepate' -> N05BA05 'potassium clorazepate' (by hint)
+- products_extra.txt: 'amylmetacresol' -> R02AA03 'dichlorobenzyl alcohol' (by hint)
+- products_extra.txt: 'methylene blue' -> V03AB17 'methylthioninium chloride' (by hint)

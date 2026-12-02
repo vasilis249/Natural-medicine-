@@ -29,6 +29,20 @@ Brands: Difflam (GB), Tantum Verde (GR), Tantum Verde (IT)
 | benzydamine 0.15 % mouthwash | Clove oil (eugenol) (Syzygium aromaticum) - **apply to the painful tooth area only**<br>Sage (Salvia officinalis) - **tea 1–3 g up to 3 times daily / gargle**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g** |
 | benzydamine 0.15 % spray | Clove oil (eugenol) (Syzygium aromaticum) - **apply to the painful tooth area only**<br>Sage (Salvia officinalis) - **tea 1–3 g up to 3 times daily / gargle**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g** |
 
+## magnesium hydroxide `A02AA04`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antacids: mild heartburn and dyspepsia.
+
+Brands: Phillips' Milk of Magnesia (US)
+
+Avoid: peppermint oil (relaxes oesophageal sphincter - worsens reflux)
+
+| Product | Natural formula |
+|---|---|
+| magnesium hydroxide 400 mg/5 mL oral suspension | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)** |
+
 ## calcium carbonate `A02AC01`
 
 **Natural source of the SAME molecule - exact dose possible**
@@ -59,6 +73,51 @@ Avoid: peppermint oil (relaxes oesophageal sphincter - worsens reflux)
 |---|---|
 | calcium carbonate 680 mg + magnesium carbonate 80 mg | Lithothamnion red-algae calcium (~31% Ca) - **872 mg**<br>Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)** |
 
+## magaldrate `A02AD02`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antacids: mild heartburn and dyspepsia.
+
+Brands: Riopan (DE), Riopan (GR)
+
+Avoid: peppermint oil (relaxes oesophageal sphincter - worsens reflux)
+
+| Product | Natural formula |
+|---|---|
+| magaldrate 800 mg chewable tablet | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)** |
+| magaldrate 800 mg/10 mL oral suspension | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)** |
+
+## hydrotalcite `A02AD04`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antacids: mild heartburn and dyspepsia.
+
+Brands: Talcid (DE), Talcid (GR)
+
+Avoid: peppermint oil (relaxes oesophageal sphincter - worsens reflux)
+
+| Product | Natural formula |
+|---|---|
+| hydrotalcite 500 mg chewable tablet | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)** |
+
+## cimetidine `A02BA01`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+PPIs/H2 blockers: botanicals only for mild, uncomplicated dyspepsia/reflux. Ulcers, bleeding, Barrett's oesophagus and NSAID protection need the medicine.
+
+Brands: Tagamet (GB), Tagamet (US)
+
+Avoid: peppermint oil (worsens reflux)
+
+| Product | Natural formula |
+|---|---|
+| cimetidine 200 mg tablet | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| cimetidine 400 mg tablet | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| cimetidine 800 mg tablet | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
 ## famotidine `A02BA03`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -74,6 +133,18 @@ Avoid: peppermint oil (worsens reflux)
 | famotidine 10 mg tablet | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | famotidine 20 mg tablet | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | famotidine 40 mg tablet | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals**<br>Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## misoprostol `A02BB01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Prostaglandins (misoprostol): NSAID-ulcer prevention and obstetric use; causes miscarriage - never self-substitute or self-medicate.
+
+Brands: Cytotec (GB), Cytotec (US)
+
+| Product | Natural formula |
+|---|---|
+| misoprostol 200 µg tablet | — |
 
 ## omeprazole `A02BC01`
 
@@ -212,6 +283,21 @@ Avoid: peppermint oil (worsens reflux); peppermint oil (relaxes oesophageal sphi
 |---|---|
 | sodium alginate 500 mg + sodium bicarbonate 267 mg + calcium carbonate 160 mg | Lithothamnion red-algae calcium (~31% Ca) - **205 mg**<br>Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals** |
 
+## sucralfate `A02BX02`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Other reflux/ulcer agents (alginates, sucralfate, bismuth): alginate is itself a seaweed product.
+
+Brands: Antepsin (GB), Carafate (US), Peptonorm (GR)
+
+Avoid: peppermint oil (worsens reflux)
+
+| Product | Natural formula |
+|---|---|
+| sucralfate 1 g tablet | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals** |
+| sucralfate 1 g/5 mL oral suspension | Seaweed alginate (Laminaria / Ascophyllum spp. (brown seaweed)) - **500–1000 mg after meals and at bedtime**<br>Chios mastic gum (Pistacia lentiscus var. chia) - **350 mg 3 times daily (verify)**<br>DGL liquorice (Glycyrrhiza glabra (deglycyrrhizinated)) - **380–760 mg chewed 20 min before meals** |
+
 ## alginic acid `A02BX13`
 
 **Natural source of the SAME molecule - exact dose possible**
@@ -252,6 +338,19 @@ Brands: Debridat (FR), Debridat (GR)
 | trimebutine 100 mg tablet | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
 | trimebutine 200 mg tablet | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
 
+## dicycloverine `A03AA07`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antispasmodics for IBS and functional bowel spasm.
+
+Brands: Bentyl (US), Merbentyl (GB)
+
+| Product | Natural formula |
+|---|---|
+| dicycloverine 10 mg tablet | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
+| dicycloverine 20 mg tablet | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
+
 ## otilonium bromide `A03AB06`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -277,6 +376,19 @@ Brands: Dicetel (FR), Dicetel (GR)
 | pinaverium 100 mg tablet | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
 | pinaverium 50 mg tablet | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
 
+## alverine `A03AX08`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antispasmodics for IBS and functional bowel spasm.
+
+Brands: Spasmonal (GB)
+
+| Product | Natural formula |
+|---|---|
+| alverine 120 mg capsule | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
+| alverine 60 mg capsule | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
+
 ## silicones `A03AX13`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -290,6 +402,19 @@ Brands: Gas-X (US), Infacol (GB), Lefax (DE), Mylicon (US)
 | silicones 125 mg chewable tablet | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
 | silicones 40 mg/mL oral drops | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
 | silicones 80 mg chewable tablet | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
+
+## menthae piperitae aetheroleum `A03AX15`
+
+**The medicine IS a herbal preparation**
+
+Antispasmodics for IBS and functional bowel spasm.
+
+Brands: Colpermin (GB), Medacalm (DE), Mintec (GB)
+
+| Product | Natural formula |
+|---|---|
+| menthae piperitae aetheroleum 0.2 mL capsule | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
+| menthae piperitae aetheroleum 187 mg capsule | Peppermint oil (enteric-coated) (Mentha x piperita) - **1 capsule 3 times daily before meals**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Lemon balm (Melissa officinalis) - **1.5–4.5 g leaf as tea up to 3 times daily** |
 
 ## alverine 60 mg + simethicone 0.3 g `A03AX58`
 
@@ -342,6 +467,18 @@ Brands: Cilroton (GR), Domstal (IN), Motilium (FR), Motilium (GB), Motilium (GR)
 | domperidone 1 mg/mL oral suspension | Ginger (Zingiber officinale) - **500 mg–1 g dried powder (motion sickness: 1 g 30–60 min before travel)**<br>Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily** |
 | domperidone 10 mg tablet | Ginger (Zingiber officinale) - **500 mg–1 g dried powder (motion sickness: 1 g 30–60 min before travel)**<br>Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily** |
 
+## itopride `A03FA07`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Prokinetics for nausea and dyspepsia.
+
+Brands: Ganaton (IN), Ganaton (JP)
+
+| Product | Natural formula |
+|---|---|
+| itopride 50 mg tablet | Ginger (Zingiber officinale) - **500 mg–1 g dried powder (motion sickness: 1 g 30–60 min before travel)**<br>Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily** |
+
 ## ondansetron `A04AA01`
 
 **Botanicals may support alongside the medicine - never instead**
@@ -383,6 +520,19 @@ Brands: Akynzeo (WHO-DDD-list)
 |---|---|
 | palonosetron 0.5 mg + netupitant 300 mg | Ginger (Zingiber officinale) - **0.5–1 g dried powder per day in divided doses**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 
+## hyoscine `A04AD01`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Motion sickness: ginger is an evidence-based alternative.
+
+Brands: Kwells (GB), Scopoderm (GB), Transderm Scop (US)
+
+| Product | Natural formula |
+|---|---|
+| hyoscine 0.3 mg tablet | Ginger (Zingiber officinale) - **500 mg–1 g dried powder (motion sickness: 1 g 30–60 min before travel)** |
+| hyoscine 1.5 mg transdermal patch | Ginger (Zingiber officinale) - **500 mg–1 g dried powder (motion sickness: 1 g 30–60 min before travel)** |
+
 ## aprepitant `A04AD12`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -410,6 +560,18 @@ Brands: Actigall (US), Delursan (FR), Destolit (GB), Urso (US), Ursofalk (DE), U
 | ursodeoxycholic acid 250 mg capsule | — |
 | ursodeoxycholic acid 300 mg tablet | — |
 | ursodeoxycholic acid 500 mg tablet | — |
+
+## docusate sodium `A06AA02`
+
+**No reliable botanical equivalent - use the medicine**
+
+No class rule.
+
+Brands: Colace (US), Dioctyl (GB)
+
+| Product | Natural formula |
+|---|---|
+| docusate sodium 100 mg capsule | — |
 
 ## bisacodyl `A06AB02`
 
@@ -507,6 +669,18 @@ Brands: Bifiteral (DE), Duphalac (GB), Duphalac (GR)
 |---|---|
 | lactulose 3.3 g/5 mL oral solution | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Linseed (flaxseed) (Linum usitatissimum) - **10 g 2–3 times daily** |
 
+## lactitol `A06AD12`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Osmotic laxatives: fibre is the natural first-line alternative for chronic constipation.
+
+Brands: Importal (FR), Lactitol (GB)
+
+| Product | Natural formula |
+|---|---|
+| lactitol 10 g sachet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Linseed (flaxseed) (Linum usitatissimum) - **10 g 2–3 times daily** |
+
 ## macrogol `A06AD15`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -594,6 +768,19 @@ Brands: Glycerin suppositories (GB)
 | glycerol 2 g suppository | — |
 | glycerol 4 g suppository | — |
 
+## naloxegol `A06AH03`
+
+**Botanicals may support alongside the medicine - never instead**
+
+Opioid-induced constipation antagonists.
+
+Brands: Movantik (US), Moventig (GB)
+
+| Product | Natural formula |
+|---|---|
+| naloxegol 12.5 mg tablet | Senna (Senna alexandrina) - **15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+| naloxegol 25 mg tablet | Senna (Senna alexandrina) - **15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+
 ## linaclotide `A06AX04`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -659,6 +846,18 @@ Brands: Normix (GR), Normix (IT), Targaxan (GB), Xifaxan (US)
 | rifaximin 200 mg tablet | — |
 | rifaximin 550 mg tablet | — |
 
+## fidaxomicin `A07AA12`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Intestinal anti-infectives (e.g. vancomycin for C. difficile, rifaximin).
+
+Brands: Dificid (US), Dificlir (GB)
+
+| Product | Natural formula |
+|---|---|
+| fidaxomicin 200 mg tablet | — |
+
 ## medicinal charcoal `A07BA01`
 
 **Natural source of the SAME molecule - exact dose possible**
@@ -671,6 +870,19 @@ Brands: Kohle-Compretten (DE)
 |---|---|
 | medicinal charcoal 200 mg capsule | Medicinal charcoal (Activated charcoal (coconut shell / wood)) - **1–2 g 3 times daily (diarrhoea); 50 g (poisoning, hospital)**<br>Dried bilberry fruit (Vaccinium myrtillus) - **per EMA monograph (verify)** |
 | medicinal charcoal 250 mg tablet | Medicinal charcoal (Activated charcoal (coconut shell / wood)) - **1–2 g 3 times daily (diarrhoea); 50 g (poisoning, hospital)**<br>Dried bilberry fruit (Vaccinium myrtillus) - **per EMA monograph (verify)** |
+
+## bismuth subsalicylate `A07BB`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Intestinal adsorbents.
+
+Brands: Pepto-Bismol (US)
+
+| Product | Natural formula |
+|---|---|
+| bismuth subsalicylate 262 mg tablet | Medicinal charcoal (Activated charcoal (coconut shell / wood)) - **1–2 g 3 times daily (diarrhoea); 50 g (poisoning, hospital)**<br>Dried bilberry fruit (Vaccinium myrtillus) - **per EMA monograph (verify)** |
+| bismuth subsalicylate 262 mg/15 mL oral suspension | Medicinal charcoal (Activated charcoal (coconut shell / wood)) - **1–2 g 3 times daily (diarrhoea); 50 g (poisoning, hospital)**<br>Dried bilberry fruit (Vaccinium myrtillus) - **per EMA monograph (verify)** |
 
 ## sodium chloride 2.6 g + glucose 13.5 g + potassium chloride 1.5 g + sodium citrate 2.9 g `A07CA`
 
@@ -882,6 +1094,7 @@ Avoid: berberine, cinnamon, fenugreek, bitter melon (unpredictable hypoglycaemia
 | Product | Natural formula |
 |---|---|
 | insulin (human) 100 IU/mL injection | — |
+| insulin (human) 100 IU/mL prefilled pen/syringe | — |
 
 ## insulin lispro `A10AB04`
 
@@ -911,6 +1124,20 @@ Avoid: berberine, cinnamon, fenugreek, bitter melon (unpredictable hypoglycaemia
 | Product | Natural formula |
 |---|---|
 | insulin aspart 100 IU/mL prefilled pen/syringe | — |
+
+## insulin glulisine `A10AB06`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+INSULIN: stopping or replacing it causes diabetic ketoacidosis and death.
+
+Brands: Apidra (GB), Apidra (US)
+
+Avoid: berberine, cinnamon, fenugreek, bitter melon (unpredictable hypoglycaemia with insulin)
+
+| Product | Natural formula |
+|---|---|
+| insulin glulisine 100 IU/mL prefilled pen/syringe | — |
 
 ## insulin glargine `A10AE04`
 
@@ -1004,6 +1231,20 @@ Avoid: berberine, fenugreek, cinnamon (hypoglycaemia)
 |---|---|
 | glipizide 10 mg tablet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 | glipizide 5 mg tablet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+
+## gliquidone `A10BB08`
+
+**Botanicals may support alongside the medicine - never instead**
+
+Sulfonylureas: high hypoglycaemia risk when combined with glucose-lowering herbs.
+
+Brands: Glurenorm (DE), Glurenorm (GR)
+
+Avoid: berberine, fenugreek, cinnamon (hypoglycaemia)
+
+| Product | Natural formula |
+|---|---|
+| gliquidone 30 mg tablet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 
 ## gliclazide `A10BB09`
 
@@ -1254,6 +1495,22 @@ Avoid: combining berberine with sulfonylureas/insulin (hypoglycaemia)
 | saxagliptin 2.5 mg tablet | Berberine (Berberis aristata / Coptis chinensis) - **500 mg 2–3 times daily with meals**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Ceylon cinnamon (Cinnamomum verum (Ceylon; low coumarin)) - **500 mg twice daily**<br>Fenugreek (Trigonella foenum-graecum) - **5 g twice daily with meals**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | saxagliptin 5 mg tablet | Berberine (Berberis aristata / Coptis chinensis) - **500 mg 2–3 times daily with meals**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Ceylon cinnamon (Cinnamomum verum (Ceylon; low coumarin)) - **500 mg twice daily**<br>Fenugreek (Trigonella foenum-graecum) - **5 g twice daily with meals**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
+## alogliptin `A10BH04`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Oral antidiabetics: berberine has evidence in early type 2 diabetes; only with doctor and glucose monitoring.
+
+Brands: Nesina (US), Vipidia (GB)
+
+Avoid: combining berberine with sulfonylureas/insulin (hypoglycaemia)
+
+| Product | Natural formula |
+|---|---|
+| alogliptin 12.5 mg tablet | Berberine (Berberis aristata / Coptis chinensis) - **500 mg 2–3 times daily with meals**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Ceylon cinnamon (Cinnamomum verum (Ceylon; low coumarin)) - **500 mg twice daily**<br>Fenugreek (Trigonella foenum-graecum) - **5 g twice daily with meals**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| alogliptin 25 mg tablet | Berberine (Berberis aristata / Coptis chinensis) - **500 mg 2–3 times daily with meals**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Ceylon cinnamon (Cinnamomum verum (Ceylon; low coumarin)) - **500 mg twice daily**<br>Fenugreek (Trigonella foenum-graecum) - **5 g twice daily with meals**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| alogliptin 6.25 mg tablet | Berberine (Berberis aristata / Coptis chinensis) - **500 mg 2–3 times daily with meals**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Ceylon cinnamon (Cinnamomum verum (Ceylon; low coumarin)) - **500 mg twice daily**<br>Fenugreek (Trigonella foenum-graecum) - **5 g twice daily with meals**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
 ## linagliptin `A10BH05`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -1352,6 +1609,50 @@ Brands: Jardiance (DE), Jardiance (GB), Jardiance (GR), Jardiance (US)
 | empagliflozin 10 mg tablet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 | empagliflozin 25 mg tablet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 
+## ertugliflozin `A10BK04`
+
+**Botanicals may support alongside the medicine - never instead**
+
+SGLT2 inhibitors also protect heart and kidneys; no botanical equivalent.
+
+Brands: Steglatro (GB), Steglatro (US)
+
+| Product | Natural formula |
+|---|---|
+| ertugliflozin 15 mg tablet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+| ertugliflozin 5 mg tablet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+
+## repaglinide `A10BX02`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Oral antidiabetics: berberine has evidence in early type 2 diabetes; only with doctor and glucose monitoring.
+
+Brands: NovoNorm (DE), Prandin (GB), Prandin (US)
+
+Avoid: combining berberine with sulfonylureas/insulin (hypoglycaemia)
+
+| Product | Natural formula |
+|---|---|
+| repaglinide 0.5 mg tablet | Berberine (Berberis aristata / Coptis chinensis) - **500 mg 2–3 times daily with meals**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Ceylon cinnamon (Cinnamomum verum (Ceylon; low coumarin)) - **500 mg twice daily**<br>Fenugreek (Trigonella foenum-graecum) - **5 g twice daily with meals**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| repaglinide 1 mg tablet | Berberine (Berberis aristata / Coptis chinensis) - **500 mg 2–3 times daily with meals**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Ceylon cinnamon (Cinnamomum verum (Ceylon; low coumarin)) - **500 mg twice daily**<br>Fenugreek (Trigonella foenum-graecum) - **5 g twice daily with meals**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| repaglinide 2 mg tablet | Berberine (Berberis aristata / Coptis chinensis) - **500 mg 2–3 times daily with meals**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Ceylon cinnamon (Cinnamomum verum (Ceylon; low coumarin)) - **500 mg twice daily**<br>Fenugreek (Trigonella foenum-graecum) - **5 g twice daily with meals**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## nateglinide `A10BX03`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Oral antidiabetics: berberine has evidence in early type 2 diabetes; only with doctor and glucose monitoring.
+
+Brands: Starlix (GB), Starlix (US)
+
+Avoid: combining berberine with sulfonylureas/insulin (hypoglycaemia)
+
+| Product | Natural formula |
+|---|---|
+| nateglinide 120 mg tablet | Berberine (Berberis aristata / Coptis chinensis) - **500 mg 2–3 times daily with meals**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Ceylon cinnamon (Cinnamomum verum (Ceylon; low coumarin)) - **500 mg twice daily**<br>Fenugreek (Trigonella foenum-graecum) - **5 g twice daily with meals**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| nateglinide 60 mg tablet | Berberine (Berberis aristata / Coptis chinensis) - **500 mg 2–3 times daily with meals**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Ceylon cinnamon (Cinnamomum verum (Ceylon; low coumarin)) - **500 mg twice daily**<br>Fenugreek (Trigonella foenum-graecum) - **5 g twice daily with meals**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
 ## tirzepatide `A10BX16`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -1396,6 +1697,33 @@ Brands: Drisdol (US)
 |---|---|
 | ergocalciferol 50000 IU capsule | UV-exposed mushrooms (Agaricus bisporus) vitamin D2 - **50000 IU** |
 
+## alfacalcidol `A11CC03`
+
+**No reliable botanical equivalent - use the medicine**
+
+Vitamins: many have identical natural sources (fruit, algae, lichen, fermentation). Deficiency states and malabsorption need the medicinal dose.
+
+Brands: Alpha D3 (GR), Doss (DE), One-Alpha (GB)
+
+| Product | Natural formula |
+|---|---|
+| alfacalcidol 0.25 µg capsule | — |
+| alfacalcidol 0.5 µg capsule | — |
+| alfacalcidol 1 µg capsule | — |
+
+## calcitriol `A11CC04`
+
+**No reliable botanical equivalent - use the medicine**
+
+Vitamins: many have identical natural sources (fruit, algae, lichen, fermentation). Deficiency states and malabsorption need the medicinal dose.
+
+Brands: Rocaltrol (GB), Rocaltrol (GR), Rocaltrol (US)
+
+| Product | Natural formula |
+|---|---|
+| calcitriol 0.25 µg capsule | — |
+| calcitriol 0.5 µg capsule | — |
+
 ## colecalciferol `A11CC05`
 
 **Natural source of the SAME molecule - exact dose possible**
@@ -1426,6 +1754,16 @@ Brands: Betabion (DE)
 | thiamine (vit b1) 100 mg tablet | — |
 | thiamine (vit b1) 100 mg/mL injection | — |
 | thiamine (vit b1) 50 mg tablet | — |
+
+## thiamine `A11DA01`
+
+**No reliable botanical equivalent - use the medicine**
+
+Vitamins: many have identical natural sources (fruit, algae, lichen, fermentation). Deficiency states and malabsorption need the medicinal dose.
+
+| Product | Natural formula |
+|---|---|
+| thiamine 50 mg tablet | — |
 
 ## ascorbic acid (vit c) `A11GA01`
 
@@ -1625,6 +1963,19 @@ Brands: Solvazinc (GB)
 | Product | Natural formula |
 |---|---|
 | zinc sulfate 125 mg effervescent tablet | — |
+
+## magnesium citrate `A12CC04`
+
+**No reliable botanical equivalent - use the medicine**
+
+Mineral supplements are minerals, not botanicals; diet supplies them. Natural mineral sources are listed where identical (algal calcium).
+
+Brands: Magnesium Verla (DE)
+
+| Product | Natural formula |
+|---|---|
+| magnesium citrate 150 mg effervescent tablet | — |
+| magnesium citrate 300 mg effervescent tablet | — |
 
 ## magnesium oxide `A12CC10`
 

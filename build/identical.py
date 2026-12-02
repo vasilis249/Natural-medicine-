@@ -114,7 +114,8 @@ for k, src in [("atropine", "Atropa belladonna / Datura (deadly nightshade)"),
                ("emetine", "Carapichea ipecacuanha"),
                ("ergot", "Claviceps purpurea (ergot fungus on rye)"),
                ("ergotamine", "Claviceps purpurea"),
-               ("dihydroergotamine", "semi-synthetic from ergot")]:
+               ("dihydroergotamine", "semi-synthetic from ergot"),
+               ("cytisin", "Laburnum anagyroides / Cytisus (golden rain tree - seeds are toxic)")]:
     idc(k, "identical", src, "forbidden_toxic",
         note="The natural source is dangerously toxic; only the pharmaceutical with exact dosing is acceptable.")
 for k, src in [("morphine", "Papaver somniferum (opium poppy)"), ("codeine", "Papaver somniferum"),

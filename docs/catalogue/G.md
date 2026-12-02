@@ -3,6 +3,18 @@
 Status key: see [coverage](../coverage.md). Doses are adult doses. Not medical advice.
 
 
+## clindamycin `G01AA10`
+
+**No reliable botanical equivalent - use the medicine**
+
+Gynaecological anti-infectives (candidiasis, bacterial vaginosis, trichomonas): no reliable botanical.
+
+Brands: Cleocin Vaginal (US), Dalacin cream (GB)
+
+| Product | Natural formula |
+|---|---|
+| clindamycin 2 % cream | — |
+
 ## metronidazole `G01AF01`
 
 **No reliable botanical equivalent - use the medicine**
@@ -15,6 +27,34 @@ Brands: Flagyl (GR), MetroGel-Vaginal (US), Zidoval (GB)
 |---|---|
 | metronidazole 0.75 % gel | — |
 | metronidazole 500 mg pessary | — |
+
+## fenticonazole `G01AF12`
+
+**No reliable botanical equivalent - use the medicine**
+
+Gynaecological anti-infectives (candidiasis, bacterial vaginosis, trichomonas): no reliable botanical.
+
+Brands: Lomexin (GR), Lomexin (IT)
+
+| Product | Natural formula |
+|---|---|
+| fenticonazole 2 % cream | — |
+| fenticonazole 200 mg pessary | — |
+| fenticonazole 600 mg pessary | — |
+
+## dinoprostone `G02AD02`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Uterotonics (oxytocin, ergometrine, prostaglandins): obstetric emergencies.
+
+Brands: Cervidil (US), Propess (GB), Prostin E2 (GB)
+
+| Product | Natural formula |
+|---|---|
+| dinoprostone 1 mg gel | — |
+| dinoprostone 10 mg pessary | — |
+| dinoprostone 2 mg gel | — |
 
 ## bromocriptine `G02CB01`
 
@@ -43,6 +83,18 @@ Avoid: chasteberry (dopaminergic)
 | Product | Natural formula |
 |---|---|
 | cabergoline 0.5 mg tablet | — |
+
+## atosiban `G02CX01`
+
+**Botanicals may support alongside the medicine - never instead**
+
+Other gynaecologicals.
+
+Brands: Tractocile (GB)
+
+| Product | Natural formula |
+|---|---|
+| atosiban 7.5 mg/mL injection | Chasteberry (Vitex agnus-castus) - **20 mg once daily**<br>Black cohosh (Actaea racemosa (Cimicifuga)) - **extract equal to 40 mg herb once daily (e.g. Remifemin 20 mg twice daily)**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 
 ## levonorgestrel 100 µg + ethinylestradiol 20 µg `G03AA07`
 
@@ -292,6 +344,22 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
 | estradiol 50 µg/24h transdermal patch | Black cohosh (Actaea racemosa (Cimicifuga)) - **extract equal to 40 mg herb once daily (e.g. Remifemin 20 mg twice daily)**<br>Sage (Salvia officinalis) - **tea 1–3 g up to 3 times daily / gargle**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 | estradiol 75 µg/24h transdermal patch | Black cohosh (Actaea racemosa (Cimicifuga)) - **extract equal to 40 mg herb once daily (e.g. Remifemin 20 mg twice daily)**<br>Sage (Salvia officinalis) - **tea 1–3 g up to 3 times daily / gargle**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
+## estriol `G03CA04`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+Oestrogens (HRT): for hot flushes botanicals may help; HRT also prevents osteoporosis.
+
+Brands: Ovestin (GB), Ovestin (GR), Ovestin (NL)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
+
+| Product | Natural formula |
+|---|---|
+| estriol 0.1 % cream | Black cohosh (Actaea racemosa (Cimicifuga)) - **extract equal to 40 mg herb once daily (e.g. Remifemin 20 mg twice daily)**<br>Sage (Salvia officinalis) - **tea 1–3 g up to 3 times daily / gargle**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| estriol 0.5 mg pessary | Black cohosh (Actaea racemosa (Cimicifuga)) - **extract equal to 40 mg herb once daily (e.g. Remifemin 20 mg twice daily)**<br>Sage (Salvia officinalis) - **tea 1–3 g up to 3 times daily / gargle**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| estriol 1 mg tablet | Black cohosh (Actaea racemosa (Cimicifuga)) - **extract equal to 40 mg herb once daily (e.g. Remifemin 20 mg twice daily)**<br>Sage (Salvia officinalis) - **tea 1–3 g up to 3 times daily / gargle**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
 ## conjugated estrogens `G03CA57`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -377,6 +445,18 @@ Brands: Duphaston (GB), Duphaston (GR), Duphaston (IN), Duphaston (NL)
 |---|---|
 | dydrogesterone 10 mg tablet | — |
 
+## dienogest `G03DB08`
+
+**No reliable botanical equivalent - use the medicine**
+
+Progestogens (endometrial protection, bleeding disorders, pregnancy support).
+
+Brands: Visanne (DE), Visanne (GR), Zalkya (GB)
+
+| Product | Natural formula |
+|---|---|
+| dienogest 2 mg tablet | — |
+
 ## norethisterone `G03DC02`
 
 **No reliable botanical equivalent - use the medicine**
@@ -388,6 +468,32 @@ Brands: Primolut N (GB), Primolut-Nor (DE)
 | Product | Natural formula |
 |---|---|
 | norethisterone 5 mg tablet | — |
+
+## follitropin alfa `G03GA05`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Gonadotropins and ovulation stimulants (fertility treatment).
+
+Brands: Gonal-f (GB), Gonal-f (US)
+
+| Product | Natural formula |
+|---|---|
+| follitropin alfa 300 IU prefilled pen/syringe | — |
+| follitropin alfa 450 IU prefilled pen/syringe | — |
+| follitropin alfa 900 IU prefilled pen/syringe | — |
+
+## choriogonadotropin alfa `G03GA08`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Gonadotropins and ovulation stimulants (fertility treatment).
+
+Brands: Ovidrel (US), Ovitrelle (GB)
+
+| Product | Natural formula |
+|---|---|
+| choriogonadotropin alfa 250 µg prefilled pen/syringe | — |
 
 ## follitropin alfa 150 IU + lutropin alfa 75 IU `G03GA30`
 
@@ -427,6 +533,18 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
 |---|---|
 | cyproterone 2 mg + ethinylestradiol 35 mcg | — |
 
+## mifepristone `G03XB01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Other sex-hormone modulators (SERMs, ulipristal, mifepristone).
+
+Brands: Mifegyne (GB), Mifeprex (US)
+
+| Product | Natural formula |
+|---|---|
+| mifepristone 200 mg tablet | — |
+
 ## raloxifene `G03XC01`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -454,6 +572,20 @@ Brands: Ditropan (GB), Ditropan (US), Kentera (GB), Oxytrol (US)
 | oxybutynin 3.9 mg/24h transdermal patch | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
 | oxybutynin 5 mg modified-release tablet/capsule | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
 | oxybutynin 5 mg tablet | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
+
+## propiverine `G04BD06`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Urinary antispasmodics (overactive bladder).
+
+Brands: Detrunorm (GB), Mictonorm (DE)
+
+| Product | Natural formula |
+|---|---|
+| propiverine 15 mg tablet | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
+| propiverine 30 mg modified-release tablet/capsule | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
+| propiverine 45 mg modified-release tablet/capsule | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
 
 ## tolterodine `G04BD07`
 
@@ -496,6 +628,19 @@ Brands: Regurin (GB), Spasmex (DE)
 | trospium 20 mg tablet | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
 | trospium 60 mg modified-release tablet/capsule | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
 
+## darifenacin `G04BD10`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Urinary antispasmodics (overactive bladder).
+
+Brands: Emselex (GB), Enablex (US)
+
+| Product | Natural formula |
+|---|---|
+| darifenacin 15 mg modified-release tablet/capsule | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
+| darifenacin 7.5 mg modified-release tablet/capsule | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
+
 ## fesoterodine `G04BD11`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -521,6 +666,34 @@ Brands: Betmiga (GB), Betmiga (GR), Myrbetriq (US)
 |---|---|
 | mirabegron 25 mg modified-release tablet/capsule | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
 | mirabegron 50 mg modified-release tablet/capsule | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
+
+## vibegron `G04BD15`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Urinary antispasmodics (overactive bladder).
+
+Brands: Gemtesa (US), Obgemsa (GB)
+
+| Product | Natural formula |
+|---|---|
+| vibegron 75 mg tablet | Pumpkin seed (Cucurbita pepo) - **10 g seed daily** |
+
+## alprostadil `G04BE01`
+
+**No reliable botanical equivalent - use the medicine**
+
+Erectile dysfunction drugs: no botanical with comparable evidence.
+
+Brands: Caverject (US), Edex (US), Vitaros (GB)
+
+Avoid: 'herbal' erection supplements - frequently adulterated with undeclared sildenafil/tadalafil
+
+| Product | Natural formula |
+|---|---|
+| alprostadil 10 µg injection | — |
+| alprostadil 20 µg injection | — |
+| alprostadil 300 µg cream | — |
 
 ## sildenafil `G04BE03`
 
@@ -630,6 +803,19 @@ Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; 
 |---|---|
 | phentolamine 2 mg + aviptadil 25 mcg | — |
 
+## dapoxetine `G04BX14`
+
+**Botanicals may support alongside the medicine - never instead**
+
+Other urologicals.
+
+Brands: Priligy (GB), Priligy (GR)
+
+| Product | Natural formula |
+|---|---|
+| dapoxetine 30 mg tablet | Cranberry (Vaccinium macrocarpon) - **extract equal to 36 mg PAC once daily**<br>Bearberry leaf (Arctostaphylos uva-ursi) - **in 2–4 divided doses**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+| dapoxetine 60 mg tablet | Cranberry (Vaccinium macrocarpon) - **extract equal to 36 mg PAC once daily**<br>Bearberry leaf (Arctostaphylos uva-ursi) - **in 2–4 divided doses**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+
 ## alfuzosin `G04CA01`
 
 **Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
@@ -653,6 +839,21 @@ Brands: Alna (DE), Flomax (GB), Flomax (US), Josir (FR), Omnic (DE), Omnic (GR)
 | Product | Natural formula |
 |---|---|
 | tamsulosin 0.4 mg capsule | Pumpkin seed (Cucurbita pepo) - **10 g seed daily**<br>Nettle root (Urtica dioica) - **300–600 mg/day (often with saw palmetto)**<br>Pygeum (African cherry) (Prunus africana) - **100 mg once daily**<br>Saw palmetto (Serenoa repens) - **320 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+
+## terazosin `G04CA03`
+
+**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
+
+BPH drugs: rule out prostate cancer (PSA, exam) first; botanicals only for mild symptoms.
+
+Brands: Hytrin (GB), Hytrin (US)
+
+| Product | Natural formula |
+|---|---|
+| terazosin 1 mg tablet | Pumpkin seed (Cucurbita pepo) - **10 g seed daily**<br>Nettle root (Urtica dioica) - **300–600 mg/day (often with saw palmetto)**<br>Pygeum (African cherry) (Prunus africana) - **100 mg once daily**<br>Saw palmetto (Serenoa repens) - **320 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| terazosin 10 mg tablet | Pumpkin seed (Cucurbita pepo) - **10 g seed daily**<br>Nettle root (Urtica dioica) - **300–600 mg/day (often with saw palmetto)**<br>Pygeum (African cherry) (Prunus africana) - **100 mg once daily**<br>Saw palmetto (Serenoa repens) - **320 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| terazosin 2 mg tablet | Pumpkin seed (Cucurbita pepo) - **10 g seed daily**<br>Nettle root (Urtica dioica) - **300–600 mg/day (often with saw palmetto)**<br>Pygeum (African cherry) (Prunus africana) - **100 mg once daily**<br>Saw palmetto (Serenoa repens) - **320 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
+| terazosin 5 mg tablet | Pumpkin seed (Cucurbita pepo) - **10 g seed daily**<br>Nettle root (Urtica dioica) - **300–600 mg/day (often with saw palmetto)**<br>Pygeum (African cherry) (Prunus africana) - **100 mg once daily**<br>Saw palmetto (Serenoa repens) - **320 mg once daily**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
 ## silodosin `G04CA04`
 

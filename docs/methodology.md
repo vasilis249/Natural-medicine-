@@ -5,8 +5,8 @@
 1. **Backbone: the WHO ATC/DDD index.** It is the international classification of medicines. Every level-5 code
    (5,678 substances or fixed combinations) becomes a record, with the WHO *defined daily dose* (DDD) where WHO
    gives one (2,765 dose rows).
-2. **Curated products** (`data/curated/products_*.txt`). About 420 of the most-used active ingredients worldwide,
-   with their standard marketed strengths and forms. That gives 1,712 product records.
+2. **Curated products** (`data/curated/products_*.txt`). About 640 of the most-used active ingredients worldwide,
+   with their standard marketed strengths and forms. That gives 2,122 product records.
 3. **Combinations** (`data/curated/combinations.txt` + the WHO combined-DDD list). This covers OTC analgesic and
    cold combinations, cardiometabolic fixed-dose combinations, inhalers, HIV/HCV regimens, contraceptives, eye
    and skin combinations.

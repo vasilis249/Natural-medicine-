@@ -10,7 +10,7 @@ from botanicals import B  # noqa: E402
 from class_rules import R  # noqa: E402
 
 # classes where a natural formula must NEVER be offered (by ATC prefix)
-CRITICAL = ["A10A", "B01", "C01A", "C01B", "C03C", "C07", "G03A", "H02", "H03A", "J01", "J02", "J04", "J05",
+CRITICAL = ["A02BB", "A10A", "B01", "C01A", "C01B", "C03C", "C07", "G03A", "H02", "H03A", "J01", "J02", "J04", "J05",
             "L01", "L02", "L04", "N02A", "N03", "N04", "N05A", "N07BC", "P01B", "R03", "S01E"]
 
 fail = []

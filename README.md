@@ -3,14 +3,14 @@
 This project maps conventional medicines to their botanical or natural counterparts, **with doses**. It also says
 honestly where **no** natural substitute exists and which herbs are dangerous alongside a medicine.
 
-**10,229 records**, international (built on the WHO ATC/DDD index):
+**11,098 records**, international (built on the WHO ATC/DDD index):
 
 | Record type | Count | What it is |
 |---|---|---|
 | WHO substance | 5,678 | Every substance in the WHO ATC index, with the WHO defined daily dose where one exists |
-| Product | 1,712 | A real marketed strength and form, e.g. *paracetamol 500 mg tablet* |
+| Product | 2,122 | A real marketed strength and form, e.g. *paracetamol 500 mg tablet* |
 | Combination | 345 | Fixed-dose combinations, e.g. *Panadol Extra = paracetamol 500 mg + caffeine 65 mg* |
-| Brand product | 2,494 | International brand × market, e.g. *Depon (GR)*, *Doliprane (FR)*, *Tylenol (US)* |
+| Brand product | 2,953 | International brand × market, e.g. *Depon (GR)*, *Doliprane (FR)*, *Tylenol (US)* |
 
 See [docs/coverage.md](docs/coverage.md) for the full statistics.
 

@@ -1,0 +1,248 @@
+# Second curation pass: further widely used medicines ("-" = no brand listed)
+# ---------------- A
+sucralfate | A02BX02 | tab 1 g; sus 1 g/5 mL | US Carafate; GB Antepsin; GR Peptonorm
+bismuth subsalicylate | A07BB | tab 262 mg; sus 262 mg/15 mL | US Pepto-Bismol
+misoprostol | A02BB01 | tab 200 µg | US Cytotec; GB Cytotec
+cimetidine | A02BA01 | tab 200,400,800 mg | US Tagamet; GB Tagamet
+hydrotalcite | A02AD04 | chew 500 mg | DE Talcid; GR Talcid
+magaldrate | A02AD02 | chew 800 mg; sus 800 mg/10 mL | DE Riopan; GR Riopan
+magnesium hydroxide | A02AA04 | sus 400 mg/5 mL | US Phillips' Milk of Magnesia
+levosulpiride | A03FA07 | tab 25 mg | IT Levopraid; GR Levopraid
+itopride | A03FA? | tab 50 mg | JP Ganaton; IN Ganaton
+alverine | A03AX08 | cap 60,120 mg | GB Spasmonal
+menthae piperitae aetheroleum | A03AX15 | cap 0.2 mL; cap 187 mg | GB Colpermin, Mintec; DE Medacalm
+dicycloverine | A03AA07 | tab 10,20 mg | US Bentyl; GB Merbentyl
+hyoscine | A04AD01 | patch 1.5 mg; tab 0.3 mg | US Transderm Scop; GB Scopoderm, Kwells
+meclozine | R06AE05 | tab 12.5,25 mg | US Antivert, Bonine; DE Bonamine
+prochlorperazine | N05AB04 | tab 5 mg; buccal 3 mg | GB Stemetil, Buccastem; US Compro
+dimenhydrinate | R06AA11 | tab 50 mg | US Dramamine; DE Vomex A; GR Dramamine
+docusate sodium | A06AA02 | cap 100 mg | US Colace; GB Dioctyl
+naloxegol | A06AH03 | tab 12.5,25 mg | US Movantik; GB Moventig
+lactitol | A06AD12 | sach 10 g | FR Importal; GB Lactitol
+repaglinide | A10BX02 | tab 0.5,1,2 mg | US Prandin; GB Prandin; DE NovoNorm
+nateglinide | A10BX03 | tab 60,120 mg | US Starlix; GB Starlix
+alogliptin | A10BH04 | tab 6.25,12.5,25 mg | US Nesina; GB Vipidia
+ertugliflozin | A10BK04 | tab 5,15 mg | US Steglatro; GB Steglatro
+gliquidone | A10BB08 | tab 30 mg | DE Glurenorm; GR Glurenorm
+insulin (human) | A10AC01 | pen 100 IU/mL | US Humulin N, Novolin N; GB Insulatard, Humulin I
+insulin glulisine | A10AB06 | pen 100 IU/mL | US Apidra; GB Apidra
+alfacalcidol | A11CC03 | cap 0.25,0.5,1 µg | GB One-Alpha; DE Doss; GR Alpha D3
+calcitriol | A11CC04 | cap 0.25,0.5 µg | US Rocaltrol; GB Rocaltrol; GR Rocaltrol
+thiamine | A11DA01 | tab 50 mg | -
+magnesium citrate | A12CC04 | eff 150,300 mg | DE Magnesium Verla
+iron polymaltose | B03AB05 | chew 100 mg; drops 50 mg/mL | CH Maltofer; GR Ferrum Hausmann
+ferric maltol | B03AB10 | cap 30 mg | US Accrufer; GB Feraccru
+# ---------------- B
+ticlopidine | B01AC05 | tab 250 mg | FR Ticlid
+alteplase | B01AD02 | inj 10,20,50 mg | US Activase; GB Actilyse
+tenecteplase | B01AD11 | inj 50 mg | US TNKase; GB Metalyse
+argatroban | B01AE03 | inj 100 mg/mL | US Argatroban
+bivalirudin | B01AE06 | inj 250 mg | US Angiomax
+nadroparin | B01AB06 | inj 2850,3800,5700 IU | FR Fraxiparine; GR Fraxiparine
+bemiparin | B01AB12 | inj 2500,3500 IU | ES Hibor; GR Zibor
+idarucizumab | V03AB37 | inj 2.5 g | US Praxbind; GB Praxbind
+# ---------------- C
+nicorandil | C01DX16 | tab 10,20 mg | GB Ikorel; FR Adancor
+molsidomine | C01DX12 | tab 2,4 mg | DE Corvaton; FR Corvasal
+adenosine | C01EB10 | inj 3 mg/mL | US Adenocard; GB Adenocor
+dobutamine | C01CA07 | inj 12.5 mg/mL | US Dobutamine
+norepinephrine | C01CA03 | inj 1 mg/mL | US Levophed
+midodrine | C01CA17 | tab 2.5,5,10 mg | US ProAmatine; GB Bramox
+xipamide | C03BA10 | tab 20 mg | DE Aquaphor
+metolazone | C03BA08 | tab 2.5,5 mg | US Zaroxolyn
+triamterene | C03DB02 | cap 50,100 mg | US Dyrenium
+celiprolol | C07AB08 | tab 200,400 mg | GB Celectol; FR Celectol
+esmolol | C07AB09 | inj 10 mg/mL | US Brevibloc; GB Brevibloc
+benazepril | C09AA07 | tab 5,10,20,40 mg | US Lotensin; FR Cibacene
+fosinopril | C09AA09 | tab 10,20,40 mg | US Monopril; FR Fozitec
+trandolapril | C09AA10 | cap 0.5,1,2,4 mg | US Mavik; GB Gopten; FR Odrik
+cilazapril | C09AA08 | tab 0.5,1,2.5,5 mg | GB Vascace; DE Dynorm
+imidapril | C09AA16 | tab 5,10,20 mg | GB Tanatril
+eprosartan | C09CA02 | tab 600 mg | US Teveten; GB Teveten
+manidipine | C08CA11 | tab 10,20 mg | IT Vascoman; ES Artedil
+nicardipine | C08CA04 | cap 20,30 mg; inj 2.5 mg/mL | US Cardene; FR Loxen
+nimodipine | C08CA06 | tab 30 mg; inj 0.2 mg/mL | US Nymalize; GB Nimotop; GR Nimotop
+isradipine | C08CA03 | cap 2.5,5 mg | US DynaCirc
+colesevelam | C10AC04 | tab 625 mg | US Welchol; GB Cholestagel
+icosapent ethyl | C10AX06 | cap 0.5,1 g | US Vascepa; GB Vazkepa
+nicotinic acid | C10AD02 | mr 375,500,750,1000 mg | US Niaspan
+# ---------------- D
+amorolfine | D01AE16 | lacquer 5% | GB Loceryl, Curanail; FR Loceryl; GR Loceryl
+ciclopirox | D01AE14 | lacquer 8%; cream 1% | US Penlac; DE Batrafen; GR Batrafen
+bifonazole | D01AC10 | cream 1% | DE Canesten Extra; GR Mycospor
+sertaconazole | D01AC14 | cream 2% | ES Dermofix; GR Dermofix; US Ertaczo
+clobetasone | D07AB01 | cream 0.05% | GB Eumovate; GR Eumovate
+fluocinolone acetonide | D07AC04 | cream 0.025% | US Synalar; GB Synalar
+prednicarbate | D07AC18 | cream 0.25% | DE Dermatop; GR Dermatop
+desonide | D07AB08 | cream 0.05% | US Desowen; FR Tridesonit
+diflucortolone | D07AC06 | cream 0.1% | DE Nerisona; GB Nerisone
+urea | D02AE01 | cream 5,10,25% | DE Eucerin UreaRepair; GB Balneum, Calmurid
+dexpanthenol | D03AX03 | oint 5% | DE Bepanthen; GR Bepanthol
+zinc oxide | D02AB | paste 10-40% | GB Sudocrem
+povidone-iodine | D08AG02 | sol 10%; oint 10% | US Betadine; GB Betadine; GR Betadine
+chlorhexidine | D08AC02 | sol 0.5,2,4% | US Hibiclens; GB Hibiscrub
+retapamulin | D06AX13 | oint 1% | US Altabax; GB Altargo
+tazarotene | D05AX05 | gel 0.05,0.1% | US Tazorac; GB Zorac
+trifarotene | D10AD06 | cream 0.005% | US Aklief; GB Aklief
+crotamiton | D04AX | cream 10% | GB Eurax; DE Euraxil
+dimetindene | D04AA13 | gel 0.1% | DE Fenistil; GR Fenistil
+salicylic acid | D11AF | sol 17%; plaster 40% | US Compound W; GB Salactol, Occlusal
+# ---------------- G
+clindamycin | G01AA10 | cream 2% | US Cleocin Vaginal; GB Dalacin cream
+fenticonazole | G01AF12 | pess 200,600 mg; cream 2% | IT Lomexin; GR Lomexin
+estriol | G03CA04 | cream 0.1%; pess 0.5 mg; tab 1 mg | NL Ovestin; GB Ovestin; GR Ovestin
+dienogest | G03DB08 | tab 2 mg | DE Visanne; GB Zalkya; GR Visanne
+mifepristone | G03XB01 | tab 200 mg | US Mifeprex; GB Mifegyne
+oxytocin | H01BB02 | inj 5,10 IU/mL | US Pitocin; GB Syntocinon
+carbetocin | H01BB03 | inj 100 µg/mL | GB Pabal; CA Duratocin
+dinoprostone | G02AD02 | pess 10 mg; gel 1,2 mg | US Cervidil; GB Propess, Prostin E2
+atosiban | G02CX01 | inj 7.5 mg/mL | GB Tractocile
+follitropin alfa | G03GA05 | pen 300,450,900 IU | US Gonal-f; GB Gonal-f
+choriogonadotropin alfa | G03GA08 | pen 250 µg | US Ovidrel; GB Ovitrelle
+terazosin | G04CA03 | tab 1,2,5,10 mg | US Hytrin; GB Hytrin
+darifenacin | G04BD10 | mr 7.5,15 mg | US Enablex; GB Emselex
+propiverine | G04BD06 | tab 15 mg; mr 30,45 mg | DE Mictonorm; GB Detrunorm
+vibegron | G04BD15 | tab 75 mg | US Gemtesa; GB Obgemsa
+dapoxetine | G04BX14 | tab 30,60 mg | GB Priligy; GR Priligy
+alprostadil | G04BE01 | inj 10,20 µg; cream 300 µg | US Caverject, Edex; GB Vitaros
+# ---------------- H
+betamethasone | H02AB01 | tab 0.5 mg; inj 4 mg/mL | US Celestone; GR Celestone
+deflazacort | H02AB13 | tab 6,30 mg | US Emflaza; IT Flantadin
+triamcinolone | H02AB08 | inj 40 mg/mL | US Kenalog-40; GB Kenalog
+cortisone | H02AB10 | tab 25 mg | US Cortone
+lanreotide | H01CB03 | inj 60,90,120 mg | US Somatuline Depot; GB Somatuline Autogel
+terlipressin | H01BA04 | inj 1 mg | US Terlivaz; GB Glypressin
+paricalcitol | H05BX02 | cap 1,2 µg; inj 5 µg/mL | US Zemplar; GB Zemplar
+# ---------------- J
+cefadroxil | J01DB05 | cap 500 mg; tab 1 g | US Duricef; GR Moxacef
+cefditoren | J01DD16 | tab 200,400 mg | US Spectracef; ES Meiact
+ceftaroline fosamil | J01DI02 | inj 600 mg | US Teflaro; GB Zinforo
+imipenem and cilastatin | J01DH51 | inj 500 mg | US Primaxin; GB Primaxin; FR Tienam
+aztreonam | J01DF01 | inj 1,2 g; neb 75 mg | US Azactam, Cayston; GB Azactam
+ampicillin and beta-lactamase inhibitor | J01CR01 | inj 1.5,3 g | US Unasyn
+pivmecillinam | J01CA08 | tab 200,400 mg | GB Selexid; DK Selexid
+temocillin | J01CA17 | inj 1,2 g | GB Negaban; BE Negaban
+tigecycline | J01AA12 | inj 50 mg | US Tygacil; GB Tygacil
+fidaxomicin | A07AA12 | tab 200 mg | US Dificid; GB Dificlir
+rifabutin | J04AB04 | cap 150 mg | US Mycobutin; GB Mycobutin
+dapsone | J04BA02 | tab 50,100 mg | US Dapsone
+clofazimine | J04BA01 | cap 50,100 mg | US Lamprene
+delamanid | J04AK06 | tab 50 mg | GB Deltyba
+norfloxacin | J01MA06 | tab 400 mg | US Noroxin; GR Noroxin
+chloramphenicol | J01BA01 | inj 1 g | US Chloromycetin
+ornidazole | P01AB03 | tab 500 mg | CH Tiberal; IN Ornof
+secnidazole | P01AB07 | gran 2 g | US Solosec; FR Secnol
+isavuconazole | J02AC05 | cap 100 mg; inj 200 mg | US Cresemba; GB Cresemba
+caspofungin | J02AX04 | inj 50,70 mg | US Cancidas; GB Cancidas
+micafungin | J02AX05 | inj 50,100 mg | US Mycamine; GB Mycamine
+anidulafungin | J02AX06 | inj 100 mg | US Eraxis; GB Ecalta
+amphotericin b | J02AA01 | inj 50 mg | US AmBisome, Fungizone; GB AmBisome
+griseofulvin | D01BA01 | tab 125,500 mg | US Gris-PEG, Grifulvin V
+ganciclovir | J05AB06 | inj 500 mg | US Cytovene; GB Cymevene
+letermovir | J05AX18 | tab 240,480 mg | US Prevymis; GB Prevymis
+lamivudine | J05AF05 | tab 100,150,300 mg | US Epivir; GB Epivir, Zeffix
+abacavir | J05AF06 | tab 300 mg | US Ziagen; GB Ziagen
+zidovudine | J05AF01 | cap 100,250 mg | US Retrovir; GB Retrovir
+efavirenz | J05AG03 | tab 600 mg | US Sustiva; GB Sustiva
+nevirapine | J05AG01 | tab 200 mg; mr 400 mg | US Viramune; GB Viramune
+etravirine | J05AG04 | tab 100,200 mg | US Intelence; GB Intelence
+doravirine | J05AG06 | tab 100 mg | US Pifeltro; GB Pifeltro
+atazanavir | J05AE08 | cap 150,200,300 mg | US Reyataz; GB Reyataz
+lopinavir and ritonavir | J05AR10 | tab 200,100 mg | US Kaletra; GB Kaletra
+cabotegravir | J05AJ04 | inj 600 mg; tab 30 mg | US Apretude, Vocabria; GB Vocabria
+maraviroc | J05AX09 | tab 150,300 mg | US Selzentry; GB Celsentri
+molnupiravir | J05AX? | cap 200 mg | GB Lagevrio
+# ---------------- M
+lornoxicam | M01AC05 | tab 4,8 mg | DE Telos; GR Xefo
+tenoxicam | M01AC02 | tab 20 mg | FR Tilcotil; GR Tilcotil
+etodolac | M01AB08 | tab 200,300,400 mg | US Lodine; IT Lodine
+nabumetone | M01AX01 | tab 500,750 mg | US Relafen; GB Relifex
+flurbiprofen | M01AE09 | tab 50,100 mg | US Ansaid; GB Froben
+mefenamic acid | M01AG01 | cap 250 mg; tab 500 mg | GB Ponstan; GR Ponstan; IN Meftal
+tolfenamic acid | M01AG02 | tab 200 mg | GB Clotam
+ketorolac | M01AB15 | tab 10 mg; inj 30 mg/mL | US Toradol; IT Toradol; GR Toradol
+parecoxib | M01AH04 | inj 40 mg | GB Dynastat; GR Dynastat
+chondroitin sulfate | M01AX25 | cap 400,800 mg | IT Condral; FR Structum
+eperisone | M03BX09 | tab 50 mg | JP Myonal; IT Expose
+dantrolene | M03CA01 | cap 25,100 mg; inj 20 mg | US Dantrium; GB Dantrium
+probenecid | M04AB01 | tab 500 mg | US Probenecid
+romosozumab | M05BX06 | pen 105 mg | US Evenity; GB Evenity
+# ---------------- N
+dihydrocodeine | N02AA08 | tab 30 mg; mr 60,90,120 mg | GB DF118 Forte, DHC Continus
+pethidine | N02AB02 | inj 50 mg/mL | US Demerol; GB Pethidine
+nalbuphine | N02AF02 | inj 10 mg/mL | US Nubain
+ketamine | N01AX03 | inj 10,50 mg/mL | US Ketalar; GB Ketalar
+esketamine | N06AX27 | nasal 28 mg | US Spravato; GB Spravato
+clobazam | N05BA09 | tab 10 mg | US Onfi; GB Frisium; GR Frisium
+eslicarbazepine | N03AF04 | tab 200,400,800 mg | US Aptiom; GB Zebinix
+rufinamide | N03AF03 | tab 100,200,400 mg | US Banzel; GB Inovelon
+vigabatrin | N03AG04 | tab 500 mg; sach 500 mg | US Sabril; GB Sabril
+primidone | N03AA03 | tab 50,250 mg | US Mysoline; GB Mysoline
+stiripentol | N03AX17 | cap 250,500 mg | US Diacomit; GB Diacomit
+safinamide | N04BD03 | tab 50,100 mg | US Xadago; GB Xadago
+opicapone | N04BX04 | cap 25,50 mg | US Ongentys; GB Ongentys
+tolcapone | N04BX01 | tab 100 mg | US Tasmar
+apomorphine | N04BC07 | pen 10 mg/mL | US Apokyn; GB APO-go
+flupentixol | N05AF01 | tab 0.5,1,3 mg; depot 20 mg/mL | GB Depixol, Fluanxol; DE Fluanxol
+zuclopenthixol | N05AF05 | tab 2,10,25 mg; depot 200 mg/mL | GB Clopixol; DE Ciatyl-Z
+fluphenazine | N05AB02 | depot 25 mg/mL | US Prolixin; GB Modecate
+perphenazine | N05AB03 | tab 2,4,8 mg | US Trilafon
+levomepromazine | N05AA02 | tab 25 mg; inj 25 mg/mL | GB Nozinan; FR Nozinan
+asenapine | N05AH05 | sl 5,10 mg | US Saphris; GB Sycrest
+brexpiprazole | N05AX16 | tab 0.5,1,2,3,4 mg | US Rexulti; GB Rexulti
+tiapride | N05AL03 | tab 100 mg | FR Tiapridal; DE Tiapridex
+chlordiazepoxide | N05BA02 | cap 5,10,25 mg | US Librium; GB Librium
+clorazepate | N05BA05 | cap 5,10 mg | FR Tranxene; GR Tranxene
+lormetazepam | N05CD06 | tab 1,2 mg | DE Noctamid; GR Noctamid
+nitrazepam | N05CD02 | tab 5 mg | GB Mogadon
+triazolam | N05CD05 | tab 0.125,0.25 mg | US Halcion; GR Halcion
+mianserin | N06AX03 | tab 10,30 mg | NL Tolvon; GB Mianserin
+reboxetine | N06AX18 | tab 4 mg | GB Edronax; GR Edronax
+milnacipran | N06AX17 | cap 25,50 mg | FR Ixel; US Savella
+vilazodone | N06AX24 | tab 10,20,40 mg | US Viibryd
+tianeptine | N06AX14 | tab 12.5 mg | FR Stablon; GR Stablon
+doxepin | N06AA12 | cap 10,25,50 mg; tab 3,6 mg | US Silenor; DE Aponal
+dosulepin | N06AA16 | cap 25 mg; tab 75 mg | GB Prothiaden
+trimipramine | N06AA06 | tab 25,100 mg | DE Stangyl; FR Surmontil
+opipramol | N06AA05 | tab 50,100 mg | DE Insidon
+phenelzine | N06AF03 | tab 15 mg | US Nardil; GB Nardil
+dexamfetamine | N06BA02 | tab 5,10 mg | US Zenzedi; GB Amfexa
+guanfacine | C02AC02 | mr 1,2,3,4 mg | US Intuniv; GB Intuniv
+flunarizine | N07CA03 | cap 5,10 mg | BE Sibelium; GR Sibelium
+pizotifen | N02CX01 | tab 0.5,1.5 mg | GB Sanomigran
+cytisinicline | N07BA04 | tab 1.5 mg | PL Desmoxan; BG Tabex
+lacosamide | N03AX18 | inj 10 mg/mL | US Vimpat
+# ---------------- R
+dimetindene | R06AB03 | drops 1 mg/mL; tab 1 mg | DE Fenistil; GR Fenistil
+clemastine | R06AA04 | tab 1 mg | DE Tavegil; GR Tavegyl
+cyproheptadine | R06AX02 | tab 4 mg | US Periactin; GR Periactin
+mizolastine | R06AX25 | mr 10 mg | FR Mizollen; GR Mizollen
+erdosteine | R05CB15 | cap 300 mg | GB Erdotin; IT Erdotin
+cloperastine | R05DB21 | syr 17.7 mg/5 mL | IT Seki; ES Flutox
+pentoxyverine | R05DB05 | syr 10 mg/5 mL | DE Sedotussin
+noscapine | R05DA07 | tab 15 mg | CH Tussanil
+naphazoline | R01AA08 | nasal 0.05% | DE Privin; FR Derinox
+tramazoline | R01AA09 | nasal 0.12% | DE Ellatun
+beclometasone | R01AD01 | nasal 50 µg/dose | US Beconase; GB Beconase
+amylmetacresol | R02AA03 | loz 0.6 mg | GB Strepsils; GR Strepsils
+benzocaine | R02AD01 | loz 8 mg | US Cepacol
+aminophylline | R03DA05 | inj 25 mg/mL; mr 225 mg | GB Phyllocontin
+doxofylline | R03DA11 | tab 400 mg | IT Ansimar; GR Ansimar
+zafirlukast | R03DC01 | tab 20 mg | US Accolate
+tezepelumab | R03DX11 | pen 210 mg | US Tezspire; GB Tezspire
+# ---------------- S
+tafluprost | S01EE05 | eye 0.0015% | US Zioptan; GB Saflutan
+loteprednol | S01BA14 | eye 0.5% | US Lotemax; GB Lotemax
+fluorometholone | S01BA07 | eye 0.1% | US FML; GB FML
+ketorolac | S01BC05 | eye 0.5% | US Acular; GB Acular; GR Acular
+nepafenac | S01BC10 | eye 0.1,0.3% | US Nevanac, Ilevro; GB Nevanac
+bromfenac | S01BC11 | eye 0.09% | US Prolensa; GB Yellox
+azithromycin | S01AA26 | eye 1.5% | US AzaSite; FR Azyter
+netilmicin | S01AA23 | eye 0.3% | IT Nettacin; GR Nettacin
+lifitegrast | S01XA25 | eye 5% | US Xiidra; GB Xiidra
+netarsudil | S01EX05 | eye 0.02% | US Rhopressa; GB Rhokiinsa
+# ---------------- V
+methylene blue | V03AB17 | inj 5 mg/mL | US ProvayBlue
+hydroxocobalamin | V03AB33 | inj 5 g | US Cyanokit; GB Cyanokit
+fomepizole | V03AB34 | inj 1 g/mL | US Antizol
+glucarpidase | V03AF06 | inj 1000 U | US Voraxaze

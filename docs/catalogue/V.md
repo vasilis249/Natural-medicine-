@@ -17,6 +17,18 @@ Brands: Narcan (US), Nyxoid (GB), Prenoxad (GB)
 | naloxone 1.8 mg nasal spray | — |
 | naloxone 4 mg nasal spray | — |
 
+## methylene blue `V03AB17`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIDOTES: poisoning emergencies.
+
+Brands: ProvayBlue (US)
+
+| Product | Natural formula |
+|---|---|
+| methylene blue 5 mg/mL injection | — |
+
 ## acetylcysteine `V03AB23`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -41,6 +53,30 @@ Brands: Anexate (GB), Romazicon (US)
 |---|---|
 | flumazenil 0.1 mg/mL injection | — |
 
+## hydroxocobalamin `V03AB33`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIDOTES: poisoning emergencies.
+
+Brands: Cyanokit (GB), Cyanokit (US)
+
+| Product | Natural formula |
+|---|---|
+| hydroxocobalamin 5 g injection | — |
+
+## fomepizole `V03AB34`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIDOTES: poisoning emergencies.
+
+Brands: Antizol (US)
+
+| Product | Natural formula |
+|---|---|
+| fomepizole 1 g/mL injection | — |
+
 ## sugammadex `V03AB35`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -52,6 +88,18 @@ Brands: Bridion (GB), Bridion (US)
 | Product | Natural formula |
 |---|---|
 | sugammadex 100 mg/mL injection | — |
+
+## idarucizumab `V03AB37`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIDOTES: poisoning emergencies.
+
+Brands: Praxbind (GB), Praxbind (US)
+
+| Product | Natural formula |
+|---|---|
+| idarucizumab 2.5 g injection | — |
 
 ## deferasirox `V03AC03`
 
@@ -147,3 +195,15 @@ Brands: Calcium folinate (GB), Leucovorin (US)
 |---|---|
 | calcium folinate 10 mg/mL injection | — |
 | calcium folinate 15 mg tablet | — |
+
+## glucarpidase `V03AF09`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Other therapeutic products (antidotes, iron chelators, phosphate/potassium binders, detoxifiers).
+
+Brands: Voraxaze (US)
+
+| Product | Natural formula |
+|---|---|
+| glucarpidase 1000 U injection | — |

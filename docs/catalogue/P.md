@@ -43,6 +43,30 @@ Brands: Fasigyn (GB), Tindamax (US)
 |---|---|
 | tinidazole 500 mg tablet | — |
 
+## ornidazole `P01AB03`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Agents against amoebiasis and other protozoa (metronidazole, tinidazole).
+
+Brands: Ornof (IN), Tiberal (CH)
+
+| Product | Natural formula |
+|---|---|
+| ornidazole 500 mg tablet | — |
+
+## secnidazole `P01AB07`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Agents against amoebiasis and other protozoa (metronidazole, tinidazole).
+
+Brands: Secnol (FR), Solosec (US)
+
+| Product | Natural formula |
+|---|---|
+| secnidazole 2 g granules | — |
+
 ## metronidazole 0.4 g + furazolidone 0.1 g `P01AB51`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**

@@ -101,6 +101,22 @@ Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; 
 | enoxaparin 60 mg injection | — |
 | enoxaparin 80 mg injection | — |
 
+## nadroparin `B01AB06`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTITHROMBOTICS: stopping or replacing them can cause stroke, heart attack or pulmonary embolism.
+
+Brands: Fraxiparine (FR), Fraxiparine (GR)
+
+Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; willow bark / meadowsweet; high-dose fish/algal oil; St John's wort (lowers warfarin/DOAC levels); vitamin K2/natto and green-vegetable binges (warfarin); cranberry (warfarin); dong quai; feverfew
+
+| Product | Natural formula |
+|---|---|
+| nadroparin 2850 IU injection | — |
+| nadroparin 3800 IU injection | — |
+| nadroparin 5700 IU injection | — |
+
 ## tinzaparin `B01AB10`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -119,6 +135,21 @@ Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; 
 | tinzaparin 3500 IU injection | — |
 | tinzaparin 4500 IU injection | — |
 
+## bemiparin `B01AB12`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTITHROMBOTICS: stopping or replacing them can cause stroke, heart attack or pulmonary embolism.
+
+Brands: Hibor (ES), Zibor (GR)
+
+Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; willow bark / meadowsweet; high-dose fish/algal oil; St John's wort (lowers warfarin/DOAC levels); vitamin K2/natto and green-vegetable binges (warfarin); cranberry (warfarin); dong quai; feverfew
+
+| Product | Natural formula |
+|---|---|
+| bemiparin 2500 IU injection | — |
+| bemiparin 3500 IU injection | — |
+
 ## clopidogrel `B01AC04`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -132,6 +163,20 @@ Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; 
 | Product | Natural formula |
 |---|---|
 | clopidogrel 75 mg tablet | — |
+
+## ticlopidine `B01AC05`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTITHROMBOTICS: stopping or replacing them can cause stroke, heart attack or pulmonary embolism.
+
+Brands: Ticlid (FR)
+
+Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; willow bark / meadowsweet; high-dose fish/algal oil; St John's wort (lowers warfarin/DOAC levels); vitamin K2/natto and green-vegetable binges (warfarin); cranberry (warfarin); dong quai; feverfew
+
+| Product | Natural formula |
+|---|---|
+| ticlopidine 250 mg tablet | — |
 
 ## acetylsalicylic acid `B01AC06`
 
@@ -263,6 +308,64 @@ Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; 
 | Product | Natural formula |
 |---|---|
 | acetylsalicylic acid 81 mg + esomeprazole 20 mg | — |
+
+## alteplase `B01AD02`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTITHROMBOTICS: stopping or replacing them can cause stroke, heart attack or pulmonary embolism.
+
+Brands: Actilyse (GB), Activase (US)
+
+Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; willow bark / meadowsweet; high-dose fish/algal oil; St John's wort (lowers warfarin/DOAC levels); vitamin K2/natto and green-vegetable binges (warfarin); cranberry (warfarin); dong quai; feverfew
+
+| Product | Natural formula |
+|---|---|
+| alteplase 10 mg injection | — |
+| alteplase 20 mg injection | — |
+| alteplase 50 mg injection | — |
+
+## tenecteplase `B01AD11`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTITHROMBOTICS: stopping or replacing them can cause stroke, heart attack or pulmonary embolism.
+
+Brands: Metalyse (GB), TNKase (US)
+
+Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; willow bark / meadowsweet; high-dose fish/algal oil; St John's wort (lowers warfarin/DOAC levels); vitamin K2/natto and green-vegetable binges (warfarin); cranberry (warfarin); dong quai; feverfew
+
+| Product | Natural formula |
+|---|---|
+| tenecteplase 50 mg injection | — |
+
+## argatroban `B01AE03`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTITHROMBOTICS: stopping or replacing them can cause stroke, heart attack or pulmonary embolism.
+
+Brands: Argatroban (US)
+
+Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; willow bark / meadowsweet; high-dose fish/algal oil; St John's wort (lowers warfarin/DOAC levels); vitamin K2/natto and green-vegetable binges (warfarin); cranberry (warfarin); dong quai; feverfew
+
+| Product | Natural formula |
+|---|---|
+| argatroban 100 mg/mL injection | — |
+
+## bivalirudin `B01AE06`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTITHROMBOTICS: stopping or replacing them can cause stroke, heart attack or pulmonary embolism.
+
+Brands: Angiomax (US)
+
+Avoid: ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin; willow bark / meadowsweet; high-dose fish/algal oil; St John's wort (lowers warfarin/DOAC levels); vitamin K2/natto and green-vegetable binges (warfarin); cranberry (warfarin); dong quai; feverfew
+
+| Product | Natural formula |
+|---|---|
+| bivalirudin 250 mg injection | — |
 
 ## dabigatran etexilate `B01AE07`
 
@@ -417,6 +520,35 @@ Avoid: tea, coffee, calcium with iron doses
 | ferrous sulfate 200 mg tablet | Acerola cherry (Malpighia emarginata) - **dose calculated from target vitamin C**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 | ferrous sulfate 256 mg modified-release tablet/capsule | Acerola cherry (Malpighia emarginata) - **dose calculated from target vitamin C**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 | ferrous sulfate 325 mg tablet | Acerola cherry (Malpighia emarginata) - **dose calculated from target vitamin C**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+
+## iron polymaltose `B03AB05`
+
+**Botanicals may support alongside the medicine - never instead**
+
+Iron deficiency needs medicinal iron; plants supply only non-haem iron.
+
+Brands: Ferrum Hausmann (GR), Maltofer (CH)
+
+Avoid: tea, coffee, calcium with iron doses
+
+| Product | Natural formula |
+|---|---|
+| iron polymaltose 100 mg chewable tablet | Acerola cherry (Malpighia emarginata) - **dose calculated from target vitamin C**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+| iron polymaltose 50 mg/mL oral drops | Acerola cherry (Malpighia emarginata) - **dose calculated from target vitamin C**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+
+## ferric maltol `B03AB10`
+
+**Botanicals may support alongside the medicine - never instead**
+
+Iron deficiency needs medicinal iron; plants supply only non-haem iron.
+
+Brands: Accrufer (US), Feraccru (GB)
+
+Avoid: tea, coffee, calcium with iron doses
+
+| Product | Natural formula |
+|---|---|
+| ferric maltol 30 mg capsule | Acerola cherry (Malpighia emarginata) - **dose calculated from target vitamin C**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 
 ## ferric carboxymaltose `B03AC`
 

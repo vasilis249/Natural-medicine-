@@ -47,6 +47,20 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 | minocycline 100 mg capsule | — |
 | minocycline 50 mg capsule | — |
 
+## tigecycline `J01AA12`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
+
+Brands: Tygacil (GB), Tygacil (US)
+
+Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
+
+| Product | Natural formula |
+|---|---|
+| tigecycline 50 mg injection | — |
+
 ## tetracycline 115.4 mg + chlortetracycline 115.4 mg + demeclocycline 69.2 mg `J01AA20`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -60,6 +74,20 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 | Product | Natural formula |
 |---|---|
 | tetracycline 115.4 mg + chlortetracycline 115.4 mg + demeclocycline 69.2 mg | — |
+
+## chloramphenicol `J01BA01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
+
+Brands: Chloromycetin (US)
+
+Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
+
+| Product | Natural formula |
+|---|---|
+| chloramphenicol 1 g injection | — |
 
 ## ampicillin `J01CA01`
 
@@ -94,6 +122,36 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 | amoxicillin 250 mg/5 mL oral suspension | — |
 | amoxicillin 500 mg capsule | — |
 | amoxicillin 875 mg tablet | — |
+
+## pivmecillinam `J01CA08`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
+
+Brands: Selexid (DK), Selexid (GB)
+
+Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
+
+| Product | Natural formula |
+|---|---|
+| pivmecillinam 200 mg tablet | — |
+| pivmecillinam 400 mg tablet | — |
+
+## temocillin `J01CA17`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
+
+Brands: Negaban (BE), Negaban (GB)
+
+Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
+
+| Product | Natural formula |
+|---|---|
+| temocillin 1 g injection | — |
+| temocillin 2 g injection | — |
 
 ## pivampicillin 0.125 g + pivmecillinam 0.1 g `J01CA20`
 
@@ -184,6 +242,21 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 |---|---|
 | flucloxacillin 250 mg capsule | — |
 | flucloxacillin 500 mg capsule | — |
+
+## ampicillin and beta-lactamase inhibitor `J01CR01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
+
+Brands: Unasyn (US)
+
+Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
+
+| Product | Natural formula |
+|---|---|
+| ampicillin and beta-lactamase inhibitor 1.5 g injection | — |
+| ampicillin and beta-lactamase inhibitor 3 g injection | — |
 
 ## amoxicillin and beta-lactamase inhibitor `J01CR02`
 
@@ -363,6 +436,21 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 | cefazolin 1 g injection | — |
 | cefazolin 2 g injection | — |
 
+## cefadroxil `J01DB05`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
+
+Brands: Duricef (US), Moxacef (GR)
+
+Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
+
+| Product | Natural formula |
+|---|---|
+| cefadroxil 1 g tablet | — |
+| cefadroxil 500 mg capsule | — |
+
 ## cefuroxime `J01DC02`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -492,6 +580,21 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 | cefpodoxime 100 mg tablet | — |
 | cefpodoxime 200 mg tablet | — |
 
+## cefditoren `J01DD16`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
+
+Brands: Meiact (ES), Spectracef (US)
+
+Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
+
+| Product | Natural formula |
+|---|---|
+| cefditoren 200 mg tablet | — |
+| cefditoren 400 mg tablet | — |
+
 ## cefepime `J01DE01`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -506,6 +609,22 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 |---|---|
 | cefepime 1 g injection | — |
 | cefepime 2 g injection | — |
+
+## aztreonam `J01DF01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
+
+Brands: Azactam (GB), Azactam (US), Cayston (US)
+
+Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
+
+| Product | Natural formula |
+|---|---|
+| aztreonam 1 g injection | — |
+| aztreonam 2 g injection | — |
+| aztreonam 75 mg nebuliser solution | — |
 
 ## meropenem `J01DH02`
 
@@ -535,6 +654,34 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 | Product | Natural formula |
 |---|---|
 | ertapenem 1 g injection | — |
+
+## imipenem and cilastatin `J01DH51`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
+
+Brands: Primaxin (GB), Primaxin (US), Tienam (FR)
+
+Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
+
+| Product | Natural formula |
+|---|---|
+| imipenem and cilastatin 500 mg injection | — |
+
+## ceftaroline fosamil `J01DI02`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
+
+Brands: Teflaro (US), Zinforo (GB)
+
+Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
+
+| Product | Natural formula |
+|---|---|
+| ceftaroline fosamil 600 mg injection | — |
 
 ## trimethoprim `J01EA01`
 
@@ -862,6 +1009,20 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 | ciprofloxacin 500 mg tablet | — |
 | ciprofloxacin 750 mg tablet | — |
 
+## norfloxacin `J01MA06`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
+
+Brands: Noroxin (GR), Noroxin (US)
+
+Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
+
+| Product | Natural formula |
+|---|---|
+| norfloxacin 400 mg tablet | — |
+
 ## levofloxacin `J01MA12`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -1180,6 +1341,20 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 | daptomycin 350 mg injection | — |
 | daptomycin 500 mg injection | — |
 
+## amphotericin b `J02AA01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Systemic antifungals: invasive fungal infections are life-threatening.
+
+Brands: AmBisome (GB), AmBisome (US), Fungizone (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); berberine
+
+| Product | Natural formula |
+|---|---|
+| amphotericin b 50 mg injection | — |
+
 ## fluconazole `J02AC01`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -1243,6 +1418,65 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); berberine
 |---|---|
 | posaconazole 100 mg tablet | — |
 
+## isavuconazole `J02AC05`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Systemic antifungals: invasive fungal infections are life-threatening.
+
+Brands: Cresemba (GB), Cresemba (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); berberine
+
+| Product | Natural formula |
+|---|---|
+| isavuconazole 100 mg capsule | — |
+| isavuconazole 200 mg injection | — |
+
+## caspofungin `J02AX04`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Systemic antifungals: invasive fungal infections are life-threatening.
+
+Brands: Cancidas (GB), Cancidas (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); berberine
+
+| Product | Natural formula |
+|---|---|
+| caspofungin 50 mg injection | — |
+| caspofungin 70 mg injection | — |
+
+## micafungin `J02AX05`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Systemic antifungals: invasive fungal infections are life-threatening.
+
+Brands: Mycamine (GB), Mycamine (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); berberine
+
+| Product | Natural formula |
+|---|---|
+| micafungin 100 mg injection | — |
+| micafungin 50 mg injection | — |
+
+## anidulafungin `J02AX06`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Systemic antifungals: invasive fungal infections are life-threatening.
+
+Brands: Ecalta (GB), Eraxis (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); berberine
+
+| Product | Natural formula |
+|---|---|
+| anidulafungin 100 mg injection | — |
+
 ## rifampicin `J04AB02`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -1257,6 +1491,20 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
 |---|---|
 | rifampicin 150 mg capsule | — |
 | rifampicin 300 mg capsule | — |
+
+## rifabutin `J04AB04`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Anti-tuberculosis and antimycobacterial drugs: incomplete treatment causes drug-resistant TB.
+
+Brands: Mycobutin (GB), Mycobutin (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
+
+| Product | Natural formula |
+|---|---|
+| rifabutin 150 mg capsule | — |
 
 ## isoniazid `J04AC01`
 
@@ -1315,6 +1563,20 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
 | Product | Natural formula |
 |---|---|
 | bedaquiline 100 mg tablet | — |
+
+## delamanid `J04AK06`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Anti-tuberculosis and antimycobacterial drugs: incomplete treatment causes drug-resistant TB.
+
+Brands: Deltyba (GB)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
+
+| Product | Natural formula |
+|---|---|
+| delamanid 50 mg tablet | — |
 
 ## rifampicin 0.15 g + isoniazid 0.1 g `J04AM02`
 
@@ -1470,6 +1732,36 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
 |---|---|
 | rifampicin 150 mg + ethambutol 275 mg + isoniazid 75 mg | — |
 
+## clofazimine `J04BA01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Anti-tuberculosis and antimycobacterial drugs: incomplete treatment causes drug-resistant TB.
+
+Brands: Lamprene (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
+
+| Product | Natural formula |
+|---|---|
+| clofazimine 100 mg capsule | — |
+| clofazimine 50 mg capsule | — |
+
+## dapsone `J04BA02`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Anti-tuberculosis and antimycobacterial drugs: incomplete treatment causes drug-resistant TB.
+
+Brands: Dapsone (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels)
+
+| Product | Natural formula |
+|---|---|
+| dapsone 100 mg tablet | — |
+| dapsone 50 mg tablet | — |
+
 ## aciclovir `J05AB01`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -1486,6 +1778,20 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplem
 | aciclovir 250 mg injection | — |
 | aciclovir 400 mg tablet | — |
 | aciclovir 800 mg tablet | — |
+
+## ganciclovir `J05AB06`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Cymevene (GB), Cytovene (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| ganciclovir 500 mg injection | — |
 
 ## famciclovir `J05AB09`
 
@@ -1546,6 +1852,36 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplem
 |---|---|
 | remdesivir 100 mg injection | — |
 
+## molnupiravir `J05AB18`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Lagevrio (GB)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| molnupiravir 200 mg capsule | — |
+
+## atazanavir `J05AE08`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Reyataz (GB), Reyataz (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| atazanavir 150 mg capsule | — |
+| atazanavir 200 mg capsule | — |
+| atazanavir 300 mg capsule | — |
+
 ## darunavir `J05AE10`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -1575,6 +1911,51 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplem
 | Product | Natural formula |
 |---|---|
 | nirmatrelvir 150 mg + ritonavir 100 mg | — |
+
+## zidovudine `J05AF01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Retrovir (GB), Retrovir (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| zidovudine 100 mg capsule | — |
+| zidovudine 250 mg capsule | — |
+
+## lamivudine `J05AF05`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Epivir (GB), Epivir (US), Zeffix (GB)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| lamivudine 100 mg tablet | — |
+| lamivudine 150 mg tablet | — |
+| lamivudine 300 mg tablet | — |
+
+## abacavir `J05AF06`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Ziagen (GB), Ziagen (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| abacavir 300 mg tablet | — |
 
 ## tenofovir disoproxil `J05AF07`
 
@@ -1620,6 +2001,50 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplem
 |---|---|
 | tenofovir alafenamide 25 mg tablet | — |
 
+## nevirapine `J05AG01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Viramune (GB), Viramune (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| nevirapine 200 mg tablet | — |
+| nevirapine 400 mg modified-release tablet/capsule | — |
+
+## efavirenz `J05AG03`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Sustiva (GB), Sustiva (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| efavirenz 600 mg tablet | — |
+
+## etravirine `J05AG04`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Intelence (GB), Intelence (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| etravirine 100 mg tablet | — |
+| etravirine 200 mg tablet | — |
+
 ## rilpivirine `J05AG05`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -1633,6 +2058,20 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplem
 | Product | Natural formula |
 |---|---|
 | rilpivirine 25 mg tablet | — |
+
+## doravirine `J05AG06`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Pifeltro (GB), Pifeltro (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| doravirine 100 mg tablet | — |
 
 ## zanamivir `J05AH01`
 
@@ -1692,6 +2131,21 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplem
 | Product | Natural formula |
 |---|---|
 | dolutegravir 50 mg tablet | — |
+
+## cabotegravir `J05AJ04`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Apretude (US), Vocabria (GB), Vocabria (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| cabotegravir 30 mg tablet | — |
+| cabotegravir 600 mg injection | — |
 
 ## sofosbuvir `J05AP08`
 
@@ -2006,6 +2460,21 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplem
 |---|---|
 | emtricitabine 200 mg + tenofovir disoproxil 245 mg + elvitegravir 150 mg + cobicistat 150 mg | — |
 
+## lopinavir and ritonavir `J05AR10`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Kaletra (GB), Kaletra (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| lopinavir and ritonavir 100 mg tablet | — |
+| lopinavir and ritonavir 200 mg tablet | — |
+
 ## lamivudine 300 mg + tenofovir disoproxil 300 mg + efavirenz 600 mg `J05AR11`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**
@@ -2258,6 +2727,36 @@ Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplem
 | Product | Natural formula |
 |---|---|
 | lamivudine 300 mg + dolutegravir 50 mg | — |
+
+## maraviroc `J05AX09`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Celsentri (GB), Selzentry (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| maraviroc 150 mg tablet | — |
+| maraviroc 300 mg tablet | — |
+
+## letermovir `J05AX18`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+ANTIVIRALS (HIV, hepatitis, herpes, influenza, COVID-19).
+
+Brands: Prevymis (GB), Prevymis (US)
+
+Avoid: St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+
+| Product | Natural formula |
+|---|---|
+| letermovir 240 mg tablet | — |
+| letermovir 480 mg tablet | — |
 
 ## baloxavir marboxil `J05AX25`
 

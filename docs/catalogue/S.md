@@ -40,6 +40,30 @@ Brands: Fucithalmic (GB)
 |---|---|
 | fusidic acid 1 % eye drops | — |
 
+## netilmicin `S01AA23`
+
+**No reliable botanical equivalent - use the medicine**
+
+Ophthalmological medicines: never put herbal preparations in the eye (contamination, injury).
+
+Brands: Nettacin (GR), Nettacin (IT)
+
+| Product | Natural formula |
+|---|---|
+| netilmicin 0.3 % eye drops | — |
+
+## azithromycin `S01AA26`
+
+**No reliable botanical equivalent - use the medicine**
+
+Ophthalmological medicines: never put herbal preparations in the eye (contamination, injury).
+
+Brands: AzaSite (US), Azyter (FR)
+
+| Product | Natural formula |
+|---|---|
+| azithromycin 1.5 % eye drops | — |
+
 ## aciclovir `S01AD03`
 
 **No reliable botanical equivalent - use the medicine**
@@ -111,6 +135,67 @@ Brands: Pred Forte (GB), Pred Forte (US)
 | Product | Natural formula |
 |---|---|
 | prednisolone 1 % eye drops | — |
+
+## fluorometholone `S01BA07`
+
+**No reliable botanical equivalent - use the medicine**
+
+Ophthalmological medicines: never put herbal preparations in the eye (contamination, injury).
+
+Brands: FML (GB), FML (US)
+
+| Product | Natural formula |
+|---|---|
+| fluorometholone 0.1 % eye drops | — |
+
+## loteprednol `S01BA14`
+
+**No reliable botanical equivalent - use the medicine**
+
+Ophthalmological medicines: never put herbal preparations in the eye (contamination, injury).
+
+Brands: Lotemax (GB), Lotemax (US)
+
+| Product | Natural formula |
+|---|---|
+| loteprednol 0.5 % eye drops | — |
+
+## ketorolac `S01BC05`
+
+**No reliable botanical equivalent - use the medicine**
+
+Ophthalmological medicines: never put herbal preparations in the eye (contamination, injury).
+
+Brands: Acular (GB), Acular (GR), Acular (US)
+
+| Product | Natural formula |
+|---|---|
+| ketorolac 0.5 % eye drops | — |
+
+## nepafenac `S01BC10`
+
+**No reliable botanical equivalent - use the medicine**
+
+Ophthalmological medicines: never put herbal preparations in the eye (contamination, injury).
+
+Brands: Ilevro (US), Nevanac (GB), Nevanac (US)
+
+| Product | Natural formula |
+|---|---|
+| nepafenac 0.1 % eye drops | — |
+| nepafenac 0.3 % eye drops | — |
+
+## bromfenac `S01BC11`
+
+**No reliable botanical equivalent - use the medicine**
+
+Ophthalmological medicines: never put herbal preparations in the eye (contamination, injury).
+
+Brands: Prolensa (US), Yellox (GB)
+
+| Product | Natural formula |
+|---|---|
+| bromfenac 0.09 % eye drops | — |
 
 ## dexamethasone 0.1 % + tobramycin 0.3 % `S01CA01`
 
@@ -273,6 +358,30 @@ Brands: Travatan (GB), Travatan Z (US)
 |---|---|
 | travoprost 0.004 % eye drops | — |
 
+## tafluprost `S01EE05`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+GLAUCOMA drugs: untreated glaucoma causes irreversible blindness.
+
+Brands: Saflutan (GB), Zioptan (US)
+
+| Product | Natural formula |
+|---|---|
+| tafluprost 0.0015 % eye drops | — |
+
+## netarsudil `S01EX05`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+GLAUCOMA drugs: untreated glaucoma causes irreversible blindness.
+
+Brands: Rhokiinsa (GB), Rhopressa (US)
+
+| Product | Natural formula |
+|---|---|
+| netarsudil 0.02 % eye drops | — |
+
 ## atropine `S01FA01`
 
 **No reliable botanical equivalent - use the medicine**
@@ -384,6 +493,18 @@ Brands: Ikervis (GB), Restasis (US)
 |---|---|
 | ciclosporin 0.05 % eye drops | — |
 | ciclosporin 0.1 % eye drops | — |
+
+## lifitegrast `S01XA25`
+
+**No reliable botanical equivalent - use the medicine**
+
+Other ophthalmologicals (artificial tears are acceptable as they are).
+
+Brands: Xiidra (GB), Xiidra (US)
+
+| Product | Natural formula |
+|---|---|
+| lifitegrast 5 % eye drops | — |
 
 ## ciprofloxacin `S02AA15`
 

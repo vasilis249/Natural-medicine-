@@ -56,6 +56,56 @@ Brands: Nizoral (GB), Nizoral (GR), Nizoral (US)
 | ketoconazole 2 % cream | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
 | ketoconazole 2 % shampoo | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
 
+## bifonazole `D01AC10`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Topical antifungals for athlete's foot and fungal skin infections.
+
+Brands: Canesten Extra (DE), Mycospor (GR)
+
+| Product | Natural formula |
+|---|---|
+| bifonazole 1 % cream | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
+
+## sertaconazole `D01AC14`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Topical antifungals for athlete's foot and fungal skin infections.
+
+Brands: Dermofix (ES), Dermofix (GR), Ertaczo (US)
+
+| Product | Natural formula |
+|---|---|
+| sertaconazole 2 % cream | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
+
+## salicylic acid `D01AE12`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Topical antifungals for athlete's foot and fungal skin infections.
+
+Brands: Compound W (US), Occlusal (GB), Salactol (GB)
+
+| Product | Natural formula |
+|---|---|
+| salicylic acid 17 % oral solution | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
+| salicylic acid 40 % plaster | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
+
+## ciclopirox `D01AE14`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Topical antifungals for athlete's foot and fungal skin infections.
+
+Brands: Batrafen (DE), Batrafen (GR), Penlac (US)
+
+| Product | Natural formula |
+|---|---|
+| ciclopirox 1 % cream | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
+| ciclopirox 8 % lacquer | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
+
 ## terbinafine `D01AE15`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -67,7 +117,93 @@ Brands: Lamisil (GB), Lamisil (GR), Lamisil AT (US)
 | Product | Natural formula |
 |---|---|
 | terbinafine 1 % cream | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
+
+## amorolfine `D01AE16`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Topical antifungals for athlete's foot and fungal skin infections.
+
+Brands: Curanail (GB), Loceryl (FR), Loceryl (GB), Loceryl (GR)
+
+| Product | Natural formula |
+|---|---|
+| amorolfine 5 % lacquer | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
+
+## griseofulvin `D01BA01`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Systemic antifungals (terbinafine, griseofulvin).
+
+Brands: Grifulvin V (US), Gris-PEG (US)
+
+| Product | Natural formula |
+|---|---|
+| griseofulvin 125 mg tablet | — |
+| griseofulvin 500 mg tablet | — |
+
+## terbinafine `D01BA02`
+
+**CRITICAL - do not substitute; replacing it can cause serious harm**
+
+Systemic antifungals (terbinafine, griseofulvin).
+
+Brands: Lamisil (GB), Lamisil (GR), Lamisil (US)
+
+| Product | Natural formula |
+|---|---|
 | terbinafine 250 mg tablet | — |
+
+## zinc oxide `D02AB`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Emollients and skin protectants.
+
+Brands: Sudocrem (GB)
+
+| Product | Natural formula |
+|---|---|
+| zinc oxide 10-40 % paste | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
+
+## urea `D02AE01`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Emollients and skin protectants.
+
+Brands: Balneum (GB), Calmurid (GB), Eucerin UreaRepair (DE)
+
+| Product | Natural formula |
+|---|---|
+| urea 10 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
+| urea 25 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
+| urea 5 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
+
+## dexpanthenol `D03AX03`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Wound and ulcer preparations.
+
+Brands: Bepanthen (DE), Bepanthol (GR)
+
+| Product | Natural formula |
+|---|---|
+| dexpanthenol 5 % ointment | Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily**<br>Aloe vera gel (inner leaf, not latex) (Aloe barbadensis) - **apply 2–3 times daily**<br>Birch bark extract (betulin) (Betula pendula / B. pubescens) - **apply at each dressing change**<br>Gotu kola (Centella asiatica) - **apply 1–2 times daily** |
+
+## dimetindene `D04AA13`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antipruritics.
+
+Brands: Fenistil (DE), Fenistil (GR)
+
+| Product | Natural formula |
+|---|---|
+| dimetindene 0.1 % gel | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min** |
 
 ## lidocaine `D04AB01`
 
@@ -80,6 +216,18 @@ Brands: Xylocaine (GB), Xylocaine (US)
 | Product | Natural formula |
 |---|---|
 | lidocaine 5 % ointment | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min** |
+
+## crotamiton `D04AX`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antipruritics.
+
+Brands: Eurax (GB), Euraxil (DE)
+
+| Product | Natural formula |
+|---|---|
+| crotamiton 10 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Peppermint oil 10% (cutaneous) (Mentha x piperita) - **apply thinly to forehead and temples, repeat after 15 and 30 min** |
 
 ## coal tar `D05AA`
 
@@ -104,6 +252,19 @@ Brands: Daivonex (DE), Daivonex (GR), Dovonex (GB), Dovonex (US)
 | Product | Natural formula |
 |---|---|
 | calcipotriol 50 µg/g ointment | Oregon grape (Mahonia aquifolium) - **apply 2–3 times daily**<br>Aloe vera gel (inner leaf, not latex) (Aloe barbadensis) - **apply 2–3 times daily** |
+
+## tazarotene `D05AX05`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Topical antipsoriatics (mild psoriasis).
+
+Brands: Tazorac (US), Zorac (GB)
+
+| Product | Natural formula |
+|---|---|
+| tazarotene 0.05 % gel | Oregon grape (Mahonia aquifolium) - **apply 2–3 times daily**<br>Aloe vera gel (inner leaf, not latex) (Aloe barbadensis) - **apply 2–3 times daily** |
+| tazarotene 0.1 % gel | Oregon grape (Mahonia aquifolium) - **apply 2–3 times daily**<br>Aloe vera gel (inner leaf, not latex) (Aloe barbadensis) - **apply 2–3 times daily** |
 
 ## calcipotriol 50 µg/g + betamethasone 0.5 mg/g `D05AX52`
 
@@ -166,6 +327,18 @@ Brands: Bactroban (GB), Bactroban (GR), Bactroban (US)
 | Product | Natural formula |
 |---|---|
 | mupirocin 2 % ointment | Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily**<br>Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+
+## retapamulin `D06AX13`
+
+**Botanicals may support alongside the medicine - never instead**
+
+Topical antibiotics: minor infected wounds.
+
+Brands: Altabax (US), Altargo (GB)
+
+| Product | Natural formula |
+|---|---|
+| retapamulin 1 % ointment | Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily**<br>Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 
 ## silver sulfadiazine `D06BA01`
 
@@ -230,6 +403,30 @@ Brands: Cortizone-10 (US), Fenistil Hydrocort (DE), Hc45 (GB)
 | hydrocortisone 1 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
 | hydrocortisone 2.5 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
 
+## clobetasone `D07AB01`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Topical corticosteroids: for MILD eczema/dermatitis botanicals may help; moderate–severe eczema needs steroids.
+
+Brands: Eumovate (GB), Eumovate (GR)
+
+| Product | Natural formula |
+|---|---|
+| clobetasone 0.05 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
+
+## desonide `D07AB08`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Topical corticosteroids: for MILD eczema/dermatitis botanicals may help; moderate–severe eczema needs steroids.
+
+Brands: Desowen (US), Tridesonit (FR)
+
+| Product | Natural formula |
+|---|---|
+| desonide 0.05 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
+
 ## betamethasone `D07AC01`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -242,6 +439,30 @@ Brands: Betneval (FR), Betnovate (GB), Betnovate (GR), Luxiq (US)
 |---|---|
 | betamethasone 0.025 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
 | betamethasone 0.1 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
+
+## fluocinolone acetonide `D07AC04`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Topical corticosteroids: for MILD eczema/dermatitis botanicals may help; moderate–severe eczema needs steroids.
+
+Brands: Synalar (GB), Synalar (US)
+
+| Product | Natural formula |
+|---|---|
+| fluocinolone acetonide 0.025 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
+
+## diflucortolone `D07AC06`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Topical corticosteroids: for MILD eczema/dermatitis botanicals may help; moderate–severe eczema needs steroids.
+
+Brands: Nerisona (DE), Nerisone (GB)
+
+| Product | Natural formula |
+|---|---|
+| diflucortolone 0.1 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
 
 ## mometasone `D07AC13`
 
@@ -279,6 +500,18 @@ Brands: Cutivate (GB), Cutivate (US)
 |---|---|
 | fluticasone 0.05 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
 
+## prednicarbate `D07AC18`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Topical corticosteroids: for MILD eczema/dermatitis botanicals may help; moderate–severe eczema needs steroids.
+
+Brands: Dermatop (DE), Dermatop (GR)
+
+| Product | Natural formula |
+|---|---|
+| prednicarbate 0.25 % cream | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily** |
+
 ## clobetasol `D07AD01`
 
 **Botanical alternative with evidence (self-care conditions)**
@@ -302,6 +535,33 @@ Brands: Fucibet (GB), Fucicort (GR)
 | Product | Natural formula |
 |---|---|
 | betamethasone 0.1 % + fusidic acid 2 % | Colloidal oatmeal (Avena sativa) - **apply as needed**<br>German chamomile (Matricaria chamomilla) - **500 mg extract 3 times daily / tea 1.5–4 g**<br>Witch hazel (Hamamelis virginiana) - **apply several times daily**<br>Calendula (marigold) (Calendula officinalis) - **apply 2–4 times daily**<br>Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
+
+## chlorhexidine `D08AC02`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antiseptics.
+
+Brands: Hibiclens (US), Hibiscrub (GB)
+
+| Product | Natural formula |
+|---|---|
+| chlorhexidine 0.5 % oral solution | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily**<br>Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily** |
+| chlorhexidine 2 % oral solution | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily**<br>Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily** |
+| chlorhexidine 4 % oral solution | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily**<br>Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily** |
+
+## povidone-iodine `D08AG02`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Antiseptics.
+
+Brands: Betadine (GB), Betadine (GR), Betadine (US)
+
+| Product | Natural formula |
+|---|---|
+| povidone-iodine 10 % ointment | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily**<br>Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily** |
+| povidone-iodine 10 % oral solution | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily**<br>Medical-grade honey (Leptospermum scoparium (manuka) honey) - **apply under dressing, change daily** |
 
 ## tretinoin `D10AD01`
 
@@ -329,6 +589,18 @@ Brands: Differin (GB), Differin (GR), Differin (US)
 |---|---|
 | adapalene 0.1 % gel | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
 | adapalene 0.3 % gel | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
+
+## trifarotene `D10AD06`
+
+**Botanical alternative with evidence (self-care conditions)**
+
+Topical acne treatments.
+
+Brands: Aklief (GB), Aklief (US)
+
+| Product | Natural formula |
+|---|---|
+| trifarotene 0.005 % cream | Tea tree oil (Melaleuca alternifolia) - **apply once or twice daily** |
 
 ## adapalene 0.1 % + benzoyl peroxide 2.5 % `D10AD53`
 
