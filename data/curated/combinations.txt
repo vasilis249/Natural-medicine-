@@ -1,0 +1,119 @@
+# Fixed-dose combinations: ATC hint | ingredient dose + ingredient dose (+...) | form | brands
+# ---------------- analgesic / cold & flu (OTC)
+N02BE51 | paracetamol 500 mg + caffeine 65 mg | tab | GB Panadol Extra; GR Panadol Extra; AU Panadol Extra; IE Panadol Extra
+N02BE51 | paracetamol 250 mg + acetylsalicylic acid 250 mg + caffeine 65 mg | tab | US Excedrin Extra Strength
+N02BA51 | acetylsalicylic acid 250 mg + paracetamol 200 mg + caffeine 50 mg | tab | DE Thomapyrin
+N02BB54 | paracetamol 250 mg + propyphenazone 150 mg + caffeine 50 mg | tab | GR Saridon; IT Saridon; IN Saridon
+N02AJ06 | paracetamol 500 mg + codeine 8 mg | tab | GB Co-codamol 8/500
+N02AJ06 | paracetamol 500 mg + codeine 30 mg | tab | GB Co-codamol 30/500, Zapain; FR Efferalgan Codeine; GR Lonarid-N
+N02AJ06 | paracetamol 300 mg + codeine 30 mg | tab | US Tylenol with Codeine #3
+N02AJ06 | paracetamol 500 mg + codeine 8 mg + caffeine 30 mg | tab | GB Solpadeine Plus
+N02AJ13 | tramadol 37.5 mg + paracetamol 325 mg | tab | US Ultracet; GB Tramacet; GR Zaldiar; FR Ixprim
+N02AJ08 | ibuprofen 200 mg + codeine 12.8 mg | tab | GB Nurofen Plus
+M01AE51 | ibuprofen 200 mg + paracetamol 500 mg | tab | GB Nuromol; GR Nurofen Duo
+M01AE51 | ibuprofen 200 mg + pseudoephedrine 30 mg | tab | US Advil Cold & Sinus; GB Nurofen Cold & Flu; FR Rhinadvil
+N02BE51 | paracetamol 1000 mg + phenylephrine 12.2 mg | sach | GB Lemsip Max Cold & Flu
+N02BE51 | paracetamol 500 mg + pseudoephedrine 60 mg | tab | GB Sudafed Congestion Relief
+R06AE57 | cetirizine 5 mg + pseudoephedrine 120 mg | mr | US Zyrtec-D
+R06AX63 | loratadine 10 mg + pseudoephedrine 240 mg | mr | US Claritin-D 24 Hour
+R06AX77 | desloratadine 2.5 mg + pseudoephedrine 120 mg | mr | GB Aerinaze; GR Aerinaze
+R05FA02 | guaifenesin 100 mg + dextromethorphan 10 mg | syr | US Robitussin DM
+R01AD58 | azelastine 137 µg + fluticasone 50 µg | nasal | US Dymista; GB Dymista; GR Dymista
+# ---------------- GI
+A02BX | sodium alginate 500 mg + sodium bicarbonate 267 mg + calcium carbonate 160 mg | sus 10 mL | GB Gaviscon Original Liquid
+A02BX | sodium alginate 1000 mg + potassium bicarbonate 200 mg | sus 10 mL | GB Gaviscon Advance
+A02AD | calcium carbonate 680 mg + magnesium carbonate 80 mg | chew | GB Rennie; GR Rennie; DE Rennie
+A06AD65 | macrogol 13.125 g + sodium chloride 350.7 mg + sodium bicarbonate 178.5 mg + potassium chloride 46.6 mg | sach | GB Movicol; DE Movicol; GR Movicol
+A07CA | sodium chloride 2.6 g + glucose 13.5 g + potassium chloride 1.5 g + sodium citrate 2.9 g | powder per 1 L | WHO low-osmolarity ORS
+A02BD08 | bismuth subcitrate 140 mg + metronidazole 125 mg + tetracycline 125 mg | cap | US Pylera; GB Pylera
+# ---------------- diabetes
+A10BD07 | sitagliptin 50 mg + metformin 500 mg | tab | US Janumet
+A10BD07 | sitagliptin 50 mg + metformin 850 mg | tab | GB Janumet; GR Janumet
+A10BD07 | sitagliptin 50 mg + metformin 1000 mg | tab | US Janumet; GB Janumet; GR Janumet
+A10BD08 | vildagliptin 50 mg + metformin 850 mg | tab | GB Eucreas; GR Galvus Met
+A10BD08 | vildagliptin 50 mg + metformin 1000 mg | tab | GB Eucreas; GR Galvus Met
+A10BD20 | empagliflozin 5 mg + metformin 1000 mg | tab | US Synjardy; GB Synjardy
+A10BD20 | empagliflozin 12.5 mg + metformin 1000 mg | tab | US Synjardy; GB Synjardy
+A10BD15 | dapagliflozin 5 mg + metformin 1000 mg | tab | US Xigduo XR; GB Xigduo
+A10BD02 | glibenclamide 5 mg + metformin 500 mg | tab | FR Glucovance; GR Glucovance
+A10BD11 | linagliptin 2.5 mg + metformin 1000 mg | tab | US Jentadueto; GB Jentadueto
+# ---------------- cardiovascular
+C10BA02 | simvastatin 20 mg + ezetimibe 10 mg | tab | US Vytorin; GB Inegy; GR Inegy
+C10BA02 | simvastatin 40 mg + ezetimibe 10 mg | tab | US Vytorin; GB Inegy; GR Inegy
+C10BA06 | rosuvastatin 10 mg + ezetimibe 10 mg | tab | GR Rosuvastatin/Ezetimibe; FR Ezetimibe/Rosuvastatine
+C10BX03 | atorvastatin 10 mg + amlodipine 5 mg | tab | US Caduet; GB Caduet
+C09DB01 | valsartan 160 mg + amlodipine 5 mg | tab | US Exforge; GB Exforge; GR Exforge
+C09DB01 | valsartan 160 mg + amlodipine 10 mg | tab | US Exforge; GB Exforge; GR Exforge
+C09DA03 | valsartan 160 mg + hydrochlorothiazide 12.5 mg | tab | US Diovan HCT; GB Co-Diovan; GR Co-Diovan
+C09DA01 | losartan 50 mg + hydrochlorothiazide 12.5 mg | tab | US Hyzaar; GB Cozaar-Comp; GR Hyzaar
+C09DA07 | telmisartan 80 mg + hydrochlorothiazide 12.5 mg | tab | US Micardis HCT; GB MicardisPlus; GR MicardisPlus
+C09DB04 | telmisartan 80 mg + amlodipine 5 mg | tab | US Twynsta; GB Twynsta
+C09BA04 | perindopril 5 mg + indapamide 1.25 mg | tab | GB Coversyl Plus; FR Preterax; GR Preterax
+C09BX01 | perindopril 5 mg + indapamide 1.25 mg + amlodipine 5 mg | tab | FR Triplixam; GR Triplixam
+C09BB04 | perindopril 5 mg + amlodipine 5 mg | tab | FR Coveram; GR Coveram
+C09BB07 | ramipril 5 mg + amlodipine 5 mg | tab | DE Tonotec; GR Ramipril/Amlodipine
+C09DX04 | sacubitril 24 mg + valsartan 26 mg | tab | US Entresto; GB Entresto; GR Entresto
+C09DX04 | sacubitril 97 mg + valsartan 103 mg | tab | US Entresto; GB Entresto; GR Entresto
+C07BB07 | bisoprolol 5 mg + hydrochlorothiazide 12.5 mg | tab | US Ziac; DE Concor Plus
+C05CA53 | diosmin 450 mg + hesperidin 50 mg | tab | FR Daflon 500; GR Daflon; IN Daflon
+# ---------------- respiratory
+R03AK06 | salmeterol 50 µg + fluticasone 250 µg | inh | US Advair Diskus; GB Seretide Accuhaler; GR Seretide
+R03AK06 | salmeterol 25 µg + fluticasone 125 µg | inh | US Advair HFA; GB Seretide Evohaler; GR Seretide
+R03AK07 | formoterol 4.5 µg + budesonide 160 µg | inh | US Symbicort; GB Symbicort; GR Symbicort
+R03AK08 | formoterol 6 µg + beclometasone 100 µg | inh | GB Fostair; IT Foster; GR Foster
+R03AK10 | vilanterol 22 µg + fluticasone furoate 92 µg | inh | US Breo Ellipta; GB Relvar Ellipta; GR Relvar
+R03AL03 | vilanterol 22 µg + umeclidinium bromide 55 µg | inh | US Anoro Ellipta; GB Anoro Ellipta
+R03AL06 | olodaterol 2.5 µg + tiotropium bromide 2.5 µg | inh | US Stiolto; GB Spiolto
+R03AL04 | indacaterol 85 µg + glycopyrronium bromide 43 µg | inh | GB Ultibro Breezhaler
+R03AL08 | vilanterol 22 µg + umeclidinium bromide 55 µg + fluticasone furoate 92 µg | inh | US Trelegy Ellipta; GB Trelegy Ellipta; GR Trelegy
+R03AL09 | formoterol 5 µg + glycopyrronium bromide 9 µg + beclometasone 87 µg | inh | GB Trimbow; GR Trimbow
+R03AL11 | formoterol 5 µg + glycopyrronium bromide 7.2 µg + budesonide 160 µg | inh | US Breztri; GB Trixeo
+# ---------------- anti-infectives
+J01EE01 | sulfamethoxazole 400 mg + trimethoprim 80 mg | tab | GB Septrin; US Bactrim; GR Bactrimel
+J01EE01 | sulfamethoxazole 800 mg + trimethoprim 160 mg | tab | US Bactrim DS, Septra DS; GB Septrin Forte; GR Bactrimel
+J05AR20 | bictegravir 50 mg + emtricitabine 200 mg + tenofovir alafenamide 25 mg | tab | US Biktarvy; GB Biktarvy
+J05AR25 | dolutegravir 50 mg + lamivudine 300 mg | tab | US Dovato; GB Dovato
+J05AR13 | dolutegravir 50 mg + abacavir 600 mg + lamivudine 300 mg | tab | US Triumeq; GB Triumeq
+J05AR03 | emtricitabine 200 mg + tenofovir disoproxil 245 mg | tab | US Truvada; GB Truvada
+J05AR17 | emtricitabine 200 mg + tenofovir alafenamide 25 mg | tab | US Descovy; GB Descovy
+J05AE30 | nirmatrelvir 150 mg + ritonavir 100 mg | tab | US Paxlovid; GB Paxlovid
+J05AP55 | sofosbuvir 400 mg + velpatasvir 100 mg | tab | US Epclusa; GB Epclusa
+J05AP57 | glecaprevir 100 mg + pibrentasvir 40 mg | tab | US Mavyret; GB Maviret
+J05AP51 | ledipasvir 90 mg + sofosbuvir 400 mg | tab | US Harvoni; GB Harvoni
+P01BF01 | artemether 20 mg + lumefantrine 120 mg | tab | US Coartem; GB Riamet; CH Coartem
+P01BB51 | atovaquone 250 mg + proguanil 100 mg | tab | US Malarone; GB Malarone; GR Malarone
+P01BF05 | dihydroartemisinin 40 mg + piperaquine 320 mg | tab | GB Eurartesim
+J04AM05 | rifampicin 120 mg + isoniazid 50 mg + pyrazinamide 300 mg | tab | GB Rifater
+# ---------------- neuro / pain
+N04BA02 | levodopa 100 mg + carbidopa 25 mg | tab | US Sinemet; GB Sinemet; GR Sinemet
+N04BA02 | levodopa 250 mg + carbidopa 25 mg | tab | US Sinemet; GB Sinemet
+N04BA02 | levodopa 100 mg + benserazide 25 mg | cap | GB Madopar; DE Madopar; GR Madopar
+N04BA02 | levodopa 200 mg + benserazide 50 mg | tab | GB Madopar; DE Madopar; GR Madopar
+N04BA03 | levodopa 100 mg + carbidopa 25 mg + entacapone 200 mg | tab | US Stalevo; GB Stalevo; GR Stalevo
+N02AA55 | oxycodone 10 mg + naloxone 5 mg | mr | GB Targinact; DE Targin; GR Targin
+N07BC51 | buprenorphine 8 mg + naloxone 2 mg | sl | US Suboxone; GB Suboxone
+N07BC51 | buprenorphine 2 mg + naloxone 0.5 mg | sl | US Suboxone; GB Suboxone
+# ---------------- urology / hormones
+G04CA52 | dutasteride 0.5 mg + tamsulosin 0.4 mg | cap | US Jalyn; GB Combodart; GR Duodart
+G03AA07 | levonorgestrel 150 µg + ethinylestradiol 30 µg | tab | GB Microgynon 30, Rigevidon; DE Microgynon; GR Microgynon
+G03AA07 | levonorgestrel 100 µg + ethinylestradiol 20 µg | tab | US Aviane; FR Leeloo
+G03AA12 | drospirenone 3 mg + ethinylestradiol 30 µg | tab | US Yasmin; GB Yasmin; GR Yasmin
+G03AA12 | drospirenone 3 mg + ethinylestradiol 20 µg | tab | US Yaz; GB Eloine; GR Yaz
+G03AA09 | desogestrel 150 µg + ethinylestradiol 30 µg | tab | GB Marvelon; GR Marvelon
+G03AA09 | desogestrel 150 µg + ethinylestradiol 20 µg | tab | GB Mercilon; GR Mercilon
+G03AA10 | gestodene 75 µg + ethinylestradiol 30 µg | tab | GB Femodene; DE Minulet; GR Gynera
+G03AA10 | gestodene 75 µg + ethinylestradiol 20 µg | tab | GB Femodette; GR Harmonet
+G03AB08 | dienogest 2 mg + estradiol valerate 3 mg | tab | US Natazia; GB Qlaira
+G03AA16 | dienogest 2 mg + ethinylestradiol 30 µg | tab | DE Valette; GR Valette
+# ---------------- skin / eye
+D07CC01 | betamethasone 0.1% + fusidic acid 2% | cream | GB Fucibet; GR Fucicort
+D05AX52 | calcipotriol 50 µg/g + betamethasone 0.5 mg/g | oint | US Taclonex; GB Dovobet, Enstilar; GR Daivobet
+D10AD53 | adapalene 0.1% + benzoyl peroxide 2.5% | gel | US Epiduo; GB Epiduo; GR Epiduo
+D10AF51 | clindamycin 1% + benzoyl peroxide 5% | gel | US Duac; GB Duac
+S01CA01 | dexamethasone 0.1% + tobramycin 0.3% | eye | US TobraDex; GB Tobradex; GR Tobradex
+S01ED51 | dorzolamide 2% + timolol 0.5% | eye | US Cosopt; GB Cosopt; GR Cosopt
+S01ED51 | latanoprost 0.005% + timolol 0.5% | eye | US Xalacom; GB Xalacom; GR Xalacom
+S01ED51 | brimonidine 0.2% + timolol 0.5% | eye | US Combigan; GB Combigan
+# ---------------- vitamins / minerals
+A12AX | calcium carbonate 1250 mg + colecalciferol 400 IU | chew | GB Calcichew-D3 Forte, Adcal-D3
+B03AD | ferrous fumarate 305 mg + folic acid 350 µg | cap | GB Pregaday

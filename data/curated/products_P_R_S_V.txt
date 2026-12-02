@@ -1,0 +1,121 @@
+# ---------------- P antiparasitic
+metronidazole | P01AB01 | tab 200,250,400,500 mg; sus 200 mg/5 mL | US Flagyl; GB Flagyl; GR Flagyl; FR Flagyl
+tinidazole | P01AB02 | tab 500 mg | US Tindamax; GB Fasigyn
+chloroquine | P01BA01 | tab 250 mg | FR Nivaquine; US Aralen
+hydroxychloroquine | P01BA02 | tab 200 mg | US Plaquenil; GB Plaquenil; GR Plaquenil; FR Plaquenil
+primaquine | P01BA03 | tab 15 mg | US Primaquine
+mefloquine | P01BC02 | tab 250 mg | US Lariam; GB Lariam
+quinine | P01BC01 | tab 200,300 mg | US Qualaquin; GB Quinine sulfate
+artesunate | P01BE03 | inj 60 mg | US Artesunate for Injection
+albendazole | P02CA03 | tab 400 mg | US Albenza; GB Eskazole; FR Zentel; GR Zentel
+mebendazole | P02CA01 | chew 100,500 mg | US Emverm; GB Vermox; GR Vermox
+ivermectin | P02CF01 | tab 3 mg | US Stromectol; FR Stromectol
+praziquantel | P02BA01 | tab 600 mg | US Biltricide; DE Cesol
+pyrantel | P02CC01 | tab 250 mg | FR Combantrin; GR Combantrin
+permethrin | P03AC04 | cream 5%; lot 1% | US Elimite, Nix; GB Lyclear; GR Permethrin
+malathion | P03AX03 | lot 0.5% | US Ovide; GB Derbac-M
+dimeticone | P03AX05 | lot 4% | GB Hedrin
+benzyl benzoate | P03AX01 | lot 25% | FR Ascabiol
+# ---------------- R01 nasal / R02 throat
+xylometazoline | R01AA07 | nasal 0.05,0.1% | GB Otrivine; DE Otriven; GR Otrivin; FR Otrivine
+oxymetazoline | R01AA05 | nasal 0.025,0.05% | US Afrin; DE Nasivin; GB Vicks Sinex
+budesonide | R01AD05 | nasal 32,64 µg/dose | US Rhinocort; GB Rhinocort; GR Rhinocort
+fluticasone | R01AD08 | nasal 50 µg/dose | US Flonase; GB Flixonase; GR Flixonase
+fluticasone furoate | R01AD12 | nasal 27.5 µg/dose | US Veramyst; GB Avamys; GR Avamys
+mometasone | R01AD09 | nasal 50 µg/dose | US Nasonex; GB Nasonex; GR Nasonex
+triamcinolone | R01AD11 | nasal 55 µg/dose | US Nasacort; GB Nasacort
+azelastine | R01AC03 | nasal 0.1,0.15% | US Astelin; GB Rhinolast; DE Allergodil; GR Allergodil
+cromoglicic acid | R01AC01 | nasal 2% | FR Lomusol; GB Rynacrom
+ipratropium bromide | R01AX03 | nasal 0.03,0.06% | US Atrovent Nasal; GB Rinatec
+pseudoephedrine | R01BA02 | tab 60 mg; mr 120 mg | US Sudafed; GB Sudafed
+phenylephrine | R01BA03 | tab 10 mg | US Sudafed PE
+flurbiprofen | R02AX01 | loz 8.75 mg | GB Strefen; US Strepfen
+benzydamine | A01AD02 | spray 0.15%; mouthwash 0.15% | GB Difflam; IT Tantum Verde; GR Tantum Verde
+chlorhexidine | A01AB03 | mouthwash 0.12,0.2% | US Peridex; GB Corsodyl; GR Corsodyl
+# ---------------- R03 airways
+salbutamol | R03AC02 | inh 100 µg/dose; neb 2.5,5 mg; tab 2,4 mg | US ProAir, Ventolin HFA; GB Ventolin, Airomir; GR Aerolin, Ventolin; FR Ventoline
+terbutaline | R03AC03 | inh 500 µg/dose | GB Bricanyl; SE Bricanyl
+salmeterol | R03AC12 | inh 25,50 µg/dose | US Serevent; GB Serevent
+formoterol | R03AC13 | inh 6,12 µg/dose | US Foradil; GB Oxis, Foradil
+indacaterol | R03AC18 | inh 150,300 µg | GB Onbrez
+olodaterol | R03AC19 | inh 2.5 µg/dose | US Striverdi; GB Striverdi
+tiotropium bromide | R03BB04 | inh 18 µg; inh 2.5 µg/dose | US Spiriva; GB Spiriva; GR Spiriva
+umeclidinium bromide | R03BB07 | inh 55 µg | US Incruse Ellipta; GB Incruse Ellipta
+glycopyrronium bromide | R03BB06 | inh 44 µg | GB Seebri Breezhaler
+aclidinium bromide | R03BB05 | inh 322 µg | US Tudorza; GB Eklira
+ipratropium bromide | R03BB01 | inh 20 µg/dose; neb 250,500 µg | US Atrovent; GB Atrovent; GR Atrovent
+beclometasone | R03BA01 | inh 50,100,200,250 µg/dose | US Qvar; GB Clenil, Qvar; GR Becotide
+budesonide | R03BA02 | inh 100,200,400 µg/dose; neb 0.25,0.5 mg/mL | US Pulmicort; GB Pulmicort; GR Pulmicort
+fluticasone | R03BA05 | inh 50,125,250 µg/dose | US Flovent; GB Flixotide; GR Flixotide
+ciclesonide | R03BA08 | inh 80,160 µg/dose | US Alvesco; GB Alvesco
+mometasone | R03BA07 | inh 200,400 µg | US Asmanex
+montelukast | R03DC03 | tab 10 mg; chew 4,5 mg; gran 4 mg | US Singulair; GB Singulair; GR Singulair; IN Montair
+theophylline | R03DA04 | mr 200,300,400 mg | US Theo-24, Uniphyl; GB Uniphyllin, Nuelin SA
+roflumilast | R03DX07 | tab 250,500 µg | US Daliresp; GB Daxas
+omalizumab | R03DX05 | pen 75,150 mg | US Xolair; GB Xolair
+mepolizumab | R03DX09 | pen 100 mg | US Nucala; GB Nucala
+benralizumab | R03DX10 | pen 30 mg | US Fasenra; GB Fasenra
+# ---------------- R05 cough & cold
+acetylcysteine | R05CB01 | eff 200,600 mg; sach 200 mg | DE ACC; IT Fluimucil; GR Fluimucil; FR Mucomyst; GB NACSYS
+carbocisteine | R05CB03 | cap 375 mg; sol 250 mg/5 mL | GB Mucodyne; FR Rhinathiol; GR Rhinathiol; JP Mucodyne
+ambroxol | R05CB06 | tab 30 mg; syr 15,30 mg/5 mL; loz 20 mg | DE Mucosolvan; GR Mucosolvan; IT Mucosolvan; ES Mucosan
+bromhexine | R05CB02 | tab 8 mg; syr 4 mg/5 mL | DE Bisolvon; GR Bisolvon
+guaifenesin | R05CA03 | syr 100 mg/5 mL; mr 600,1200 mg | US Mucinex, Robitussin
+dextromethorphan | R05DA09 | syr 15 mg/5 mL; mr 30 mg/5 mL | US Delsym, Robitussin CoughGels; GB Benylin Dry
+levodropropizine | R05DB27 | syr 30 mg/5 mL | IT Levotuss; GR Levotuss
+butamirate | R05DB13 | syr 7.5 mg/5 mL; mr 50 mg | CH Sinecod; GR Sinecod; RU Sinekod
+hederae helicis folium | R05CA12 | syr 7 mg/mL; eff 65 mg | DE Prospan; GR Prospan; GB Bronchostop
+cineole | R05CA13 | cap 100,200 mg | DE Soledum
+# ---------------- R06 antihistamines
+cetirizine | R06AE07 | tab 10 mg; sol 1 mg/mL | US Zyrtec; GB Zirtek; GR Ziptek; DE Zyrtec; CA Reactine
+levocetirizine | R06AE09 | tab 5 mg | US Xyzal; GB Xyzal; GR Xozal; FR Xyzall
+loratadine | R06AX13 | tab 10 mg; syr 1 mg/mL | US Claritin; GB Clarityn; GR Clarityne; FR Clarityne
+desloratadine | R06AX27 | tab 5 mg; sol 0.5 mg/mL | US Clarinex; GB Neoclarityn; GR Aerius; FR Aerius
+fexofenadine | R06AX26 | tab 30,120,180 mg | US Allegra; GB Telfast; GR Telfast; AU Telfast
+bilastine | R06AX29 | tab 20 mg | ES Bilaxten; GB Ilaxten; GR Bilaz
+rupatadine | R06AX28 | tab 10 mg | ES Rupafin; GR Rupafin
+ebastine | R06AX22 | tab 10,20 mg | FR Kestin; ES Ebastel; GR Kestine
+diphenhydramine | R06AA02 | tab 25,50 mg | US Benadryl; GB Nytol
+chlorphenamine | R06AB04 | tab 4 mg; inj 10 mg/mL | US Chlor-Trimeton; GB Piriton
+promethazine | R06AD02 | tab 10,25 mg | US Phenergan; GB Phenergan; FR Phenergan
+doxylamine | R06AA09 | tab 12.5,25 mg | US Unisom; FR Donormyl
+ketotifen | R06AX17 | tab 1 mg | DE Zaditen; GR Zaditen
+# ---------------- S eye / ear
+latanoprost | S01EE01 | eye 0.005% | US Xalatan; GB Xalatan; GR Xalatan
+bimatoprost | S01EE03 | eye 0.01,0.03% | US Lumigan; GB Lumigan
+travoprost | S01EE04 | eye 0.004% | US Travatan Z; GB Travatan
+timolol | S01ED01 | eye 0.25,0.5% | US Timoptic; GB Timoptol; GR Timoptol
+dorzolamide | S01EC03 | eye 2% | US Trusopt; GB Trusopt
+brinzolamide | S01EC04 | eye 1% | US Azopt; GB Azopt
+brimonidine | S01EA05 | eye 0.2% | US Alphagan; GB Alphagan
+pilocarpine | S01EB01 | eye 1,2,4% | US Isopto Carpine, Vuity
+chloramphenicol | S01AA01 | eye 0.5%; eyeoint 1% | GB Chloromycetin, Optrex Infected Eyes; GR Chloramphenicol
+tobramycin | S01AA12 | eye 0.3% | US Tobrex; GB Tobravisc; GR Tobrex
+ofloxacin | S01AE01 | eye 0.3% | US Ocuflox; GB Exocin
+moxifloxacin | S01AE07 | eye 0.5% | US Vigamox; GB Moxivig
+levofloxacin | S01AE05 | eye 0.5% | GB Oftaquix
+fusidic acid | S01AA13 | eye 1% | GB Fucithalmic
+aciclovir | S01AD03 | eyeoint 3% | GB Zovirax eye
+dexamethasone | S01BA01 | eye 0.1% | US Maxidex; GB Maxidex; GR Maxidex
+prednisolone | S01BA04 | eye 1% | US Pred Forte; GB Pred Forte
+ciclosporin | S01XA18 | eye 0.05,0.1% | US Restasis; GB Ikervis
+olopatadine | S01GX09 | eye 0.1,0.2% | US Patanol, Pataday; GB Opatanol; GR Opatanol
+cromoglicic acid | S01GX01 | eye 2% | GB Opticrom; FR Opticron
+ketotifen | S01GX08 | eye 0.025% | US Zaditor; GB Zaditen
+ranibizumab | S01LA04 | inj 10 mg/mL | US Lucentis; GB Lucentis
+aflibercept | S01LA05 | inj 40 mg/mL | US Eylea; GB Eylea
+faricimab | S01LA09 | inj 120 mg/mL | US Vabysmo; GB Vabysmo
+tropicamide | S01FA06 | eye 0.5,1% | US Mydriacyl; GB Mydriacyl
+atropine | S01FA01 | eye 0.01,1% | US Isopto Atropine; GB Minims Atropine
+ciprofloxacin | S02AA15 | ear 0.3% | US Cetraxal; GB Cetraxal
+# ---------------- V various
+sevelamer | V03AE02 | tab 800 mg; sach 2.4 g | US Renvela; GB Renvela; GR Renvela
+lanthanum carbonate | V03AE03 | chew 500,750,1000 mg | US Fosrenol; GB Fosrenol
+patiromer calcium | V03AE09 | sach 8.4,16.8,25.2 g | US Veltassa; GB Veltassa
+sodium zirconium cyclosilicate | V03AE10 | sach 5,10 g | US Lokelma; GB Lokelma
+deferasirox | V03AC03 | tab 90,180,360 mg | US Jadenu; GB Exjade
+naloxone | V03AB15 | inj 0.4 mg/mL; nasal 1.8,4 mg | US Narcan; GB Nyxoid, Prenoxad
+flumazenil | V03AB25 | inj 0.1 mg/mL | US Romazicon; GB Anexate
+acetylcysteine | V03AB23 | inj 200 mg/mL | US Acetadote; GB Parvolex
+sugammadex | V03AB35 | inj 100 mg/mL | US Bridion; GB Bridion
+calcium folinate | V03AF03 | tab 15 mg; inj 10 mg/mL | US Leucovorin; GB Calcium folinate

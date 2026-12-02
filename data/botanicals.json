@@ -1,0 +1,1790 @@
+{
+ "willow_bark": {
+  "id": "willow_bark",
+  "latin": "Salix alba / S. purpurea / S. fragilis",
+  "common": "Willow bark",
+  "part": "bark",
+  "preparation": "dry extract standardised to 15% total salicin",
+  "dose": "800 mg (=120 mg salicin)",
+  "max_per_day": "1600 mg (=240 mg salicin)",
+  "route": "oral",
+  "uses": "low back pain, minor joint pain, fever with common cold (TU)",
+  "evidence_grade": "B",
+  "source": "EMA/HMPC monograph Salicis cortex; Chrubasik 2000 doi:10.1016/s0002-9343(00)00442-3; Schmid 2001 doi:10.1007/s002280100325",
+  "contraindications": [
+   "under 18 years (salicylates: Reye's syndrome)",
+   "salicylate/aspirin allergy or aspirin-induced asthma",
+   "active peptic ulcer",
+   "severe renal or hepatic impairment",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk",
+   "NSAIDs, methotrexate"
+  ],
+  "notes": "Salicin is a prodrug of salicylic acid; onset slower than synthetic analgesics."
+ },
+ "meadowsweet": {
+  "id": "meadowsweet",
+  "latin": "Filipendula ulmaria",
+  "common": "Meadowsweet",
+  "part": "flowering herb",
+  "preparation": "herbal tea (infusion)",
+  "dose": "2–3 g dried herb in 150 mL boiling water",
+  "max_per_day": "3 cups",
+  "route": "oral",
+  "uses": "adjuvant in common cold fever, minor joint pain (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Filipendulae ulmariae herba (TU) - verify",
+  "contraindications": [
+   "under 18 years (salicylate content)",
+   "salicylate allergy"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk"
+  ],
+  "notes": ""
+ },
+ "devils_claw": {
+  "id": "devils_claw",
+  "latin": "Harpagophytum procumbens",
+  "common": "Devil's claw",
+  "part": "secondary root",
+  "preparation": "dry extract providing 50–100 mg harpagoside/day",
+  "dose": "extract equal to 50 mg harpagoside",
+  "max_per_day": "100 mg harpagoside",
+  "route": "oral",
+  "uses": "low back pain, minor joint pain",
+  "evidence_grade": "B",
+  "source": "EMA/HMPC monograph Harpagophyti radix (TU); Chrubasik RCTs (1999, 2003)",
+  "contraindications": [
+   "gastric or duodenal ulcer",
+   "gallstones",
+   "pregnancy and breast-feeding (insufficient safety data)",
+   "under 18 years"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk",
+   "antiarrhythmics (theoretical)"
+  ],
+  "notes": ""
+ },
+ "boswellia": {
+  "id": "boswellia",
+  "latin": "Boswellia serrata",
+  "common": "Indian frankincense",
+  "part": "gum resin",
+  "preparation": "standardised extract (≥20–30% AKBA-enriched, e.g. 5-Loxin/Aflapin)",
+  "dose": "100–125 mg",
+  "max_per_day": "250 mg",
+  "route": "oral",
+  "uses": "knee osteoarthritis pain and function",
+  "evidence_grade": "B",
+  "source": "RCTs Sengupta 2008 (5-Loxin), 2010 (Aflapin)",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (theoretical)"
+  ],
+  "notes": ""
+ },
+ "turmeric": {
+  "id": "turmeric",
+  "latin": "Curcuma longa",
+  "common": "Turmeric (curcuminoids)",
+  "part": "rhizome",
+  "preparation": "extract standardised to 95% curcuminoids (bioavailability-enhanced form preferred)",
+  "dose": "500 mg",
+  "max_per_day": "1500 mg",
+  "route": "oral",
+  "uses": "knee osteoarthritis pain (comparable to ibuprofen in trials)",
+  "evidence_grade": "B",
+  "source": "Kuptniratsaikul 2014 (C. domestica 1500 mg/day vs ibuprofen 1200 mg/day); meta-analyses of OA trials",
+  "contraindications": [
+   "gallstones / bile duct obstruction",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk",
+   "antidiabetics (additive)",
+   "rare hepatotoxicity with piperine-enhanced products"
+  ],
+  "notes": ""
+ },
+ "ginger": {
+  "id": "ginger",
+  "latin": "Zingiber officinale",
+  "common": "Ginger",
+  "part": "rhizome",
+  "preparation": "dried rhizome powder",
+  "dose": "250 mg (migraine attack) / 500 mg (nausea)",
+  "max_per_day": "2000 mg",
+  "route": "oral",
+  "uses": "acute migraine (similar to sumatriptan in RCT), nausea, motion sickness",
+  "evidence_grade": "B",
+  "source": "Maghbooli 2014 doi:10.1002/ptr.4996; EMA/HMPC monograph Zingiberis rhizoma (WEU, motion sickness)",
+  "contraindications": [
+   "gallstones"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (high doses)"
+  ],
+  "notes": ""
+ },
+ "peppermint_oil_topical": {
+  "id": "peppermint_oil_topical",
+  "latin": "Mentha x piperita",
+  "common": "Peppermint oil 10% (cutaneous)",
+  "part": "essential oil",
+  "preparation": "10% w/w peppermint oil in 90% ethanol",
+  "dose": "apply thinly to forehead and temples, repeat after 15 and 30 min",
+  "max_per_day": "4 applications",
+  "route": "topical",
+  "uses": "tension-type headache (no significant difference vs paracetamol 1000 mg)",
+  "evidence_grade": "B",
+  "source": "Göbel 1996 doi:10.1007/s001150050040; EMA/HMPC monograph Menthae piperitae aetheroleum (WEU, cutaneous)",
+  "contraindications": [
+   "children under 2 years: never on face/chest (menthol can cause laryngospasm)",
+   "broken skin, eyes"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "peppermint_oil_oral": {
+  "id": "peppermint_oil_oral",
+  "latin": "Mentha x piperita",
+  "common": "Peppermint oil (enteric-coated)",
+  "part": "essential oil",
+  "preparation": "gastro-resistant capsule 0.2 mL (≈182 mg) oil",
+  "dose": "1 capsule 3 times daily before meals",
+  "max_per_day": "3 capsules",
+  "route": "oral",
+  "uses": "irritable bowel syndrome: abdominal pain, bloating",
+  "evidence_grade": "A",
+  "source": "EMA/HMPC monograph Menthae piperitae aetheroleum (WEU); IBS meta-analyses (Ford 2008 BMJ; Alammar 2019)",
+  "contraindications": [
+   "gastro-oesophageal reflux (worsens heartburn)",
+   "achlorhydria",
+   "children under 12",
+   "gallstones/cholangitis"
+  ],
+  "interactions": [
+   "antacids/PPIs (dissolve enteric coating early)"
+  ],
+  "notes": ""
+ },
+ "capsaicin_topical": {
+  "id": "capsaicin_topical",
+  "latin": "Capsicum annuum / C. frutescens",
+  "common": "Capsicum (capsaicin cream)",
+  "part": "fruit",
+  "preparation": "cream 0.025–0.075% capsaicin",
+  "dose": "apply thinly 3–4 times daily",
+  "max_per_day": "4 applications",
+  "route": "topical",
+  "uses": "osteoarthritis pain, muscle pain, neuropathic pain",
+  "evidence_grade": "A",
+  "source": "Cochrane (Derry 2012, 2017) for neuropathic pain; OA guidelines (OARSI)",
+  "contraindications": [
+   "broken or irritated skin",
+   "eyes and mucosa"
+  ],
+  "interactions": [],
+  "notes": "Burning on first use is expected."
+ },
+ "arnica_topical": {
+  "id": "arnica_topical",
+  "latin": "Arnica montana",
+  "common": "Arnica",
+  "part": "flower",
+  "preparation": "gel/ointment 10–25% tincture or 50 g/100 g extract (verify per product)",
+  "dose": "apply 2–4 times daily",
+  "max_per_day": "4 applications",
+  "route": "topical",
+  "uses": "bruises, sprains, hand osteoarthritis (non-inferior to ibuprofen gel in one RCT)",
+  "evidence_grade": "B",
+  "source": "EMA/HMPC monograph Arnicae flos (TU); Widrig 2007 (hand OA vs ibuprofen gel)",
+  "contraindications": [
+   "Asteraceae allergy",
+   "broken skin",
+   "oral use (toxic)"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "comfrey_topical": {
+  "id": "comfrey_topical",
+  "latin": "Symphytum officinale",
+  "common": "Comfrey root (PA-free)",
+  "part": "root",
+  "preparation": "cream with PA-free root extract (e.g. 35% extract)",
+  "dose": "apply 2–4 times daily",
+  "max_per_day": "4 applications",
+  "route": "topical",
+  "uses": "ankle sprain, back pain, knee osteoarthritis",
+  "evidence_grade": "B",
+  "source": "Predel 2005 (ankle sprain vs diclofenac gel); Giannetti 2010 (back pain)",
+  "contraindications": [
+   "broken skin",
+   "oral use (pyrrolizidine alkaloids - hepatotoxic)",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "feverfew": {
+  "id": "feverfew",
+  "latin": "Tanacetum parthenium",
+  "common": "Feverfew",
+  "part": "leaf",
+  "preparation": "powdered leaf (≥0.2% parthenolide)",
+  "dose": "100 mg once daily",
+  "max_per_day": "100 mg",
+  "route": "oral",
+  "uses": "migraine prevention (not acute treatment)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Tanaceti parthenii herba (TU); Cochrane Wider 2015 (mixed)",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data)",
+   "Asteraceae allergy",
+   "under 18 years"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk"
+  ],
+  "notes": ""
+ },
+ "butterbur": {
+  "id": "butterbur",
+  "latin": "Petasites hybridus",
+  "common": "Butterbur (PA-free extract)",
+  "part": "root / leaf",
+  "preparation": "certified pyrrolizidine-alkaloid-free extract (root: Petadolex; leaf: Ze 339)",
+  "dose": "root 75 mg twice daily (migraine) / leaf Ze 339 8 mg petasines (rhinitis)",
+  "max_per_day": "150 mg root extract",
+  "route": "oral",
+  "uses": "migraine prevention; seasonal allergic rhinitis (Ze 339 comparable to cetirizine)",
+  "evidence_grade": "B",
+  "source": "Lipton 2004 Neurology (migraine); Schapowal 2002 BMJ (Ze 339 vs cetirizine)",
+  "contraindications": [
+   "liver disease",
+   "only PA-free certified products",
+   "pregnancy and breast-feeding (insufficient safety data)",
+   "children under 12"
+  ],
+  "interactions": [
+   "hepatotoxic drugs"
+  ],
+  "notes": "Root product withdrawn in several EU countries over liver safety."
+ },
+ "hawthorn": {
+  "id": "hawthorn",
+  "latin": "Crataegus monogyna / C. laevigata",
+  "common": "Hawthorn",
+  "part": "leaf and flower",
+  "preparation": "dry extract (e.g. WS 1442, 18.75% oligomeric procyanidins)",
+  "dose": "450 mg twice daily",
+  "max_per_day": "900 mg",
+  "route": "oral",
+  "uses": "adjunct in mild chronic heart failure (NYHA I–II), cardiac complaints (TU)",
+  "evidence_grade": "B",
+  "source": "EMA/HMPC monograph Crataegi folium cum flore (TU); Cochrane Pittler 2008 (adjunct in CHF)",
+  "contraindications": [
+   "children under 12",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "digoxin (additive)",
+   "nitrates, beta-blockers, PDE-5 inhibitors (additive hypotension)"
+  ],
+  "notes": "Adjunct only; never replaces prescribed heart-failure therapy."
+ },
+ "garlic": {
+  "id": "garlic",
+  "latin": "Allium sativum",
+  "common": "Garlic (aged garlic extract)",
+  "part": "bulb",
+  "preparation": "aged garlic extract (standardised S-allylcysteine)",
+  "dose": "600 mg twice daily",
+  "max_per_day": "1200 mg",
+  "route": "oral",
+  "uses": "mild hypertension (systolic −8 to −10 mmHg in meta-analyses), mild hyperlipidaemia",
+  "evidence_grade": "A",
+  "source": "Ried 2016 meta-analysis (BP); EMA/HMPC monograph Allii sativi bulbus (TU)",
+  "contraindications": [
+   "stop 7 days before surgery"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk",
+   "saquinavir and other HIV protease inhibitors (lower levels)"
+  ],
+  "notes": ""
+ },
+ "hibiscus": {
+  "id": "hibiscus",
+  "latin": "Hibiscus sabdariffa",
+  "common": "Hibiscus (roselle)",
+  "part": "calyx",
+  "preparation": "herbal tea",
+  "dose": "1.25–2.5 g calyces per cup, 3 cups daily",
+  "max_per_day": "3 cups",
+  "route": "oral",
+  "uses": "mild hypertension",
+  "evidence_grade": "B",
+  "source": "RCTs (McKay 2010 J Nutr) and meta-analyses",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "hydrochlorothiazide, losartan (additive)",
+   "may alter paracetamol/diclofenac kinetics"
+  ],
+  "notes": ""
+ },
+ "olive_leaf": {
+  "id": "olive_leaf",
+  "latin": "Olea europaea",
+  "common": "Olive leaf extract",
+  "part": "leaf",
+  "preparation": "standardised extract (e.g. EFLA 943, ~20% oleuropein)",
+  "dose": "500 mg twice daily",
+  "max_per_day": "1000 mg",
+  "route": "oral",
+  "uses": "stage-1 hypertension (similar to captopril 25 mg bid in one RCT)",
+  "evidence_grade": "B",
+  "source": "Susalit 2011 Phytomedicine; EMA/HMPC monograph Oleae folium (TU, diuresis)",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "antihypertensives, antidiabetics (additive)"
+  ],
+  "notes": ""
+ },
+ "red_yeast_rice": {
+  "id": "red_yeast_rice",
+  "latin": "Monascus purpureus (fermented on Oryza sativa)",
+  "common": "Red yeast rice",
+  "part": "fermented rice",
+  "preparation": "standardised to monacolin K (= lovastatin)",
+  "dose": "capped at <3 mg monacolins/day (EU 2022)",
+  "max_per_day": "3 mg monacolins",
+  "route": "oral",
+  "uses": "mild hypercholesterolaemia",
+  "evidence_grade": "A",
+  "source": "EU Regulation 2022/860 (limit <3 mg/day monacolins); meta-analyses (LDL −15 to −25% at 10 mg)",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data)",
+   "liver disease",
+   "myopathy history",
+   "patients already on a statin"
+  ],
+  "interactions": [
+   "statins, fibrates",
+   "strong CYP3A4 inhibitors (clarithromycin, itraconazole, grapefruit)"
+  ],
+  "notes": "Monacolin K is chemically identical to lovastatin; must be citrinin-free."
+ },
+ "psyllium": {
+  "id": "psyllium",
+  "latin": "Plantago ovata",
+  "common": "Psyllium (ispaghula) husk",
+  "part": "seed husk",
+  "preparation": "husk powder with ≥200 mL water",
+  "dose": "3.5–5 g",
+  "max_per_day": "10–15 g (in 2–3 doses)",
+  "route": "oral",
+  "uses": "constipation, IBS, adjunct to lower LDL cholesterol (−6 to −10%)",
+  "evidence_grade": "A",
+  "source": "EMA/HMPC monograph Plantaginis ovatae seminis tegumentum (WEU); FDA health claim (7 g/day soluble fibre)",
+  "contraindications": [
+   "bowel obstruction",
+   "swallowing difficulty",
+   "take with enough water"
+  ],
+  "interactions": [
+   "take other medicines 0.5–1 h before or 2 h after (reduced absorption)",
+   "insulin (may need dose adjustment)"
+  ],
+  "notes": ""
+ },
+ "plant_sterols": {
+  "id": "plant_sterols",
+  "latin": "Plant sterols/stanols (from soy, pine, rapeseed)",
+  "common": "Phytosterols",
+  "part": "seed oils / tall oil",
+  "preparation": "sterol or stanol esters in food or capsules",
+  "dose": "0.8–1 g with a meal",
+  "max_per_day": "2–3 g",
+  "route": "oral",
+  "uses": "LDL-cholesterol reduction ~7–10%",
+  "evidence_grade": "A",
+  "source": "EFSA authorised claim (1.5–3 g/day); meta-analyses",
+  "contraindications": [
+   "sitosterolaemia",
+   "pregnancy and breast-feeding (insufficient safety data) (no need)",
+   "children under 5"
+  ],
+  "interactions": [
+   "may lower beta-carotene absorption"
+  ],
+  "notes": ""
+ },
+ "berberine": {
+  "id": "berberine",
+  "latin": "Berberis aristata / Coptis chinensis",
+  "common": "Berberine",
+  "part": "root / bark",
+  "preparation": "berberine HCl ≥97%",
+  "dose": "500 mg 2–3 times daily with meals",
+  "max_per_day": "1500 mg",
+  "route": "oral",
+  "uses": "type 2 diabetes (HbA1c −0.5 to −0.7%), dyslipidaemia",
+  "evidence_grade": "B",
+  "source": "Meta-analyses of RCTs (Dong 2012; Lan 2015)",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data) and newborns (kernicterus risk)",
+   "under 18 years"
+  ],
+  "interactions": [
+   "metformin/insulin/sulfonylureas (hypoglycaemia)",
+   "ciclosporin (raises levels)",
+   "CYP2D6/3A4/2C9 substrates (inhibition)"
+  ],
+  "notes": ""
+ },
+ "cinnamon": {
+  "id": "cinnamon",
+  "latin": "Cinnamomum verum (Ceylon; low coumarin)",
+  "common": "Ceylon cinnamon",
+  "part": "bark",
+  "preparation": "powdered bark or aqueous extract",
+  "dose": "500 mg twice daily",
+  "max_per_day": "2000 mg",
+  "route": "oral",
+  "uses": "small fasting glucose reduction in type 2 diabetes",
+  "evidence_grade": "C",
+  "source": "Meta-analyses (mixed; Allen 2013)",
+  "contraindications": [
+   "use Ceylon not cassia (coumarin hepatotoxicity)",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "antidiabetics (additive)"
+  ],
+  "notes": ""
+ },
+ "fenugreek": {
+  "id": "fenugreek",
+  "latin": "Trigonella foenum-graecum",
+  "common": "Fenugreek",
+  "part": "seed",
+  "preparation": "de-bittered seed powder",
+  "dose": "5 g twice daily with meals",
+  "max_per_day": "25 g",
+  "route": "oral",
+  "uses": "adjunct glucose lowering in type 2 diabetes",
+  "evidence_grade": "C",
+  "source": "Meta-analyses (Neelakantan 2014)",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data) (uterotonic)",
+   "peanut/chickpea allergy (cross-reactivity)"
+  ],
+  "interactions": [
+   "antidiabetics",
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk"
+  ],
+  "notes": ""
+ },
+ "algal_omega3": {
+  "id": "algal_omega3",
+  "latin": "Schizochytrium sp. / Ulkenia sp. (microalgae)",
+  "common": "Algal oil (EPA + DHA)",
+  "part": "algal biomass oil",
+  "preparation": "triglyceride oil, e.g. 50–60% EPA+DHA",
+  "dose": "1 g EPA+DHA",
+  "max_per_day": "4 g EPA+DHA",
+  "route": "oral",
+  "uses": "hypertriglyceridaemia (2–4 g/day lowers TG 20–30%)",
+  "evidence_grade": "A",
+  "source": "AHA science advisory 2019 (omega-3 for hypertriglyceridaemia)",
+  "contraindications": [],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (doses >3 g/day)"
+  ],
+  "notes": "Same fatty acids as fish-oil drugs (vegan source)."
+ },
+ "bergamot": {
+  "id": "bergamot",
+  "latin": "Citrus bergamia",
+  "common": "Bergamot polyphenol fraction",
+  "part": "fruit juice",
+  "preparation": "polyphenolic fraction (BPF)",
+  "dose": "500 mg once or twice daily",
+  "max_per_day": "1000 mg",
+  "route": "oral",
+  "uses": "mild dyslipidaemia",
+  "evidence_grade": "C",
+  "source": "Small RCTs (Mollace 2011); low certainty",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "statins (additive)"
+  ],
+  "notes": ""
+ },
+ "red_vine_leaf": {
+  "id": "red_vine_leaf",
+  "latin": "Vitis vinifera",
+  "common": "Red vine leaf",
+  "part": "leaf",
+  "preparation": "dry extract AS 195",
+  "dose": "360–720 mg once daily",
+  "max_per_day": "720 mg",
+  "route": "oral",
+  "uses": "chronic venous insufficiency: leg heaviness, swelling",
+  "evidence_grade": "B",
+  "source": "EMA/HMPC monograph Vitis viniferae folium (WEU); Kiesewetter 2000",
+  "contraindications": [
+   "under 18 years",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk"
+  ],
+  "notes": ""
+ },
+ "horse_chestnut": {
+  "id": "horse_chestnut",
+  "latin": "Aesculus hippocastanum",
+  "common": "Horse chestnut seed",
+  "part": "seed",
+  "preparation": "dry extract standardised to 16–20% triterpene glycosides (aescin)",
+  "dose": "extract equal to 50 mg aescin, twice daily",
+  "max_per_day": "100–150 mg aescin",
+  "route": "oral",
+  "uses": "chronic venous insufficiency (comparable to compression stockings)",
+  "evidence_grade": "A",
+  "source": "Cochrane Pittler 2012; EMA/HMPC monograph Hippocastani semen (WEU)",
+  "contraindications": [
+   "under 18 years",
+   "pregnancy and breast-feeding (insufficient safety data)",
+   "renal impairment"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk"
+  ],
+  "notes": ""
+ },
+ "butchers_broom": {
+  "id": "butchers_broom",
+  "latin": "Ruscus aculeatus",
+  "common": "Butcher's broom",
+  "part": "rhizome",
+  "preparation": "dry extract (ruscogenins), often with hesperidin + vitamin C",
+  "dose": "7–11 mg total ruscogenins",
+  "max_per_day": "11 mg ruscogenins",
+  "route": "oral",
+  "uses": "venous insufficiency, haemorrhoid discomfort (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Rusci rhizoma (TU)",
+  "contraindications": [
+   "under 18 years",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "st_johns_wort": {
+  "id": "st_johns_wort",
+  "latin": "Hypericum perforatum",
+  "common": "St John's wort",
+  "part": "flowering top",
+  "preparation": "dry extract (e.g. WS 5570 / LI 160, 0.1–0.3% hypericin)",
+  "dose": "300 mg three times daily",
+  "max_per_day": "900 mg",
+  "route": "oral",
+  "uses": "mild to moderate depression (Cochrane: similar to standard antidepressants)",
+  "evidence_grade": "A",
+  "source": "Cochrane Linde 2008; EMA/HMPC monograph Hyperici herba (WEU)",
+  "contraindications": [
+   "under 18 years",
+   "pregnancy and breast-feeding (insufficient safety data)",
+   "bipolar disorder",
+   "photosensitivity"
+  ],
+  "interactions": [
+   "STRONG CYP3A4/P-gp INDUCER: oral contraceptives, ciclosporin, tacrolimus, warfarin, DOACs, HIV drugs, digoxin, many cancer drugs, statins - lowers their levels",
+   "SSRIs/SNRIs/triptans/tramadol: serotonin syndrome"
+  ],
+  "notes": "One of the most interaction-prone herbs: never combine with prescription medicines without a pharmacist check."
+ },
+ "saffron": {
+  "id": "saffron",
+  "latin": "Crocus sativus",
+  "common": "Saffron",
+  "part": "stigma",
+  "preparation": "standardised stigma extract (e.g. affron, 3.5% lepticrosalides)",
+  "dose": "15 mg twice daily",
+  "max_per_day": "30 mg",
+  "route": "oral",
+  "uses": "mild to moderate depression; anxiety",
+  "evidence_grade": "A",
+  "source": "Meta-analyses of RCTs (Hausenblas 2013; Tóth 2019)",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data) (uterotonic at high doses)",
+   "bipolar disorder"
+  ],
+  "interactions": [
+   "antidepressants (additive serotonergic effect - monitor)"
+  ],
+  "notes": ""
+ },
+ "lavender_oil": {
+  "id": "lavender_oil",
+  "latin": "Lavandula angustifolia",
+  "common": "Lavender oil (Silexan)",
+  "part": "essential oil",
+  "preparation": "Silexan oral capsule",
+  "dose": "80 mg once daily",
+  "max_per_day": "160 mg",
+  "route": "oral",
+  "uses": "generalised / subthreshold anxiety (comparable to lorazepam and paroxetine in RCTs)",
+  "evidence_grade": "A",
+  "source": "Kasper 2014; Kasper 2010 (vs paroxetine); Woelk 2010 (vs lorazepam); meta-analysis Yap 2019",
+  "contraindications": [
+   "under 18 years",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "sedatives (minor)"
+  ],
+  "notes": "Mild burping of lavender taste."
+ },
+ "valerian": {
+  "id": "valerian",
+  "latin": "Valeriana officinalis",
+  "common": "Valerian root",
+  "part": "root",
+  "preparation": "dry extract (DER 3–7.4:1, ethanol 40–70%)",
+  "dose": "400–600 mg 30–60 min before bedtime",
+  "max_per_day": "1200 mg",
+  "route": "oral",
+  "uses": "mild nervous tension and sleep disorders",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Valerianae radix (WEU); meta-analyses (mixed)",
+  "contraindications": [
+   "children under 12",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "alcohol, benzodiazepines, other sedatives (additive)"
+  ],
+  "notes": ""
+ },
+ "valerian_hops": {
+  "id": "valerian_hops",
+  "latin": "Valeriana officinalis + Humulus lupulus",
+  "common": "Valerian + hops",
+  "part": "root + strobile",
+  "preparation": "combined dry extracts (e.g. Ze 91019)",
+  "dose": "500 mg valerian + 120 mg hops extract before bedtime",
+  "max_per_day": "2 doses",
+  "route": "oral",
+  "uses": "difficulty falling asleep",
+  "evidence_grade": "B",
+  "source": "Koetter 2007 RCT; EMA monographs (TU)",
+  "contraindications": [
+   "children under 12",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "sedatives, alcohol"
+  ],
+  "notes": ""
+ },
+ "passionflower": {
+  "id": "passionflower",
+  "latin": "Passiflora incarnata",
+  "common": "Passionflower",
+  "part": "aerial parts",
+  "preparation": "dry extract or herbal tea",
+  "dose": "tea 1–2 g up to 4 times daily / extract per monograph",
+  "max_per_day": "8 g herb",
+  "route": "oral",
+  "uses": "mild mental stress, sleep aid (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Passiflorae herba (TU)",
+  "contraindications": [
+   "children under 12",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "sedatives, alcohol"
+  ],
+  "notes": ""
+ },
+ "lemon_balm": {
+  "id": "lemon_balm",
+  "latin": "Melissa officinalis",
+  "common": "Lemon balm",
+  "part": "leaf",
+  "preparation": "herbal tea or dry extract",
+  "dose": "1.5–4.5 g leaf as tea up to 3 times daily",
+  "max_per_day": "13.5 g leaf",
+  "route": "oral",
+  "uses": "mild stress, sleep aid, mild GI spasms (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Melissae folium (TU)",
+  "contraindications": [
+   "children under 12"
+  ],
+  "interactions": [
+   "sedatives",
+   "thyroid hormones (theoretical)"
+  ],
+  "notes": ""
+ },
+ "chamomile": {
+  "id": "chamomile",
+  "latin": "Matricaria chamomilla",
+  "common": "German chamomile",
+  "part": "flower",
+  "preparation": "dry extract (1.2% apigenin) or tea",
+  "dose": "500 mg extract 3 times daily / tea 1.5–4 g",
+  "max_per_day": "1500 mg extract",
+  "route": "oral",
+  "uses": "generalised anxiety (RCT), minor GI spasms, colds (TU)",
+  "evidence_grade": "B",
+  "source": "Mao 2016 Phytomedicine (GAD); EMA/HMPC monograph Matricariae flos",
+  "contraindications": [
+   "Asteraceae allergy"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (case reports with warfarin)"
+  ],
+  "notes": ""
+ },
+ "rhodiola": {
+  "id": "rhodiola",
+  "latin": "Rhodiola rosea",
+  "common": "Rhodiola (golden root)",
+  "part": "root and rhizome",
+  "preparation": "dry extract (e.g. WS 1375 / SHR-5)",
+  "dose": "200 mg twice daily",
+  "max_per_day": "600 mg",
+  "route": "oral",
+  "uses": "temporary relief of stress symptoms such as fatigue (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Rhodiolae roseae rhizoma et radix (TU)",
+  "contraindications": [
+   "under 18 years",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "ashwagandha": {
+  "id": "ashwagandha",
+  "latin": "Withania somnifera",
+  "common": "Ashwagandha",
+  "part": "root",
+  "preparation": "root extract (e.g. KSM-66, ≥5% withanolides)",
+  "dose": "300 mg twice daily",
+  "max_per_day": "600 mg",
+  "route": "oral",
+  "uses": "stress, anxiety, sleep quality",
+  "evidence_grade": "B",
+  "source": "RCTs (Chandrasekhar 2012; Salve 2019)",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data)",
+   "hyperthyroidism",
+   "liver disease (rare hepatotoxicity)",
+   "autoimmune disease"
+  ],
+  "interactions": [
+   "thyroid hormones",
+   "immunosuppressants",
+   "sedatives"
+  ],
+  "notes": "Restricted/banned in Denmark (2023)."
+ },
+ "ginkgo": {
+  "id": "ginkgo",
+  "latin": "Ginkgo biloba",
+  "common": "Ginkgo leaf extract",
+  "part": "leaf",
+  "preparation": "standardised extract EGb 761 (24% flavone glycosides, 6% terpene lactones, <5 ppm ginkgolic acids)",
+  "dose": "120 mg twice daily",
+  "max_per_day": "240 mg",
+  "route": "oral",
+  "uses": "mild dementia symptoms, age-related cognitive decline, tinnitus/vertigo (adjunct)",
+  "evidence_grade": "B",
+  "source": "EMA/HMPC monograph Ginkgo folium (WEU); meta-analyses of EGb 761 (Tan 2015)",
+  "contraindications": [
+   "under 18 years",
+   "pregnancy and breast-feeding (insufficient safety data)",
+   "stop 3–4 days before surgery"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk",
+   "efavirenz (lower levels)",
+   "antiepileptics (seizure reports)"
+  ],
+  "notes": ""
+ },
+ "mucuna": {
+  "id": "mucuna",
+  "latin": "Mucuna pruriens",
+  "common": "Velvet bean",
+  "part": "seed",
+  "preparation": "seed powder or extract standardised to L-DOPA (3–6% in seeds)",
+  "dose": "only under neurologist supervision",
+  "max_per_day": "—",
+  "route": "oral",
+  "uses": "contains levodopa itself (Parkinson's disease)",
+  "evidence_grade": "C",
+  "source": "Cilia 2017 Neurology (crossover RCT)",
+  "contraindications": [
+   "do NOT self-substitute for prescribed levodopa",
+   "MAO inhibitors",
+   "melanoma history"
+  ],
+  "interactions": [
+   "levodopa/carbidopa (additive)",
+   "antipsychotics"
+  ],
+  "notes": "Contains no decarboxylase inhibitor; potency varies by batch."
+ },
+ "pelargonium": {
+  "id": "pelargonium",
+  "latin": "Pelargonium sidoides",
+  "common": "Pelargonium (umckaloabo)",
+  "part": "root",
+  "preparation": "liquid extract EPs 7630",
+  "dose": "30 drops (1.5 mL) 3 times daily; tablets 20 mg 3 times daily",
+  "max_per_day": "60 mg",
+  "route": "oral",
+  "uses": "acute bronchitis, common cold symptoms",
+  "evidence_grade": "A",
+  "source": "EMA/HMPC monograph Pelargonii radix (TU); Cochrane Timmer 2013",
+  "contraindications": [
+   "children under 12 (below age 6 never)",
+   "severe liver disease",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (theoretical, coumarins)"
+  ],
+  "notes": ""
+ },
+ "ivy_leaf": {
+  "id": "ivy_leaf",
+  "latin": "Hedera helix",
+  "common": "Ivy leaf",
+  "part": "leaf",
+  "preparation": "dry extract (DER 4–8:1, ethanol 30%) e.g. EA 575",
+  "dose": "35 mg twice daily (adults)",
+  "max_per_day": "105 mg",
+  "route": "oral",
+  "uses": "productive cough (expectorant)",
+  "evidence_grade": "B",
+  "source": "EMA/HMPC monograph Hederae helicis folium (WEU)",
+  "contraindications": [
+   "children under 2 years"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "thyme": {
+  "id": "thyme",
+  "latin": "Thymus vulgaris / T. zygis",
+  "common": "Thyme",
+  "part": "herb",
+  "preparation": "liquid extract or tea (often with ivy or primula root)",
+  "dose": "1–2 g herb as tea 3 times daily",
+  "max_per_day": "10 g herb",
+  "route": "oral",
+  "uses": "productive cough with colds (TU); thyme+ivy shown effective in RCT",
+  "evidence_grade": "B",
+  "source": "EMA/HMPC monograph Thymi herba (TU); Kemmerich 2006 (thyme+ivy RCT)",
+  "contraindications": [
+   "Lamiaceae allergy"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "marshmallow": {
+  "id": "marshmallow",
+  "latin": "Althaea officinalis",
+  "common": "Marshmallow root",
+  "part": "root",
+  "preparation": "macerate / syrup",
+  "dose": "0.5–1 g root as cold macerate up to 4 times daily",
+  "max_per_day": "4 g",
+  "route": "oral",
+  "uses": "dry irritating cough, mouth/throat irritation (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Althaeae radix (TU)",
+  "contraindications": [
+   "diabetes (syrups contain sugar)"
+  ],
+  "interactions": [
+   "take other medicines 30–60 min apart (mucilage)"
+  ],
+  "notes": ""
+ },
+ "sideritis": {
+  "id": "sideritis",
+  "latin": "Sideritis scardica / S. clandestina / S. raeseri",
+  "common": "Greek mountain tea",
+  "part": "herb",
+  "preparation": "herbal tea",
+  "dose": "2–4 g in 150 mL boiling water, 3 times daily",
+  "max_per_day": "12 g",
+  "route": "oral",
+  "uses": "cough with common cold, mild GI discomfort (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Sideritis herba (TU)",
+  "contraindications": [
+   "children under 12"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "cineole": {
+  "id": "cineole",
+  "latin": "Eucalyptus globulus (1,8-cineole)",
+  "common": "1,8-Cineole (eucalyptol)",
+  "part": "leaf oil",
+  "preparation": "enteric-coated capsules of purified 1,8-cineole",
+  "dose": "200 mg 3 times daily",
+  "max_per_day": "600 mg",
+  "route": "oral",
+  "uses": "acute bronchitis, rhinosinusitis, COPD adjunct",
+  "evidence_grade": "B",
+  "source": "Kehrl 2004 (sinusitis); Fischer 2013 (bronchitis); Worth 2009 (COPD)",
+  "contraindications": [
+   "children under 12",
+   "inflammatory GI/biliary disease"
+  ],
+  "interactions": [
+   "CYP inducer (theoretical)"
+  ],
+  "notes": ""
+ },
+ "echinacea": {
+  "id": "echinacea",
+  "latin": "Echinacea purpurea",
+  "common": "Echinacea",
+  "part": "herb (pressed juice) / root",
+  "preparation": "pressed juice of fresh herb or root extract",
+  "dose": "2–3 mL juice 3 times daily for ≤10 days",
+  "max_per_day": "8–9 mL",
+  "route": "oral",
+  "uses": "short-term prevention/treatment of common cold",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Echinaceae purpureae herba (WEU); Cochrane Karsch-Völk 2014 (small effect)",
+  "contraindications": [
+   "children under 12",
+   "Asteraceae allergy",
+   "autoimmune disease, HIV, TB"
+  ],
+  "interactions": [
+   "immunosuppressants"
+  ],
+  "notes": ""
+ },
+ "elderberry": {
+  "id": "elderberry",
+  "latin": "Sambucus nigra",
+  "common": "Elderberry",
+  "part": "fruit",
+  "preparation": "standardised berry extract (cooked; raw berries are toxic)",
+  "dose": "600–900 mg/day for 3–5 days",
+  "max_per_day": "900 mg",
+  "route": "oral",
+  "uses": "influenza-like symptoms (small RCTs)",
+  "evidence_grade": "C",
+  "source": "Meta-analysis Hawkins 2019 (low certainty)",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "immunosuppressants (theoretical)"
+  ],
+  "notes": ""
+ },
+ "andrographis": {
+  "id": "andrographis",
+  "latin": "Andrographis paniculata",
+  "common": "Andrographis",
+  "part": "herb",
+  "preparation": "extract standardised to andrographolides (e.g. Kan Jang)",
+  "dose": "extract equal to 30–60 mg andrographolides/day",
+  "max_per_day": "60 mg andrographolides",
+  "route": "oral",
+  "uses": "uncomplicated upper respiratory tract infection symptoms",
+  "evidence_grade": "B",
+  "source": "Meta-analysis Hu 2017; Cochrane-style reviews",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data) (abortifacient in animals)"
+  ],
+  "interactions": [
+   "antihypertensives, anticoagulants (theoretical)"
+  ],
+  "notes": ""
+ },
+ "nettle_root": {
+  "id": "nettle_root",
+  "latin": "Urtica dioica",
+  "common": "Nettle root",
+  "part": "root",
+  "preparation": "dry extract",
+  "dose": "300–600 mg/day (often with saw palmetto)",
+  "max_per_day": "600 mg",
+  "route": "oral",
+  "uses": "lower urinary tract symptoms of benign prostatic hyperplasia (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Urticae radix (TU)",
+  "contraindications": [
+   "diagnose BPH first (exclude cancer)"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "pumpkin_seed": {
+  "id": "pumpkin_seed",
+  "latin": "Cucurbita pepo",
+  "common": "Pumpkin seed",
+  "part": "seed",
+  "preparation": "whole/ground seed or soft extract",
+  "dose": "10 g seed daily",
+  "max_per_day": "10 g",
+  "route": "oral",
+  "uses": "LUTS in BPH, overactive bladder (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Cucurbitae semen (TU); Vahlensieck 2015 RCT (GRANU)",
+  "contraindications": [
+   "diagnose BPH first"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "saw_palmetto": {
+  "id": "saw_palmetto",
+  "latin": "Serenoa repens",
+  "common": "Saw palmetto",
+  "part": "fruit",
+  "preparation": "hexane extract",
+  "dose": "320 mg once daily",
+  "max_per_day": "320 mg",
+  "route": "oral",
+  "uses": "BPH urinary symptoms (Cochrane 2023: little or no benefit vs placebo)",
+  "evidence_grade": "D",
+  "source": "Cochrane Franco 2023; EMA/HMPC monograph Sabalis serrulatae fructus (WEU hexane extract)",
+  "contraindications": [
+   "diagnose BPH first",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (theoretical)"
+  ],
+  "notes": ""
+ },
+ "cranberry": {
+  "id": "cranberry",
+  "latin": "Vaccinium macrocarpon",
+  "common": "Cranberry",
+  "part": "fruit",
+  "preparation": "juice or extract (≥36 mg proanthocyanidins/day, DMAC method)",
+  "dose": "extract equal to 36 mg PAC once daily",
+  "max_per_day": "72 mg PAC",
+  "route": "oral",
+  "uses": "PREVENTION of recurrent urinary tract infection (not treatment)",
+  "evidence_grade": "A",
+  "source": "Cochrane Williams 2023 (26–30% risk reduction in women, children, post-intervention)",
+  "contraindications": [
+   "kidney stones (oxalate) history"
+  ],
+  "interactions": [
+   "warfarin (case reports; monitor INR)"
+  ],
+  "notes": ""
+ },
+ "uva_ursi": {
+  "id": "uva_ursi",
+  "latin": "Arctostaphylos uva-ursi",
+  "common": "Bearberry leaf",
+  "part": "leaf",
+  "preparation": "dry extract or tea providing 400–840 mg hydroquinone derivatives (arbutin)/day",
+  "dose": "in 2–4 divided doses",
+  "max_per_day": "840 mg arbutin derivatives",
+  "route": "oral",
+  "uses": "mild recurrent lower UTI symptoms in women, after a doctor excludes complications (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Uvae ursi folium (TU); max 1 week, ≤5 times/year",
+  "contraindications": [
+   "under 18 years",
+   "pregnancy and breast-feeding (insufficient safety data)",
+   "kidney disease",
+   "men (needs doctor)"
+  ],
+  "interactions": [
+   "urine-acidifying agents"
+  ],
+  "notes": ""
+ },
+ "black_cohosh": {
+  "id": "black_cohosh",
+  "latin": "Actaea racemosa (Cimicifuga)",
+  "common": "Black cohosh",
+  "part": "rhizome",
+  "preparation": "isopropanolic or ethanolic extract",
+  "dose": "extract equal to 40 mg herb once daily (e.g. Remifemin 20 mg twice daily)",
+  "max_per_day": "40 mg herb equivalent",
+  "route": "oral",
+  "uses": "menopausal hot flushes and sweating",
+  "evidence_grade": "B",
+  "source": "EMA/HMPC monograph Cimicifugae rhizoma (WEU); Cochrane 2012 (inconclusive)",
+  "contraindications": [
+   "liver disease (rare hepatotoxicity)",
+   "oestrogen-dependent tumours (consult)",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "hepatotoxic drugs"
+  ],
+  "notes": ""
+ },
+ "chasteberry": {
+  "id": "chasteberry",
+  "latin": "Vitex agnus-castus",
+  "common": "Chasteberry",
+  "part": "fruit",
+  "preparation": "dry extract Ze 440 (or BNO 1095)",
+  "dose": "20 mg once daily",
+  "max_per_day": "20 mg",
+  "route": "oral",
+  "uses": "premenstrual syndrome, cyclic mastalgia",
+  "evidence_grade": "A",
+  "source": "EMA/HMPC monograph Agni casti fructus (WEU); Schellenberg 2001 BMJ; meta-analyses",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data)",
+   "hormone-sensitive tumours",
+   "pituitary disorders"
+  ],
+  "interactions": [
+   "dopamine agonists/antagonists",
+   "oral contraceptives (theoretical)"
+  ],
+  "notes": ""
+ },
+ "artichoke": {
+  "id": "artichoke",
+  "latin": "Cynara cardunculus (scolymus)",
+  "common": "Artichoke leaf",
+  "part": "leaf",
+  "preparation": "dry extract (DER 4–6:1, aqueous)",
+  "dose": "320–640 mg 3 times daily",
+  "max_per_day": "1920 mg",
+  "route": "oral",
+  "uses": "functional dyspepsia, fullness, flatulence",
+  "evidence_grade": "B",
+  "source": "EMA/HMPC monograph Cynarae folium (TU); Holtmann 2003 RCT",
+  "contraindications": [
+   "bile duct obstruction, gallstones",
+   "Asteraceae allergy",
+   "children under 12"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "mastic": {
+  "id": "mastic",
+  "latin": "Pistacia lentiscus var. chia",
+  "common": "Chios mastic gum",
+  "part": "resin",
+  "preparation": "powdered resin",
+  "dose": "350 mg 3 times daily (verify)",
+  "max_per_day": "1050 mg",
+  "route": "oral / topical",
+  "uses": "mild dyspepsia (TU), minor skin inflammation and wounds (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Pistacia lentiscus resin (TU); Dabos 2010 (functional dyspepsia RCT)",
+  "contraindications": [
+   "children under 12",
+   "Anacardiaceae allergy"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "liquorice_dgl": {
+  "id": "liquorice_dgl",
+  "latin": "Glycyrrhiza glabra (deglycyrrhizinated)",
+  "common": "DGL liquorice",
+  "part": "root",
+  "preparation": "deglycyrrhizinated extract (glycyrrhizin <3%)",
+  "dose": "380–760 mg chewed 20 min before meals",
+  "max_per_day": "2280 mg",
+  "route": "oral",
+  "uses": "dyspepsia, gastric mucosal protection adjunct",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Liquiritiae radix (TU, non-DGL max 4 weeks)",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "non-DGL liquorice: hypokalaemia with diuretics/corticosteroids/digoxin; raises BP"
+  ],
+  "notes": ""
+ },
+ "fennel_caraway": {
+  "id": "fennel_caraway",
+  "latin": "Foeniculum vulgare / Carum carvi",
+  "common": "Fennel / caraway",
+  "part": "fruit",
+  "preparation": "herbal tea (crushed fruits)",
+  "dose": "1.5–2.5 g as tea 3 times daily",
+  "max_per_day": "7.5 g",
+  "route": "oral",
+  "uses": "bloating, flatulence, mild spasms (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monographs Foeniculi amari fructus, Carvi fructus (TU)",
+  "contraindications": [
+   "children under 4 (fennel: estragole)",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "senna": {
+  "id": "senna",
+  "latin": "Senna alexandrina",
+  "common": "Senna",
+  "part": "leaf / pod",
+  "preparation": "standardised preparation",
+  "dose": "15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime",
+  "max_per_day": "30 mg sennosides",
+  "route": "oral",
+  "uses": "occasional constipation (max 1–2 weeks)",
+  "evidence_grade": "A",
+  "source": "EMA/HMPC monograph Sennae folium/fructus (WEU)",
+  "contraindications": [
+   "children under 12",
+   "pregnancy and breast-feeding (insufficient safety data)",
+   "intestinal obstruction, IBD, appendicitis, abdominal pain of unknown cause"
+  ],
+  "interactions": [
+   "diuretics, corticosteroids, digoxin, antiarrhythmics (hypokalaemia with long use)"
+  ],
+  "notes": ""
+ },
+ "linseed": {
+  "id": "linseed",
+  "latin": "Linum usitatissimum",
+  "common": "Linseed (flaxseed)",
+  "part": "seed",
+  "preparation": "whole or cracked seed with ≥150 mL water per 5 g",
+  "dose": "10 g 2–3 times daily",
+  "max_per_day": "45 g",
+  "route": "oral",
+  "uses": "chronic constipation, IBS-C",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Lini semen (TU)",
+  "contraindications": [
+   "bowel obstruction",
+   "drink enough water"
+  ],
+  "interactions": [
+   "separate from other medicines by 0.5–1 h"
+  ],
+  "notes": ""
+ },
+ "charcoal": {
+  "id": "charcoal",
+  "latin": "Activated charcoal (coconut shell / wood)",
+  "common": "Medicinal charcoal",
+  "part": "carbonised plant material",
+  "preparation": "activated charcoal powder or tablets",
+  "dose": "1–2 g 3 times daily (diarrhoea); 50 g (poisoning, hospital)",
+  "max_per_day": "6 g (non-emergency)",
+  "route": "oral",
+  "uses": "acute diarrhoea adjunct; poisoning (hospital use)",
+  "evidence_grade": "C",
+  "source": "WHO EML (poisoning); ATC A07BA01",
+  "contraindications": [
+   "bowel obstruction"
+  ],
+  "interactions": [
+   "binds ALL oral medicines - separate by 2–3 h"
+  ],
+  "notes": ""
+ },
+ "bilberry_dried": {
+  "id": "bilberry_dried",
+  "latin": "Vaccinium myrtillus",
+  "common": "Dried bilberry fruit",
+  "part": "dried fruit",
+  "preparation": "decoction of dried fruit (tannins)",
+  "dose": "per EMA monograph (verify)",
+  "max_per_day": "—",
+  "route": "oral",
+  "uses": "acute non-specific diarrhoea (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Myrtilli fructus siccus (TU)",
+  "contraindications": [
+   "diarrhoea >3 days, blood or fever: see doctor"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "tea_tree": {
+  "id": "tea_tree",
+  "latin": "Melaleuca alternifolia",
+  "common": "Tea tree oil",
+  "part": "leaf essential oil",
+  "preparation": "5% gel (acne); 25–50% solution (athlete's foot); 100% (nails)",
+  "dose": "apply once or twice daily",
+  "max_per_day": "2 applications",
+  "route": "topical",
+  "uses": "mild–moderate acne (comparable to 5% benzoyl peroxide, slower), tinea pedis",
+  "evidence_grade": "B",
+  "source": "Bassett 1990 (acne vs benzoyl peroxide); Satchell 2002 (tinea pedis); EMA/HMPC monograph (TU)",
+  "contraindications": [
+   "oral use (toxic)",
+   "oxidised oil (allergen)",
+   "children under 12"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "calendula": {
+  "id": "calendula",
+  "latin": "Calendula officinalis",
+  "common": "Calendula (marigold)",
+  "part": "flower",
+  "preparation": "ointment / cream (2–10% extract)",
+  "dose": "apply 2–4 times daily",
+  "max_per_day": "4 applications",
+  "route": "topical",
+  "uses": "minor skin inflammation, small wounds (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Calendulae flos (TU)",
+  "contraindications": [
+   "Asteraceae allergy"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "witch_hazel": {
+  "id": "witch_hazel",
+  "latin": "Hamamelis virginiana",
+  "common": "Witch hazel",
+  "part": "leaf / bark",
+  "preparation": "distillate or ointment",
+  "dose": "apply several times daily",
+  "max_per_day": "6 applications",
+  "route": "topical",
+  "uses": "minor skin inflammation, haemorrhoid itching and burning (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Hamamelidis folium et cortex (TU)",
+  "contraindications": [],
+  "interactions": [],
+  "notes": ""
+ },
+ "aloe_gel": {
+  "id": "aloe_gel",
+  "latin": "Aloe barbadensis",
+  "common": "Aloe vera gel (inner leaf, not latex)",
+  "part": "leaf gel",
+  "preparation": "≥70% inner-leaf gel",
+  "dose": "apply 2–3 times daily",
+  "max_per_day": "3 applications",
+  "route": "topical",
+  "uses": "minor burns, sunburn, skin irritation",
+  "evidence_grade": "B",
+  "source": "Meta-analysis Maenthaisong 2007 (burn healing)",
+  "contraindications": [
+   "oral aloe latex (EU-restricted hydroxyanthracenes)"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "colloidal_oat": {
+  "id": "colloidal_oat",
+  "latin": "Avena sativa",
+  "common": "Colloidal oatmeal",
+  "part": "grain",
+  "preparation": "cream/bath ≥1% colloidal oatmeal",
+  "dose": "apply as needed",
+  "max_per_day": "as needed",
+  "route": "topical",
+  "uses": "itch and dryness in eczema; skin protectant",
+  "evidence_grade": "B",
+  "source": "US FDA OTC skin-protectant monograph (colloidal oatmeal); RCTs in atopic dermatitis",
+  "contraindications": [
+   "oat allergy"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "mahonia": {
+  "id": "mahonia",
+  "latin": "Mahonia aquifolium",
+  "common": "Oregon grape",
+  "part": "bark",
+  "preparation": "10% bark extract cream",
+  "dose": "apply 2–3 times daily",
+  "max_per_day": "3 applications",
+  "route": "topical",
+  "uses": "mild–moderate plaque psoriasis (small RCTs)",
+  "evidence_grade": "C",
+  "source": "Bernstein 2006 (RCT)",
+  "contraindications": [],
+  "interactions": [],
+  "notes": ""
+ },
+ "medical_honey": {
+  "id": "medical_honey",
+  "latin": "Leptospermum scoparium (manuka) honey",
+  "common": "Medical-grade honey",
+  "part": "nectar product",
+  "preparation": "sterilised medical-grade honey dressing",
+  "dose": "apply under dressing, change daily",
+  "max_per_day": "—",
+  "route": "topical",
+  "uses": "minor wounds and partial-thickness burns",
+  "evidence_grade": "B",
+  "source": "Cochrane Jull 2015 (burns)",
+  "contraindications": [
+   "bee product allergy"
+  ],
+  "interactions": [],
+  "notes": "Bee-derived (from plant nectar)."
+ },
+ "clove_oil": {
+  "id": "clove_oil",
+  "latin": "Syzygium aromaticum",
+  "common": "Clove oil (eugenol)",
+  "part": "flower bud oil",
+  "preparation": "undiluted oil on cotton pellet, local",
+  "dose": "apply to the painful tooth area only",
+  "max_per_day": "3 applications",
+  "route": "topical (dental)",
+  "uses": "temporary toothache relief until dental care",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Caryophylli floris aetheroleum (TU)",
+  "contraindications": [
+   "children under 12",
+   "large mucosal areas"
+  ],
+  "interactions": [
+   "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (oral)"
+  ],
+  "notes": ""
+ },
+ "acerola": {
+  "id": "acerola",
+  "latin": "Malpighia emarginata",
+  "common": "Acerola cherry",
+  "part": "fruit",
+  "preparation": "dried fruit powder standardised to 17–25% vitamin C",
+  "dose": "dose calculated from target vitamin C",
+  "max_per_day": "2000 mg vitamin C",
+  "route": "oral",
+  "uses": "natural vitamin C (ascorbic acid, identical molecule)",
+  "evidence_grade": "A",
+  "source": "Ascorbic acid identical to synthetic; EFSA UL guidance",
+  "contraindications": [
+   "kidney stones (high doses)"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "lichen_d3": {
+  "id": "lichen_d3",
+  "latin": "Cladonia spp. (reindeer lichen)",
+  "common": "Lichen vitamin D3",
+  "part": "lichen",
+  "preparation": "cholecalciferol extracted from lichen",
+  "dose": "dose calculated from target IU",
+  "max_per_day": "4000 IU (adult UL)",
+  "route": "oral",
+  "uses": "natural vitamin D3 (cholecalciferol, identical molecule)",
+  "evidence_grade": "A",
+  "source": "EFSA UL 100 µg/day",
+  "contraindications": [
+   "hypercalcaemia, sarcoidosis"
+  ],
+  "interactions": [
+   "thiazides (hypercalcaemia)",
+   "digoxin"
+  ],
+  "notes": ""
+ },
+ "guarana": {
+  "id": "guarana",
+  "latin": "Paullinia cupana",
+  "common": "Guarana",
+  "part": "seed",
+  "preparation": "dry extract standardised to 22% caffeine",
+  "dose": "dose calculated from target caffeine",
+  "max_per_day": "400 mg caffeine (adults)",
+  "route": "oral",
+  "uses": "natural caffeine (identical molecule)",
+  "evidence_grade": "A",
+  "source": "Caffeine identical; EFSA 2015 caffeine safety opinion",
+  "contraindications": [
+   "arrhythmia",
+   "pregnancy >200 mg/day caffeine",
+   "children"
+  ],
+  "interactions": [
+   "fluvoxamine, ciprofloxacin (raise caffeine)",
+   "stimulants"
+  ],
+  "notes": ""
+ },
+ "lithothamnion": {
+  "id": "lithothamnion",
+  "latin": "Lithothamnion spp. (red algae)",
+  "common": "Calcified red algae calcium",
+  "part": "algal skeleton",
+  "preparation": "powder ~30–32% calcium (as carbonate) + magnesium",
+  "dose": "dose calculated from target calcium",
+  "max_per_day": "2500 mg calcium (UL)",
+  "route": "oral",
+  "uses": "natural calcium carbonate (identical compound)",
+  "evidence_grade": "A",
+  "source": "EFSA UL",
+  "contraindications": [
+   "hypercalcaemia",
+   "kidney stones"
+  ],
+  "interactions": [
+   "levothyroxine, quinolones, tetracyclines, bisphosphonates: separate by 2–4 h"
+  ],
+  "notes": ""
+ },
+ "natto_k2": {
+  "id": "natto_k2",
+  "latin": "Bacillus subtilis natto (fermented soybean)",
+  "common": "Natto vitamin K2 (MK-7)",
+  "part": "fermented soy",
+  "preparation": "menaquinone-7 extract",
+  "dose": "90–180 µg once daily",
+  "max_per_day": "—",
+  "route": "oral",
+  "uses": "vitamin K2 (menaquinone-7)",
+  "evidence_grade": "B",
+  "source": "EFSA",
+  "contraindications": [],
+  "interactions": [
+   "WARFARIN/acenocoumarol: antagonises effect - avoid"
+  ],
+  "notes": ""
+ },
+ "milk_thistle": {
+  "id": "milk_thistle",
+  "latin": "Silybum marianum",
+  "common": "Milk thistle",
+  "part": "fruit",
+  "preparation": "dry extract standardised to 70–80% silymarin",
+  "dose": "140 mg silymarin 2–3 times daily",
+  "max_per_day": "420 mg silymarin",
+  "route": "oral",
+  "uses": "dyspepsia (TU); liver support (clinical benefit in liver disease unproven)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Silybi mariani fructus (TU); Cochrane Rambaldi 2007 (no mortality benefit)",
+  "contraindications": [
+   "Asteraceae allergy",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "CYP2C9 substrates (minor)"
+  ],
+  "notes": ""
+ },
+ "rosemary_oil": {
+  "id": "rosemary_oil",
+  "latin": "Salvia rosmarinus",
+  "common": "Rosemary oil",
+  "part": "leaf essential oil",
+  "preparation": "rosemary oil lotion",
+  "dose": "apply to scalp twice daily",
+  "max_per_day": "2 applications",
+  "route": "topical",
+  "uses": "androgenetic alopecia (similar to minoxidil 2% at 6 months in one RCT)",
+  "evidence_grade": "C",
+  "source": "Panahi 2015 SKINmed (RCT vs minoxidil 2%)",
+  "contraindications": [
+   "epilepsy (camphor content)",
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "melissa_cream": {
+  "id": "melissa_cream",
+  "latin": "Melissa officinalis",
+  "common": "Lemon balm cream",
+  "part": "leaf",
+  "preparation": "cream with 1% dried aqueous extract (70:1)",
+  "dose": "apply 2–4 times daily from first tingle",
+  "max_per_day": "4 applications",
+  "route": "topical",
+  "uses": "recurrent herpes labialis (cold sores)",
+  "evidence_grade": "B",
+  "source": "Koytchev 1999 Phytomedicine (RCT)",
+  "contraindications": [],
+  "interactions": [],
+  "notes": ""
+ },
+ "centella": {
+  "id": "centella",
+  "latin": "Centella asiatica",
+  "common": "Gotu kola",
+  "part": "herb",
+  "preparation": "cream/ointment with titrated extract (1%)",
+  "dose": "apply 1–2 times daily",
+  "max_per_day": "2 applications",
+  "route": "topical",
+  "uses": "wound healing, scars (TU/small RCTs)",
+  "evidence_grade": "C",
+  "source": "ATC D03AX14; EMA/HMPC assessment",
+  "contraindications": [
+   "broken skin infection"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "birch_bark": {
+  "id": "birch_bark",
+  "latin": "Betula pendula / B. pubescens",
+  "common": "Birch bark extract (betulin)",
+  "part": "bark",
+  "preparation": "oleogel with 10% dry extract (betulin-rich triterpenes)",
+  "dose": "apply at each dressing change",
+  "max_per_day": "—",
+  "route": "topical",
+  "uses": "partial-thickness wounds; epidermolysis bullosa wounds (authorised medicine)",
+  "evidence_grade": "A",
+  "source": "EMA authorisation (Filsuvez/Episalvan); ATC D03AX13",
+  "contraindications": [],
+  "interactions": [],
+  "notes": ""
+ },
+ "pygeum": {
+  "id": "pygeum",
+  "latin": "Prunus africana",
+  "common": "Pygeum (African cherry)",
+  "part": "bark",
+  "preparation": "lipophilic bark extract",
+  "dose": "100 mg once daily",
+  "max_per_day": "200 mg",
+  "route": "oral",
+  "uses": "BPH urinary symptoms (modest benefit in older trials)",
+  "evidence_grade": "C",
+  "source": "Cochrane Wilt 2002 (moderate effect, older trials); ATC G04CX01",
+  "contraindications": [
+   "diagnose BPH first"
+  ],
+  "interactions": [],
+  "notes": "Endangered species (CITES Appendix II) - source sustainably."
+ },
+ "asu": {
+  "id": "asu",
+  "latin": "Persea americana + Glycine max",
+  "common": "Avocado–soybean unsaponifiables",
+  "part": "fruit + seed oils",
+  "preparation": "ASU 1:2 (e.g. Piascledine 300)",
+  "dose": "300 mg once daily",
+  "max_per_day": "300 mg",
+  "route": "oral",
+  "uses": "hip/knee osteoarthritis symptoms (slow-acting, 2–3 months)",
+  "evidence_grade": "B",
+  "source": "ATC M01AX26; meta-analysis Christensen 2008",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data)"
+  ],
+  "interactions": [
+   "warfarin (case reports)"
+  ],
+  "notes": ""
+ },
+ "sage": {
+  "id": "sage",
+  "latin": "Salvia officinalis",
+  "common": "Sage",
+  "part": "leaf",
+  "preparation": "dry extract or tea; gargle",
+  "dose": "tea 1–3 g up to 3 times daily / gargle",
+  "max_per_day": "4 cups",
+  "route": "oral / oromucosal",
+  "uses": "menopausal hot flushes (TU), sore throat and mouth inflammation (TU)",
+  "evidence_grade": "C",
+  "source": "EMA/HMPC monograph Salviae officinalis folium (TU)",
+  "contraindications": [
+   "pregnancy and breast-feeding (insufficient safety data)",
+   "epilepsy (thujone)",
+   "under 18 years"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "honey_oral": {
+  "id": "honey_oral",
+  "latin": "Honey (multifloral)",
+  "common": "Honey",
+  "part": "nectar product",
+  "preparation": "plain honey",
+  "dose": "2.5–10 mL before bedtime",
+  "max_per_day": "3 doses",
+  "route": "oral",
+  "uses": "night-time cough with colds in children ≥1 year and adults",
+  "evidence_grade": "B",
+  "source": "Cochrane Oduwole 2018 (better than no treatment, similar to dextromethorphan)",
+  "contraindications": [
+   "infants under 1 year (botulism)"
+  ],
+  "interactions": [],
+  "notes": "Bee-derived (from plant nectar)."
+ },
+ "sea_algae_alginate": {
+  "id": "sea_algae_alginate",
+  "latin": "Laminaria / Ascophyllum spp. (brown seaweed)",
+  "common": "Seaweed alginate",
+  "part": "thallus",
+  "preparation": "sodium alginate from brown algae (raft-forming)",
+  "dose": "500–1000 mg after meals and at bedtime",
+  "max_per_day": "4 doses",
+  "route": "oral",
+  "uses": "heartburn and reflux (raft barrier, same compound as alginate antacids)",
+  "evidence_grade": "A",
+  "source": "Alginic acid ATC A02BX13; meta-analysis Leiman 2017",
+  "contraindications": [
+   "low-sodium diets (sodium alginate)"
+  ],
+  "interactions": [],
+  "notes": ""
+ },
+ "pectin_fibre": {
+  "id": "pectin_fibre",
+  "latin": "Citrus / Malus (apple) pectin",
+  "common": "Pectin",
+  "part": "fruit",
+  "preparation": "pectin powder",
+  "dose": "per product (identical compound)",
+  "max_per_day": "—",
+  "route": "oral",
+  "uses": "pectin (identical compound)",
+  "evidence_grade": "C",
+  "source": "ATC A07BC01",
+  "contraindications": [],
+  "interactions": [],
+  "notes": ""
+ }
+}

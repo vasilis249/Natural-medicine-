@@ -1,0 +1,162 @@
+# ---------------- D dermatologicals
+terbinafine | D01AE15 | cream 1% | US Lamisil AT; GB Lamisil; GR Lamisil
+clotrimazole | D01AC01 | cream 1%; pess 100,200,500 mg | US Lotrimin; GB Canesten; DE Canesten; GR Canesten
+miconazole | D01AC02 | cream 2%; oral gel 20 mg/g | US Monistat; GB Daktarin; GR Daktarin; FR Daktarin
+ketoconazole | D01AC08 | cream 2%; shampoo 2% | US Nizoral; GB Nizoral; GR Nizoral
+econazole | D01AC03 | cream 1% | FR Pevaryl; GR Pevaryl; GB Pevaryl
+hydrocortisone | D07AA02 | cream 0.5,1,2.5% | US Cortizone-10; GB Hc45; DE Fenistil Hydrocort
+betamethasone | D07AC01 | cream 0.025,0.1% | GB Betnovate; FR Betneval; GR Betnovate; US Luxiq
+clobetasol | D07AD01 | cream 0.05% | US Temovate, Clobex; GB Dermovate; GR Dermovate; FR Dermoval
+mometasone | D07AC13 | cream 0.1% | US Elocon; GB Elocon; GR Elocon; DE Ecural
+methylprednisolone aceponate | D07AC14 | cream 0.1% | DE Advantan; GR Advantan; GB Advantan
+fluticasone | D07AC17 | cream 0.05% | US Cutivate; GB Cutivate
+tacrolimus | D11AH01 | oint 0.03,0.1% | US Protopic; GB Protopic; GR Protopic
+pimecrolimus | D11AH02 | cream 1% | US Elidel; GB Elidel; GR Elidel
+dupilumab | D11AH05 | pen 200,300 mg | US Dupixent; GB Dupixent; GR Dupixent
+fusidic acid | D06AX01 | cream 2%; oint 2% | GB Fucidin; GR Fucidin; FR Fucidine
+mupirocin | D06AX09 | oint 2% | US Bactroban; GB Bactroban; GR Bactroban
+silver sulfadiazine | D06BA01 | cream 1% | US Silvadene; GB Flamazine; FR Flammazine
+aciclovir | D06BB03 | cream 5% | US Zovirax; GB Zovirax; GR Zovirax
+imiquimod | D06BB10 | cream 5% | US Aldara; GB Aldara
+podophyllotoxin | D06BB04 | cream 0.15%; sol 0.5% | GB Warticon, Condyline
+benzoyl peroxide | D10AE01 | gel 2.5,5,10% | US PanOxyl; GB Acnecide, PanOxyl; FR Cutacnyl
+adapalene | D10AD03 | gel 0.1,0.3% | US Differin; GB Differin; GR Differin
+tretinoin | D10AD01 | cream 0.025,0.05,0.1% | US Retin-A; GB Retin-A
+clindamycin | D10AF01 | gel 1% | US Cleocin T; GB Dalacin T, Zindaclin; GR Dalacin T
+azelaic acid | D10AX03 | cream 20%; gel 15% | US Finacea, Azelex; GB Skinoren, Finacea; DE Skinoren
+isotretinoin | D10BA01 | cap 10,20,40 mg | US Absorica, Claravis; GB Roaccutane; GR Roaccutane; FR Curacne
+minoxidil | D11AX01 | sol 2,5% | US Rogaine; GB Regaine; GR Regaine
+finasteride | D11AX10 | tab 1 mg | US Propecia; GB Propecia; GR Propecia
+ivermectin | D11AX22 | cream 1% | US Soolantra; GB Soolantra
+brimonidine | D11AX21 | gel 0.33% | US Mirvaso; GB Mirvaso
+calcipotriol | D05AX02 | oint 50 µg/g | US Dovonex; GB Dovonex; DE Daivonex; GR Daivonex
+coal tar | D05AA | shampoo 1-4% | GB Polytar; US Neutrogena T/Gel
+methoxsalen | D05BA02 | cap 10 mg | US Oxsoralen-Ultra; DE Meladinine
+acitretin | D05BB02 | cap 10,25 mg | US Soriatane; GB Neotigason
+lidocaine | D04AB01 | oint 5% | US Xylocaine; GB Xylocaine
+# ---------------- G01-G04
+metronidazole | G01AF01 | gel 0.75%; pess 500 mg | US MetroGel-Vaginal; GB Zidoval; GR Flagyl
+estradiol | G03CA03 | tab 1,2 mg; patch 25,37.5,50,75,100 µg/24h; gel 0.06%; vag 10 µg | US Estrace, Climara, Vagifem; GB Elleste Solo, Evorel, Oestrogel, Vagifem; DE Estradot; GR Estradot
+conjugated estrogens | G03CA57 | tab 0.3,0.45,0.625,1.25 mg | US Premarin; GB Premarin
+progesterone | G03DA04 | cap 100,200 mg; vag gel 8% | US Prometrium, Crinone; GB Utrogestan, Crinone; FR Utrogestan; GR Utrogestan
+medroxyprogesterone | G03DA02 | tab 2.5,5,10 mg | US Provera; GB Provera; GR Provera
+norethisterone | G03DC02 | tab 5 mg | GB Primolut N; DE Primolut-Nor
+dydrogesterone | G03DB01 | tab 10 mg | GB Duphaston; NL Duphaston; GR Duphaston; IN Duphaston
+levonorgestrel | G03AD01 | tab 1.5 mg | US Plan B One-Step; GB Levonelle; FR Norlevo; GR Postinor
+ulipristal | G03AD02 | tab 30 mg | US ella; GB ellaOne; GR ellaOne
+desogestrel | G03AC09 | tab 75 µg | GB Cerazette; DE Cerazette; GR Cerazette
+etonogestrel | G03AC08 | implant 68 mg | US Nexplanon; GB Nexplanon
+drospirenone | G03AC10 | tab 4 mg | US Slynd; GB Slynd
+clomifene | G03GB02 | tab 50 mg | US Clomid; GB Clomid
+raloxifene | G03XC01 | tab 60 mg | US Evista; GB Evista; GR Evista
+testosterone | G03BA03 | gel 1,1.62,2%; inj 250 mg/mL; inj 1000 mg/4 mL | US AndroGel; GB Testogel, Tostran, Nebido; DE Nebido; GR Testogel
+tibolone | G03CX01 | tab 2.5 mg | GB Livial; GR Livial
+cabergoline | G02CB03 | tab 0.5 mg | US Dostinex; GB Dostinex; GR Dostinex
+bromocriptine | G02CB01 | tab 2.5 mg | US Parlodel; GB Parlodel
+tamsulosin | G04CA02 | cap 0.4 mg | US Flomax; GB Flomax; DE Alna, Omnic; GR Omnic; FR Josir
+alfuzosin | G04CA01 | mr 10 mg | US Uroxatral; GB Xatral; FR Xatral; GR Xatral
+silodosin | G04CA04 | cap 4,8 mg | US Rapaflo; GB Urorec; GR Urorec
+finasteride | G04CB01 | tab 5 mg | US Proscar; GB Proscar; GR Proscar
+dutasteride | G04CB02 | cap 0.5 mg | US Avodart; GB Avodart; GR Avodart
+solifenacin | G04BD08 | tab 5,10 mg | US Vesicare; GB Vesicare; GR Vesicare
+oxybutynin | G04BD04 | tab 2.5,5 mg; mr 5,10 mg; patch 3.9 mg/24h | US Ditropan, Oxytrol; GB Ditropan, Kentera
+tolterodine | G04BD07 | tab 1,2 mg; mr 2,4 mg | US Detrol; GB Detrusitol; GR Detrusitol
+mirabegron | G04BD12 | mr 25,50 mg | US Myrbetriq; GB Betmiga; GR Betmiga
+fesoterodine | G04BD11 | mr 4,8 mg | US Toviaz; GB Toviaz
+trospium | G04BD09 | tab 20 mg; mr 60 mg | GB Regurin; DE Spasmex
+sildenafil | G04BE03 | tab 20,25,50,100 mg | US Viagra, Revatio; GB Viagra, Revatio; GR Viagra
+tadalafil | G04BE08 | tab 2.5,5,10,20 mg | US Cialis, Adcirca; GB Cialis; GR Cialis
+vardenafil | G04BE09 | tab 5,10,20 mg | US Levitra; GB Levitra
+avanafil | G04BE10 | tab 50,100,200 mg | US Stendra; GB Spedra
+# ---------------- H systemic hormones
+prednisolone | H02AB06 | tab 1,5,25 mg; sol 15 mg/5 mL | US Orapred; FR Solupred; GB Pevanti
+prednisone | H02AB07 | tab 1,5,10,20,50 mg | US Rayos; DE Decortin; FR Cortancyl
+methylprednisolone | H02AB04 | tab 4,16,32 mg; inj 40,125,500,1000 mg | US Medrol, Solu-Medrol; GB Medrone, Solu-Medrone; DE Urbason; GR Medrol
+dexamethasone | H02AB02 | tab 0.5,2,4,8 mg; inj 4 mg/mL | US Decadron; DE Fortecortin; GB Neofordex
+hydrocortisone | H02AB09 | tab 10,20 mg; inj 100 mg | US Cortef, Solu-Cortef; GB Hydrocortone, Alkindi
+fludrocortisone | H02AA02 | tab 0.1 mg | US Florinef; GB Florinef
+budesonide | H02AB16 | mr 5 mg | DE Budenofalk
+levothyroxine sodium | H03AA01 | tab 25,50,75,88,100,112,125,137,150,175,200 µg | US Synthroid, Levoxyl, Tirosint; GB Eltroxin; DE L-Thyroxin, Euthyrox; FR Levothyrox; GR Euthyrox, Thyrohormone
+liothyronine sodium | H03AA02 | tab 5,20,25,50 µg | US Cytomel; GB Liothyronine
+carbimazole | H03BB01 | tab 5,20 mg | GB Neo-Mercazole; FR Neo-Mercazole
+thiamazole | H03BB02 | tab 5,10 mg | US Tapazole; DE Thyrozol; GR Unimazole
+propylthiouracil | H03BA02 | tab 50 mg | US PTU
+desmopressin | H01BA02 | tab 0.1,0.2 mg; sl 60,120 µg; nasal 10 µg/dose | US DDAVP; GB DDAVP, Desmotabs; DE Minirin; GR Minirin
+somatropin | H01AC01 | pen 5,10,12 mg | US Genotropin, Norditropin; GB Genotropin, Omnitrope
+octreotide | H01CB02 | inj 50,100,500 µg/mL; depot 10,20,30 mg | US Sandostatin; GB Sandostatin LAR
+glucagon | H04AA01 | inj 1 mg; nasal 3 mg | US GlucaGen, Baqsimi; GB GlucaGen
+teriparatide | H05AA02 | pen 20 µg/dose | US Forteo; GB Forsteo; GR Forsteo
+cinacalcet | H05BX01 | tab 30,60,90 mg | US Sensipar; GB Mimpara
+# ---------------- J01 antibacterials
+amoxicillin | J01CA04 | cap 250,500 mg; tab 875,1000 mg; sus 125,250 mg/5 mL | US Amoxil; GB Amoxil; FR Clamoxyl; GR Amoxil; DE Amoxypen; IN Mox
+amoxicillin and beta-lactamase inhibitor | J01CR02 | tab 375,625,1000 mg; sus 156,312,457 mg/5 mL | US Augmentin; GB Augmentin, Co-amoxiclav; GR Augmentin; DE Augmentan; FR Augmentin
+phenoxymethylpenicillin | J01CE02 | tab 250,500 mg; sus 125,250 mg/5 mL | US Penicillin VK; DE Isocillin; GR Penicillin V
+benzathine benzylpenicillin | J01CE08 | inj 1.2,2.4 MIU | US Bicillin L-A; FR Extencilline
+flucloxacillin | J01CF05 | cap 250,500 mg | GB Floxapen
+dicloxacillin | J01CF01 | cap 250,500 mg | US Dycill; DK Diclocil
+piperacillin and beta-lactamase inhibitor | J01CR05 | inj 2.25,4.5 g | US Zosyn; GB Tazocin; GR Tazocin
+ampicillin | J01CA01 | inj 500,1000 mg | US Principen
+cefalexin | J01DB01 | cap 250,500 mg; sus 125,250 mg/5 mL | US Keflex; GB Keflex; GR Ceporex
+cefuroxime | J01DC02 | tab 125,250,500 mg; inj 750,1500 mg | US Ceftin, Zinacef; GB Zinnat, Zinacef; GR Zinnat
+cefaclor | J01DC04 | cap 250,500 mg; mr 375,500 mg | US Ceclor; GB Distaclor; GR Ceclor
+cefprozil | J01DC10 | tab 250,500 mg | US Cefzil; GR Procef
+cefixime | J01DD08 | tab 200,400 mg; sus 100 mg/5 mL | US Suprax; FR Oroken; IN Taxim-O
+cefpodoxime | J01DD13 | tab 100,200 mg | US Vantin; FR Orelox; GR Orelox
+ceftriaxone | J01DD04 | inj 250,500,1000,2000 mg | US Rocephin; GB Rocephin; GR Rocephin; IN Monocef
+cefotaxime | J01DD01 | inj 500,1000,2000 mg | US Claforan; GB Claforan
+ceftazidime | J01DD02 | inj 1,2 g | US Fortaz, Tazicef; GB Fortum; GR Fortum
+cefepime | J01DE01 | inj 1,2 g | US Maxipime; GR Maxipime
+cefazolin | J01DB04 | inj 1,2 g | US Ancef; DE Kefzol
+meropenem | J01DH02 | inj 500,1000 mg | US Merrem; GB Meronem; GR Meronem
+ertapenem | J01DH03 | inj 1 g | US Invanz; GB Invanz
+azithromycin | J01FA10 | tab 250,500 mg; sus 200 mg/5 mL; inj 500 mg | US Zithromax; GB Zithromax; GR Zithromax; IT Zitromax; ES Zitromax
+clarithromycin | J01FA09 | tab 250,500 mg; mr 500 mg; sus 125,250 mg/5 mL | US Biaxin; GB Klaricid; GR Klaricid; DE Klacid; FR Zeclar
+erythromycin | J01FA01 | tab 250,500 mg | US Ery-Tab, Erythrocin; GB Erythrocin; GR Erythrocin
+roxithromycin | J01FA06 | tab 150,300 mg | FR Rulid; GR Rulid
+clindamycin | J01FF01 | cap 150,300 mg; inj 150 mg/mL | US Cleocin; GB Dalacin C; GR Dalacin C
+doxycycline | J01AA02 | cap 100 mg; mr 40 mg | US Vibramycin, Doryx, Oracea; GB Vibramycin, Efracea; GR Vibramycin
+minocycline | J01AA08 | cap 50,100 mg | US Minocin, Solodyn; GB Minocin
+tetracycline | J01AA07 | cap 250 mg | US Sumycin
+ciprofloxacin | J01MA02 | tab 250,500,750 mg; inj 2 mg/mL | US Cipro; GB Ciproxin; GR Ciproxin; DE Ciprobay; FR Ciflox; IN Ciplox
+levofloxacin | J01MA12 | tab 250,500,750 mg; inj 5 mg/mL | US Levaquin; GB Tavanic; GR Tavanic; FR Tavanic
+moxifloxacin | J01MA14 | tab 400 mg | US Avelox; GB Avelox; DE Avalox; FR Izilox; GR Avelox
+ofloxacin | J01MA01 | tab 200,400 mg | GB Tarivid; FR Oflocet
+nitrofurantoin | J01XE01 | cap 50,100 mg; mr 100 mg | US Macrobid, Macrodantin; GB Macrobid, Furadantin; GR Furolin
+fosfomycin | J01XX01 | sach 3 g | US Monurol; GB Monuril; GR Monuril; FR Monuril
+trimethoprim | J01EA01 | tab 100,200 mg | GB Trimethoprim; US Primsol
+methenamine | J01XX05 | tab 1 g | US Hiprex; GB Hiprex
+vancomycin | J01XA01 | inj 500,1000 mg | US Vancocin; GB Vancocin
+teicoplanin | J01XA02 | inj 200,400 mg | GB Targocid; GR Targocid
+linezolid | J01XX08 | tab 600 mg; inj 2 mg/mL | US Zyvox; GB Zyvox; GR Zyvoxid
+daptomycin | J01XX09 | inj 350,500 mg | US Cubicin; GB Cubicin
+gentamicin | J01GB03 | inj 40 mg/mL | US Garamycin; GB Cidomycin
+amikacin | J01GB06 | inj 250 mg/mL | US Amikin; GR Amikin
+tobramycin | J01GB01 | inj 40 mg/mL; neb 300 mg/5 mL | US TOBI; GB Tobi, Bramitob
+colistin | J01XB01 | inj 1,2 MIU | GB Colomycin, Promixin
+# ---------------- J02 / J04 / J05
+fluconazole | J02AC01 | cap 50,150,200 mg; sus 50 mg/5 mL; inj 2 mg/mL | US Diflucan; GB Diflucan; GR Fungustatin; FR Triflucan
+itraconazole | J02AC02 | cap 100 mg; sol 10 mg/mL | US Sporanox; GB Sporanox; GR Sporanox
+voriconazole | J02AC03 | tab 50,200 mg; inj 200 mg | US Vfend; GB Vfend
+posaconazole | J02AC04 | tab 100 mg | US Noxafil; GB Noxafil
+terbinafine | D01BA02 | tab 250 mg | US Lamisil; GB Lamisil; GR Lamisil
+rifampicin | J04AB02 | cap 150,300 mg | US Rifadin; GB Rifadin; FR Rifadine
+isoniazid | J04AC01 | tab 100,300 mg | US Isoniazid
+pyrazinamide | J04AK01 | tab 500 mg | US Pyrazinamide
+ethambutol | J04AK02 | tab 100,400 mg | US Myambutol
+bedaquiline | J04AK05 | tab 100 mg | US Sirturo
+aciclovir | J05AB01 | tab 200,400,800 mg; inj 250 mg | US Zovirax; GB Zovirax; GR Zovirax
+valaciclovir | J05AB11 | tab 500,1000 mg | US Valtrex; GB Valtrex; FR Zelitrex; GR Valtrex
+famciclovir | J05AB09 | tab 125,250,500 mg | US Famvir; GB Famvir
+valganciclovir | J05AB14 | tab 450 mg | US Valcyte; GB Valcyte
+oseltamivir | J05AH02 | cap 30,45,75 mg | US Tamiflu; GB Tamiflu; GR Tamiflu
+zanamivir | J05AH01 | inh 5 mg | US Relenza; GB Relenza
+baloxavir marboxil | J05AX25 | tab 20,40,80 mg | US Xofluza; JP Xofluza
+remdesivir | J05AB16 | inj 100 mg | US Veklury; GB Veklury
+dolutegravir | J05AJ03 | tab 50 mg | US Tivicay; GB Tivicay
+raltegravir | J05AJ01 | tab 400,600 mg | US Isentress; GB Isentress
+darunavir | J05AE10 | tab 400,600,800 mg | US Prezista; GB Prezista
+rilpivirine | J05AG05 | tab 25 mg | US Edurant; GB Edurant
+tenofovir disoproxil | J05AF07 | tab 245,300 mg | US Viread; GB Viread
+tenofovir alafenamide | J05AF13 | tab 25 mg | US Vemlidy; GB Vemlidy
+entecavir | J05AF10 | tab 0.5,1 mg | US Baraclude; GB Baraclude
+sofosbuvir | J05AP08 | tab 400 mg | US Sovaldi; GB Sovaldi
