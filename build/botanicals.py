@@ -461,3 +461,32 @@ bot("sea_algae_alginate", "Laminaria / Ascophyllum spp. (brown seaweed)", "Seawe
 bot("pectin_fibre", "Citrus / Malus (apple) pectin", "Pectin", "fruit",
     "pectin powder", "per product (identical compound)", "—", "oral", "pectin (identical compound)", "C",
     "ATC A07BC01", [], [])
+
+# ---------------------------------------------------------------- DOIs verified against PubMed (2026-12-02)
+VERIFIED_DOIS = {
+    "willow_bark": ["10.1016/s0002-9343(00)00442-3", "10.1007/s002280100325"],
+    "peppermint_oil_topical": ["10.1007/s001150050040"],
+    "ginger": ["10.1002/ptr.4996"],
+    "guarana": ["10.1002/14651858.CD009281.pub3"],
+    "st_johns_wort": ["10.1002/14651858.CD000448.pub3"],
+    "lavender_oil": ["10.1080/15622975.2017.1331046"],
+    "cranberry": ["10.1002/14651858.CD001321.pub6"],
+    "horse_chestnut": ["10.1002/14651858.CD003230.pub3"],
+    "butterbur": ["10.1136/bmj.324.7330.144", "10.1212/01.wnl.0000147290.68260.11"],
+    "chasteberry": ["10.1136/bmj.322.7279.134"],
+    "saw_palmetto": ["10.1002/14651858.CD001423.pub4"],
+    "pelargonium": ["10.1002/14651858.CD006323.pub2"],
+    "garlic": ["10.3945/jn.114.202192"],
+    "turmeric": ["10.2147/CIA.S58535"],
+    "honey_oral": ["10.1002/14651858.CD007094.pub5"],
+    "chamomile": ["10.1016/j.phymed.2016.10.012"],
+    "berberine": ["10.1155/2012/591654"],
+    "peppermint_oil_oral": ["10.1186/s12906-018-2409-0"],
+    "tea_tree": ["10.5694/j.1326-5377.1990.tb126150.x"],
+}
+B["horse_chestnut"]["source"] = B["horse_chestnut"]["source"].replace("Pittler 2012", "Pittler 2006")
+B["garlic"]["source"] = B["garlic"]["source"].replace("Ried 2016 meta-analysis (BP)", "Ried 2016 J Nutr (BP review)")
+for _k, _v in VERIFIED_DOIS.items():
+    B[_k]["verified_dois"] = _v
+for _b in B.values():
+    _b.setdefault("verified_dois", [])

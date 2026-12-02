@@ -89,7 +89,7 @@ def expand(components, extra_note=None):
             raise KeyError(f"unknown botanical {c['botanical']}")
         out.append({"botanical": b["id"], "latin": b["latin"], "name": b["common"], "use": c["use"],
                     "preparation": b["preparation"], "dose": c.get("dose") or b["dose"], "max_per_day": b["max_per_day"],
-                    "route": b["route"], "evidence_grade": b["evidence_grade"]})
+                    "route": b["route"], "evidence_grade": b["evidence_grade"], "dois": b["verified_dois"]})
     return out
 
 
@@ -176,7 +176,7 @@ def natural_formula(mapping, ingredients, form_code):
         parts.append({"replaces": b["use"], "type": "functional (own evidence-based dose; not scaled to drug strength)",
                       "botanical": b["botanical"], "source": f"{b['name']} ({b['latin']}) - {b['preparation']}",
                       "amount": b["dose"], "max_per_day": b["max_per_day"], "route": b["route"],
-                      "evidence_grade": b["evidence_grade"]})
+                      "evidence_grade": b["evidence_grade"], "dois": b.get("dois", [])})
     if not parts:
         return None
     f = {"components": parts[:5]}

@@ -22,7 +22,11 @@
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk",
    "NSAIDs, methotrexate"
   ],
-  "notes": "Salicin is a prodrug of salicylic acid; onset slower than synthetic analgesics."
+  "notes": "Salicin is a prodrug of salicylic acid; onset slower than synthetic analgesics.",
+  "verified_dois": [
+   "10.1016/s0002-9343(00)00442-3",
+   "10.1007/s002280100325"
+  ]
  },
  "meadowsweet": {
   "id": "meadowsweet",
@@ -43,7 +47,8 @@
   "interactions": [
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "devils_claw": {
   "id": "devils_claw",
@@ -67,7 +72,8 @@
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk",
    "antiarrhythmics (theoretical)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "boswellia": {
   "id": "boswellia",
@@ -87,7 +93,8 @@
   "interactions": [
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (theoretical)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "turmeric": {
   "id": "turmeric",
@@ -110,7 +117,10 @@
    "antidiabetics (additive)",
    "rare hepatotoxicity with piperine-enhanced products"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.2147/CIA.S58535"
+  ]
  },
  "ginger": {
   "id": "ginger",
@@ -130,7 +140,10 @@
   "interactions": [
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (high doses)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.1002/ptr.4996"
+  ]
  },
  "peppermint_oil_topical": {
   "id": "peppermint_oil_topical",
@@ -149,7 +162,10 @@
    "broken skin, eyes"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.1007/s001150050040"
+  ]
  },
  "peppermint_oil_oral": {
   "id": "peppermint_oil_oral",
@@ -172,7 +188,10 @@
   "interactions": [
    "antacids/PPIs (dissolve enteric coating early)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.1186/s12906-018-2409-0"
+  ]
  },
  "capsaicin_topical": {
   "id": "capsaicin_topical",
@@ -191,7 +210,8 @@
    "eyes and mucosa"
   ],
   "interactions": [],
-  "notes": "Burning on first use is expected."
+  "notes": "Burning on first use is expected.",
+  "verified_dois": []
  },
  "arnica_topical": {
   "id": "arnica_topical",
@@ -211,7 +231,8 @@
    "oral use (toxic)"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "comfrey_topical": {
   "id": "comfrey_topical",
@@ -231,7 +252,8 @@
    "pregnancy and breast-feeding (insufficient safety data)"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "feverfew": {
   "id": "feverfew",
@@ -253,7 +275,8 @@
   "interactions": [
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "butterbur": {
   "id": "butterbur",
@@ -276,7 +299,11 @@
   "interactions": [
    "hepatotoxic drugs"
   ],
-  "notes": "Root product withdrawn in several EU countries over liver safety."
+  "notes": "Root product withdrawn in several EU countries over liver safety.",
+  "verified_dois": [
+   "10.1136/bmj.324.7330.144",
+   "10.1212/01.wnl.0000147290.68260.11"
+  ]
  },
  "hawthorn": {
   "id": "hawthorn",
@@ -298,7 +325,8 @@
    "digoxin (additive)",
    "nitrates, beta-blockers, PDE-5 inhibitors (additive hypotension)"
   ],
-  "notes": "Adjunct only; never replaces prescribed heart-failure therapy."
+  "notes": "Adjunct only; never replaces prescribed heart-failure therapy.",
+  "verified_dois": []
  },
  "garlic": {
   "id": "garlic",
@@ -311,7 +339,7 @@
   "route": "oral",
   "uses": "mild hypertension (systolic −8 to −10 mmHg in meta-analyses), mild hyperlipidaemia",
   "evidence_grade": "A",
-  "source": "Ried 2016 meta-analysis (BP); EMA/HMPC monograph Allii sativi bulbus (TU)",
+  "source": "Ried 2016 J Nutr (BP review); EMA/HMPC monograph Allii sativi bulbus (TU)",
   "contraindications": [
    "stop 7 days before surgery"
   ],
@@ -319,7 +347,10 @@
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk",
    "saquinavir and other HIV protease inhibitors (lower levels)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.3945/jn.114.202192"
+  ]
  },
  "hibiscus": {
   "id": "hibiscus",
@@ -340,7 +371,8 @@
    "hydrochlorothiazide, losartan (additive)",
    "may alter paracetamol/diclofenac kinetics"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "olive_leaf": {
   "id": "olive_leaf",
@@ -360,7 +392,8 @@
   "interactions": [
    "antihypertensives, antidiabetics (additive)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "red_yeast_rice": {
   "id": "red_yeast_rice",
@@ -384,7 +417,8 @@
    "statins, fibrates",
    "strong CYP3A4 inhibitors (clarithromycin, itraconazole, grapefruit)"
   ],
-  "notes": "Monacolin K is chemically identical to lovastatin; must be citrinin-free."
+  "notes": "Monacolin K is chemically identical to lovastatin; must be citrinin-free.",
+  "verified_dois": []
  },
  "psyllium": {
   "id": "psyllium",
@@ -407,7 +441,8 @@
    "take other medicines 0.5–1 h before or 2 h after (reduced absorption)",
    "insulin (may need dose adjustment)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "plant_sterols": {
   "id": "plant_sterols",
@@ -429,7 +464,8 @@
   "interactions": [
    "may lower beta-carotene absorption"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "berberine": {
   "id": "berberine",
@@ -452,7 +488,10 @@
    "ciclosporin (raises levels)",
    "CYP2D6/3A4/2C9 substrates (inhibition)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.1155/2012/591654"
+  ]
  },
  "cinnamon": {
   "id": "cinnamon",
@@ -473,7 +512,8 @@
   "interactions": [
    "antidiabetics (additive)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "fenugreek": {
   "id": "fenugreek",
@@ -495,7 +535,8 @@
    "antidiabetics",
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "algal_omega3": {
   "id": "algal_omega3",
@@ -513,7 +554,8 @@
   "interactions": [
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (doses >3 g/day)"
   ],
-  "notes": "Same fatty acids as fish-oil drugs (vegan source)."
+  "notes": "Same fatty acids as fish-oil drugs (vegan source).",
+  "verified_dois": []
  },
  "bergamot": {
   "id": "bergamot",
@@ -533,7 +575,8 @@
   "interactions": [
    "statins (additive)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "red_vine_leaf": {
   "id": "red_vine_leaf",
@@ -554,7 +597,8 @@
   "interactions": [
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "horse_chestnut": {
   "id": "horse_chestnut",
@@ -567,7 +611,7 @@
   "route": "oral",
   "uses": "chronic venous insufficiency (comparable to compression stockings)",
   "evidence_grade": "A",
-  "source": "Cochrane Pittler 2012; EMA/HMPC monograph Hippocastani semen (WEU)",
+  "source": "Cochrane Pittler 2006; EMA/HMPC monograph Hippocastani semen (WEU)",
   "contraindications": [
    "under 18 years",
    "pregnancy and breast-feeding (insufficient safety data)",
@@ -576,7 +620,10 @@
   "interactions": [
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.1002/14651858.CD003230.pub3"
+  ]
  },
  "butchers_broom": {
   "id": "butchers_broom",
@@ -595,7 +642,8 @@
    "pregnancy and breast-feeding (insufficient safety data)"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "st_johns_wort": {
   "id": "st_johns_wort",
@@ -619,7 +667,10 @@
    "STRONG CYP3A4/P-gp INDUCER: oral contraceptives, ciclosporin, tacrolimus, warfarin, DOACs, HIV drugs, digoxin, many cancer drugs, statins - lowers their levels",
    "SSRIs/SNRIs/triptans/tramadol: serotonin syndrome"
   ],
-  "notes": "One of the most interaction-prone herbs: never combine with prescription medicines without a pharmacist check."
+  "notes": "One of the most interaction-prone herbs: never combine with prescription medicines without a pharmacist check.",
+  "verified_dois": [
+   "10.1002/14651858.CD000448.pub3"
+  ]
  },
  "saffron": {
   "id": "saffron",
@@ -640,7 +691,8 @@
   "interactions": [
    "antidepressants (additive serotonergic effect - monitor)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "lavender_oil": {
   "id": "lavender_oil",
@@ -661,7 +713,10 @@
   "interactions": [
    "sedatives (minor)"
   ],
-  "notes": "Mild burping of lavender taste."
+  "notes": "Mild burping of lavender taste.",
+  "verified_dois": [
+   "10.1080/15622975.2017.1331046"
+  ]
  },
  "valerian": {
   "id": "valerian",
@@ -682,7 +737,8 @@
   "interactions": [
    "alcohol, benzodiazepines, other sedatives (additive)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "valerian_hops": {
   "id": "valerian_hops",
@@ -703,7 +759,8 @@
   "interactions": [
    "sedatives, alcohol"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "passionflower": {
   "id": "passionflower",
@@ -724,7 +781,8 @@
   "interactions": [
    "sedatives, alcohol"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "lemon_balm": {
   "id": "lemon_balm",
@@ -745,7 +803,8 @@
    "sedatives",
    "thyroid hormones (theoretical)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "chamomile": {
   "id": "chamomile",
@@ -765,7 +824,10 @@
   "interactions": [
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (case reports with warfarin)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.1016/j.phymed.2016.10.012"
+  ]
  },
  "rhodiola": {
   "id": "rhodiola",
@@ -784,7 +846,8 @@
    "pregnancy and breast-feeding (insufficient safety data)"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "ashwagandha": {
   "id": "ashwagandha",
@@ -809,7 +872,8 @@
    "immunosuppressants",
    "sedatives"
   ],
-  "notes": "Restricted/banned in Denmark (2023)."
+  "notes": "Restricted/banned in Denmark (2023).",
+  "verified_dois": []
  },
  "ginkgo": {
   "id": "ginkgo",
@@ -833,7 +897,8 @@
    "efavirenz (lower levels)",
    "antiepileptics (seizure reports)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "mucuna": {
   "id": "mucuna",
@@ -856,7 +921,8 @@
    "levodopa/carbidopa (additive)",
    "antipsychotics"
   ],
-  "notes": "Contains no decarboxylase inhibitor; potency varies by batch."
+  "notes": "Contains no decarboxylase inhibitor; potency varies by batch.",
+  "verified_dois": []
  },
  "pelargonium": {
   "id": "pelargonium",
@@ -878,7 +944,10 @@
   "interactions": [
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (theoretical, coumarins)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.1002/14651858.CD006323.pub2"
+  ]
  },
  "ivy_leaf": {
   "id": "ivy_leaf",
@@ -896,7 +965,8 @@
    "children under 2 years"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "thyme": {
   "id": "thyme",
@@ -914,7 +984,8 @@
    "Lamiaceae allergy"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "marshmallow": {
   "id": "marshmallow",
@@ -934,7 +1005,8 @@
   "interactions": [
    "take other medicines 30–60 min apart (mucilage)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "sideritis": {
   "id": "sideritis",
@@ -952,7 +1024,8 @@
    "children under 12"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "cineole": {
   "id": "cineole",
@@ -973,7 +1046,8 @@
   "interactions": [
    "CYP inducer (theoretical)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "echinacea": {
   "id": "echinacea",
@@ -995,7 +1069,8 @@
   "interactions": [
    "immunosuppressants"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "elderberry": {
   "id": "elderberry",
@@ -1015,7 +1090,8 @@
   "interactions": [
    "immunosuppressants (theoretical)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "andrographis": {
   "id": "andrographis",
@@ -1035,7 +1111,8 @@
   "interactions": [
    "antihypertensives, anticoagulants (theoretical)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "nettle_root": {
   "id": "nettle_root",
@@ -1053,7 +1130,8 @@
    "diagnose BPH first (exclude cancer)"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "pumpkin_seed": {
   "id": "pumpkin_seed",
@@ -1071,7 +1149,8 @@
    "diagnose BPH first"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "saw_palmetto": {
   "id": "saw_palmetto",
@@ -1092,7 +1171,10 @@
   "interactions": [
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (theoretical)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.1002/14651858.CD001423.pub4"
+  ]
  },
  "cranberry": {
   "id": "cranberry",
@@ -1112,7 +1194,10 @@
   "interactions": [
    "warfarin (case reports; monitor INR)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.1002/14651858.CD001321.pub6"
+  ]
  },
  "uva_ursi": {
   "id": "uva_ursi",
@@ -1135,7 +1220,8 @@
   "interactions": [
    "urine-acidifying agents"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "black_cohosh": {
   "id": "black_cohosh",
@@ -1157,7 +1243,8 @@
   "interactions": [
    "hepatotoxic drugs"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "chasteberry": {
   "id": "chasteberry",
@@ -1180,7 +1267,10 @@
    "dopamine agonists/antagonists",
    "oral contraceptives (theoretical)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.1136/bmj.322.7279.134"
+  ]
  },
  "artichoke": {
   "id": "artichoke",
@@ -1200,7 +1290,8 @@
    "children under 12"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "mastic": {
   "id": "mastic",
@@ -1219,7 +1310,8 @@
    "Anacardiaceae allergy"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "liquorice_dgl": {
   "id": "liquorice_dgl",
@@ -1239,7 +1331,8 @@
   "interactions": [
    "non-DGL liquorice: hypokalaemia with diuretics/corticosteroids/digoxin; raises BP"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "fennel_caraway": {
   "id": "fennel_caraway",
@@ -1258,7 +1351,8 @@
    "pregnancy and breast-feeding (insufficient safety data)"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "senna": {
   "id": "senna",
@@ -1280,7 +1374,8 @@
   "interactions": [
    "diuretics, corticosteroids, digoxin, antiarrhythmics (hypokalaemia with long use)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "linseed": {
   "id": "linseed",
@@ -1301,7 +1396,8 @@
   "interactions": [
    "separate from other medicines by 0.5–1 h"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "charcoal": {
   "id": "charcoal",
@@ -1321,7 +1417,8 @@
   "interactions": [
    "binds ALL oral medicines - separate by 2–3 h"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "bilberry_dried": {
   "id": "bilberry_dried",
@@ -1339,7 +1436,8 @@
    "diarrhoea >3 days, blood or fever: see doctor"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "tea_tree": {
   "id": "tea_tree",
@@ -1359,7 +1457,10 @@
    "children under 12"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.5694/j.1326-5377.1990.tb126150.x"
+  ]
  },
  "calendula": {
   "id": "calendula",
@@ -1377,7 +1478,8 @@
    "Asteraceae allergy"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "witch_hazel": {
   "id": "witch_hazel",
@@ -1393,7 +1495,8 @@
   "source": "EMA/HMPC monograph Hamamelidis folium et cortex (TU)",
   "contraindications": [],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "aloe_gel": {
   "id": "aloe_gel",
@@ -1411,7 +1514,8 @@
    "oral aloe latex (EU-restricted hydroxyanthracenes)"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "colloidal_oat": {
   "id": "colloidal_oat",
@@ -1429,7 +1533,8 @@
    "oat allergy"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "mahonia": {
   "id": "mahonia",
@@ -1445,7 +1550,8 @@
   "source": "Bernstein 2006 (RCT)",
   "contraindications": [],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "medical_honey": {
   "id": "medical_honey",
@@ -1463,7 +1569,8 @@
    "bee product allergy"
   ],
   "interactions": [],
-  "notes": "Bee-derived (from plant nectar)."
+  "notes": "Bee-derived (from plant nectar).",
+  "verified_dois": []
  },
  "clove_oil": {
   "id": "clove_oil",
@@ -1484,7 +1591,8 @@
   "interactions": [
    "anticoagulants/antiplatelets (warfarin, DOACs, clopidogrel, aspirin): additive bleeding risk (oral)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "acerola": {
   "id": "acerola",
@@ -1502,7 +1610,8 @@
    "kidney stones (high doses)"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "lichen_d3": {
   "id": "lichen_d3",
@@ -1523,7 +1632,8 @@
    "thiazides (hypercalcaemia)",
    "digoxin"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "guarana": {
   "id": "guarana",
@@ -1546,7 +1656,10 @@
    "fluvoxamine, ciprofloxacin (raise caffeine)",
    "stimulants"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": [
+   "10.1002/14651858.CD009281.pub3"
+  ]
  },
  "lithothamnion": {
   "id": "lithothamnion",
@@ -1567,7 +1680,8 @@
   "interactions": [
    "levothyroxine, quinolones, tetracyclines, bisphosphonates: separate by 2–4 h"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "natto_k2": {
   "id": "natto_k2",
@@ -1585,7 +1699,8 @@
   "interactions": [
    "WARFARIN/acenocoumarol: antagonises effect - avoid"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "milk_thistle": {
   "id": "milk_thistle",
@@ -1606,7 +1721,8 @@
   "interactions": [
    "CYP2C9 substrates (minor)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "rosemary_oil": {
   "id": "rosemary_oil",
@@ -1625,7 +1741,8 @@
    "pregnancy and breast-feeding (insufficient safety data)"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "melissa_cream": {
   "id": "melissa_cream",
@@ -1641,7 +1758,8 @@
   "source": "Koytchev 1999 Phytomedicine (RCT)",
   "contraindications": [],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "centella": {
   "id": "centella",
@@ -1659,7 +1777,8 @@
    "broken skin infection"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "birch_bark": {
   "id": "birch_bark",
@@ -1675,7 +1794,8 @@
   "source": "EMA authorisation (Filsuvez/Episalvan); ATC D03AX13",
   "contraindications": [],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "pygeum": {
   "id": "pygeum",
@@ -1693,7 +1813,8 @@
    "diagnose BPH first"
   ],
   "interactions": [],
-  "notes": "Endangered species (CITES Appendix II) - source sustainably."
+  "notes": "Endangered species (CITES Appendix II) - source sustainably.",
+  "verified_dois": []
  },
  "asu": {
   "id": "asu",
@@ -1713,7 +1834,8 @@
   "interactions": [
    "warfarin (case reports)"
   ],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "sage": {
   "id": "sage",
@@ -1733,7 +1855,8 @@
    "under 18 years"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "honey_oral": {
   "id": "honey_oral",
@@ -1751,7 +1874,10 @@
    "infants under 1 year (botulism)"
   ],
   "interactions": [],
-  "notes": "Bee-derived (from plant nectar)."
+  "notes": "Bee-derived (from plant nectar).",
+  "verified_dois": [
+   "10.1002/14651858.CD007094.pub5"
+  ]
  },
  "sea_algae_alginate": {
   "id": "sea_algae_alginate",
@@ -1769,7 +1895,8 @@
    "low-sodium diets (sodium alginate)"
   ],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  },
  "pectin_fibre": {
   "id": "pectin_fibre",
@@ -1785,6 +1912,7 @@
   "source": "ATC A07BC01",
   "contraindications": [],
   "interactions": [],
-  "notes": ""
+  "notes": "",
+  "verified_dois": []
  }
 }

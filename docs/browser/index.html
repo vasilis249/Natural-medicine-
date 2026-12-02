@@ -147,7 +147,7 @@ function sheet(id){
   if(r0.s===7)h+=`<div class="warn"><b>Do not replace this medicine with plants.</b> Stopping or substituting it can cause serious harm. Botanicals below, if any, are listed only as interactions to avoid.</div>`;
   if(r.f){
     h+=`<h3>Natural formula (adult dose)</h3><div class="scroll"><table class="stack"><thead><tr><th>Botanical</th><th>Amount per dose</th><th>Route</th><th>Evidence</th><th>Replaces</th></tr></thead><tbody>`+
-    r.f.map(c=>`<tr><td data-l="Botanical">${esc(c[0])}${c[5]?`<div class="sub">${esc(c[5])}</div>`:""}${c[6]?`<div class="sub">${esc(c[6])}</div>`:""}</td><td class="amt" data-l="Amount">${esc(c[1])}</td><td data-l="Route">${esc(c[2])}</td><td data-l="Evidence">${esc(c[3])}</td><td data-l="Replaces">${esc(c[4])}</td></tr>`).join("")+`</tbody></table></div>`;
+    r.f.map(c=>`<tr><td data-l="Botanical">${esc(c[0])}${c[5]?`<div class="sub">${esc(c[5])}</div>`:""}${c[6]?`<div class="sub">${esc(c[6])}</div>`:""}${(c[7]||[]).map(d=>`<div class="sub"><a href="https://doi.org/${esc(d)}">doi:${esc(d)}</a></div>`).join("")}</td><td class="amt" data-l="Amount">${esc(c[1])}</td><td data-l="Route">${esc(c[2])}</td><td data-l="Evidence">${esc(c[3])}</td><td data-l="Replaces">${esc(c[4])}</td></tr>`).join("")+`</tbody></table></div>`;
   }
   if(r.c)h+=`<div class="note">${esc(r.c)}</div>`;
   if(r.k)h+=`<div class="note">${esc(r.k)}</div>`;

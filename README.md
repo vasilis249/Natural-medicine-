@@ -1,41 +1,75 @@
 # Natural Medicine Database
 
-This project maps conventional medicines to evidence-based botanical formulas, **with doses**.
+This project maps conventional medicines to their botanical or natural counterparts, **with doses**. It also says
+honestly where **no** natural substitute exists and which herbs are dangerous alongside a medicine.
 
-## How it works
+**10,229 records**, international (built on the WHO ATC/DDD index):
 
-1. **Medicine:** brand, dosage form, and every active ingredient with its mg per unit.
-2. **Ingredient analysis:** formula, molar mass, CAS, ATC code, mechanism. Each ingredient is
-   stored once and reused by every medicine that contains it.
-3. **Natural mapping:** each ingredient gets a mapping type:
-   - `identical_compound`: the plant contains the same molecule. The dose is exact:
-     `extract mg = target mg ÷ standardisation fraction`.
-   - `precursor`: the plant contains a molecule the body turns into the drug, or a close
-     relative.
-   - `functional_analog`: a different molecule with a similar effect. The dose comes from the
-     herb's own trials or monographs, **never mg-for-mg**.
-   - `none`: an honest gap.
-4. **Natural formula:** the combined botanical product with amounts, standardisation, maximum
-   daily totals, safety notes and references.
+| Record type | Count | What it is |
+|---|---|---|
+| WHO substance | 5,678 | Every substance in the WHO ATC index, with the WHO defined daily dose where one exists |
+| Product | 1,712 | A real marketed strength and form, e.g. *paracetamol 500 mg tablet* |
+| Combination | 345 | Fixed-dose combinations, e.g. *Panadol Extra = paracetamol 500 mg + caffeine 65 mg* |
+| Brand product | 2,494 | International brand × market, e.g. *Depon (GR)*, *Doliprane (FR)*, *Tylenol (US)* |
 
-## Layout
+See [docs/coverage.md](docs/coverage.md) for the full statistics.
 
+## Browse it
+
+- **Search page:** [`docs/browser/index.html`](docs/browser/index.html). Serve the folder (`python3 -m http.server`
+  inside `docs/browser`) and search by medicine, brand, ATC code or plant.
+- **Catalogue (markdown):** [`docs/catalogue/`](docs/catalogue), one file per ATC anatomical group (A, B, C, …).
+- **Raw data:** [`data/medicines.jsonl`](data/medicines.jsonl) (full detail) and [`data/medicines.csv`](data/medicines.csv) (flat).
+- **Botanical library:** [`data/botanicals.json`](data/botanicals.json), 88 monographs with doses, evidence grades,
+  contraindications, interactions and PubMed-verified DOIs.
+
+## The eight statuses
+
+| Status | Meaning | Example |
+|---|---|---|
+| `identical` | A natural source contains the **same molecule**, so the dose can be matched exactly | caffeine 100 mg → guarana extract 22% **455 mg** |
+| `is_botanical` | The medicine **is** a herbal preparation | senna, St John's wort, ginkgo EGb 761 |
+| `functional` | A different botanical with clinical evidence for the same self-care condition | paracetamol (headache) → peppermint oil 10% topical |
+| `supervised_alternative` | A botanical option for **mild** cases, only with a doctor; never stop the drug yourself | statin (low-risk) → red yeast rice / plant sterols |
+| `adjunct_only` | Botanicals may help **alongside** the medicine, never instead | SGLT2 inhibitors, ginkgo with donepezil |
+| `no_equivalent` | No reliable botanical; the condition needs the medicine | erectile dysfunction drugs, glaucoma eye drops |
+| `do_not_substitute` | **Critical**: replacing it can cause serious harm or death; lists herbs to avoid | insulin, warfarin, antiepileptics, antibiotics |
+| `not_applicable` | Diagnostics, vaccines, IV fluids, contrast media, radiopharmaceuticals | |
+
+## How doses are calculated
+
+- **Identical compound:** `botanical mass = drug dose ÷ marker fraction`. For example, 65 mg caffeine ÷ 0.22 =
+  295 mg guarana extract, and 1250 mg calcium carbonate ÷ 0.78 = 1603 mg algal calcium. When the mass is too large
+  for one dose, the record is flagged.
+- **Functional analog:** the botanical's **own** evidence-based dose from EMA/HMPC monographs or clinical trials.
+  It is **never** converted mg-for-mg from the drug, because the molecules and mechanisms differ.
+
+Full method, sources and limitations: [docs/methodology.md](docs/methodology.md).
+The original pilot is in [docs/pilot-panadol-extra.md](docs/pilot-panadol-extra.md).
+
+## Rebuild
+
+```bash
+pip install rdkit                         # only needed to regenerate chemistry
+python3 build/chemistry.py drugbank.tsv   # optional: formula / molar mass from DrugBank open data
+python3 build/build.py                    # builds data/medicines.* and docs/
+python3 build/validate.py                 # safety checks (critical classes never get a natural formula)
+python3 build/export_web.py               # compact JSON for the search page
 ```
-data/ingredients/   one JSON per active ingredient (reused across medicines)
-data/medicines/     one JSON per medicine + its natural formula
-docs/               human-readable reports
-```
 
-## Scaling to 10,000 medicines
+To add or correct data, edit `data/curated/*.txt` (products, strengths, brands, combinations),
+`build/botanicals.py` (monographs), `build/class_rules.py` (class → mapping rules) or `build/identical.py`
+(natural sources of identical molecules), then rebuild.
 
-10,000 products share only about 1,500 to 2,000 distinct active ingredients. So the work is
-done **per ingredient**, and each medicine is assembled from its ingredients. Planned sources:
-EMA/EOF product registers and WHO ATC/DDD for medicines; EMA/HMPC and ESCOP monographs,
-PubMed, COCONUT/LOTUS natural-product databases for botanicals.
+## Sources and licences
 
-## Pilot
+- WHO ATC/DDD index (WHO Collaborating Centre for Drug Statistics Methodology), via the
+  [fabkury/atcd](https://github.com/fabkury/atcd) scrape. WHO permits non-commercial use; check WHO terms before commercial use.
+- Chemistry is computed with RDKit from InChI in DrugBank open data (CC BY-NC 4.0). Only derived values are stored.
+- Botanical doses come from EMA/HMPC community herbal monographs, ESCOP, Commission E and the cited clinical
+  trials. The key trials were checked against PubMed.
+- Brand names are well-known international examples. **Verify them against each national medicines registry**
+  (e.g. EOF for Greece, MHRA, FDA) before you publish them.
 
-- [NM-0001 Panadol Extra (paracetamol 500 mg + caffeine 65 mg)](docs/pilot-panadol-extra.md)
-
-> Research use only. This is not medical advice. Natural formulas are not bioequivalent to the
-> original medicines unless the mapping type is `identical_compound`.
+> **Research reference only. This is not medical advice.** Natural formulas are not bioequivalent to the original
+> medicines unless the status is `identical`. Never stop or change a prescribed medicine without your doctor.

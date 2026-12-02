@@ -18,7 +18,7 @@ for line in open(os.path.join(ROOT, "data/medicines.jsonl"), encoding="utf-8"):
     nf = r.get("natural_formula") or r.get("natural_formula_for_ddd")
     if nf:
         o["f"] = [[c["source"], c["amount"], c.get("route", "oral"), c.get("evidence_grade", "exact"), c["replaces"],
-                   c.get("calculation", ""), c.get("practicality", "")] for c in nf["components"]]
+                   c.get("calculation", ""), c.get("practicality", ""), c.get("dois", [])] for c in nf["components"]]
         if nf.get("condition"): o["c"] = nf["condition"]
         if nf.get("children"): o["k"] = nf["children"]
     if m.get("avoid_with_this_medicine"): o["v"] = m["avoid_with_this_medicine"]
