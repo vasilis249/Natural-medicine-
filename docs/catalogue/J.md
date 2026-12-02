@@ -155,20 +155,6 @@ Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2
 | benzathine benzylpenicillin 1.2 MIU injection | — |
 | benzathine benzylpenicillin 2.4 MIU injection | — |
 
-## Comb. of benzylpenicillin + procain-benzylpenicillin + benzathine benzylpenicillin `J01CE30`
-
-**CRITICAL - do not substitute; replacing it can cause serious harm**
-
-ANTIBACTERIALS: bacterial infections can progress to sepsis; no herb is a proven antibiotic substitute.
-
-Brands: Bicillin C-R, Bicillin A-P, Bicillin (WHO-DDD-list)
-
-Avoid: calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h
-
-| Product | Natural formula |
-|---|---|
-| Comb. of benzylpenicillin + procain-benzylpenicillin + benzathine benzylpenicillin | — |
-
 ## dicloxacillin `J01CF01`
 
 **CRITICAL - do not substitute; replacing it can cause serious harm**

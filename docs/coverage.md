@@ -1,13 +1,13 @@
 # Coverage
 
-Total records: **10,243**
+Total records: **10,229**
 
 | Record type | Count |
 |---|---|
 | who_substance | 5,678 |
-| brand_product | 2,501 |
+| brand_product | 2,494 |
 | product | 1,712 |
-| combination | 352 |
+| combination | 345 |
 
 ## Natural-mapping status (all records)
 
@@ -15,18 +15,18 @@ Total records: **10,243**
 |---|---|---|
 | `identical` | Natural source of the SAME molecule - exact dose possible | 100 |
 | `is_botanical` | The medicine IS a herbal preparation | 63 |
-| `functional` | Botanical alternative with evidence (self-care conditions) | 1,816 |
-| `supervised_alternative` | Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself | 1,357 |
-| `adjunct_only` | Botanicals may support alongside the medicine - never instead | 524 |
-| `no_equivalent` | No reliable botanical equivalent - use the medicine | 828 |
+| `functional` | Botanical alternative with evidence (self-care conditions) | 1,811 |
+| `supervised_alternative` | Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself | 1,355 |
+| `adjunct_only` | Botanicals may support alongside the medicine - never instead | 516 |
+| `no_equivalent` | No reliable botanical equivalent - use the medicine | 831 |
 | `not_applicable` | Not applicable (diagnostic, vaccine, IV fluid, contrast, radiopharmaceutical) | 567 |
-| `do_not_substitute` | CRITICAL - do not substitute; replacing it can cause serious harm | 4,988 |
+| `do_not_substitute` | CRITICAL - do not substitute; replacing it can cause serious harm | 4,986 |
 
 ## WHO ATC substances by anatomical group
 
 | Group | identical | is_botanical | functional | supervised_alternative | adjunct_only | no_equivalent | not_applicable | do_not_substitute |
 |---|---|---|---|---|---|---|---|---|
-| A Alimentary Tract And Metabolism | 17 | 12 | 237 | 91 | 73 | 90 | 0 | 186 |
+| A Alimentary Tract And Metabolism | 17 | 12 | 236 | 91 | 73 | 91 | 0 | 186 |
 | B Blood And Blood Forming Organs | 0 | 0 | 0 | 0 | 31 | 9 | 70 | 159 |
 | C Cardiovascular System | 9 | 2 | 33 | 297 | 65 | 1 | 0 | 250 |
 | D Dermatologicals | 3 | 2 | 330 | 0 | 37 | 0 | 0 | 23 |

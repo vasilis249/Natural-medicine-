@@ -457,9 +457,9 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 
 ## sodium picosulfate 10 mg + magnesium oxide 3.5 g + citric acid, (anhydrous) 10.97 g `A06AB58`
 
-**Botanical alternative with evidence (self-care conditions)**
+**No reliable botanical equivalent - use the medicine**
 
-Osmotic laxatives: fibre is the natural first-line alternative for chronic constipation. | Stimulant laxatives: senna is itself the botanical drug.
+Osmotic laxatives: fibre is the natural first-line alternative for chronic constipation. | Sodium picosulfate + magnesium citrate: bowel cleansing before colonoscopy/surgery - only the prescribed product gives an adequate preparation. | Stimulant laxatives: senna is itself the botanical drug.
 
 Brands: Citrafleet (WHO-DDD-list)
 
@@ -467,11 +467,11 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 
 | Product | Natural formula |
 |---|---|
-| sodium picosulfate 10 mg + magnesium oxide 3.5 g + citric acid, (anhydrous) 10.97 g | Senna (Senna alexandrina) - **15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Linseed (flaxseed) (Linum usitatissimum) - **10 g 2–3 times daily** |
+| sodium picosulfate 10 mg + magnesium oxide 3.5 g + citric acid, (anhydrous) 10.97 g | — |
 
 ## sodium picosulfate 5 mg + magnesium oxide 3.5 g `A06AB58`
 
-**Botanical alternative with evidence (self-care conditions)**
+**No reliable botanical equivalent - use the medicine**
 
 Osmotic laxatives: fibre is the natural first-line alternative for chronic constipation. | Stimulant laxatives: senna is itself the botanical drug.
 
@@ -481,7 +481,7 @@ Avoid: liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-
 
 | Product | Natural formula |
 |---|---|
-| sodium picosulfate 5 mg + magnesium oxide 3.5 g | Senna (Senna alexandrina) - **15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Linseed (flaxseed) (Linum usitatissimum) - **10 g 2–3 times daily** |
+| sodium picosulfate 5 mg + magnesium oxide 3.5 g | — |
 
 ## ispaghula (psylla seeds) `A06AC01`
 
@@ -756,18 +756,6 @@ Brands: Asacol (GB), Asacol (GR), Delzicol (US), Lialda (US), Mezavant (GB), Oct
 | mesalazine 500 mg tablet | — |
 | mesalazine 800 mg tablet | — |
 
-## lactic acid producing organisms, min. 1 mill bacteria + tablet `A07FA01`
-
-**No reliable botanical equivalent - use the medicine**
-
-Probiotic microorganisms: microbial, not botanical.
-
-Brands: Paraghurt (WHO-DDD-list)
-
-| Product | Natural formula |
-|---|---|
-| lactic acid producing organisms, min. 1 mill bacteria + tablet | — |
-
 ## racecadotril `A07XA04`
 
 **Botanicals may support alongside the medicine - never instead**
@@ -873,14 +861,10 @@ Avoid: green tea extract capsules (hepatotoxicity); Garcinia cambogia (hepatotox
 
 Digestive enzymes: pancreatic insufficiency needs pancreatin; botanicals only for mild dyspepsia.
 
-Brands: Combizym (WHO-DDD-list)
+Brands: Creon (GB), Creon (GR), Creon (US), Kreon (DE)
 
 | Product | Natural formula |
 |---|---|
-| multienzymes (lipase, protease etc.) | Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
-| multienzymes (lipase, protease etc.) | Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
-| multienzymes (lipase, protease etc.) | Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
-| multienzymes (lipase, protease etc.) | Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 | multienzymes (lipase, protease etc.) 10000 IU capsule | Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 | multienzymes (lipase, protease etc.) 25000 IU capsule | Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 | multienzymes (lipase, protease etc.) 40000 IU capsule | Artichoke leaf (Cynara cardunculus (scolymus)) - **320–640 mg 3 times daily**<br>Fennel / caraway (Foeniculum vulgare / Carum carvi) - **1.5–2.5 g as tea 3 times daily**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
@@ -1053,20 +1037,6 @@ Avoid: berberine, fenugreek, cinnamon (hypoglycaemia)
 | glimepiride 2 mg tablet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 | glimepiride 3 mg tablet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
 | glimepiride 4 mg tablet | Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>_Take ALONGSIDE the medicine, not instead. Check interactions with a pharmacist._ |
-
-## It has been considered most appropriate to assign fixed DDDs based on the average use of the different combinations without considering and comparing the strengths of the various components. One UD is the fixed DDD for products dosed as 1 tablet daily whereas two UD is the fixed DDD for products dosed as 2 tablets daily. `A10BD`
-
-**Botanical option for mild cases ONLY with a doctor - never stop the medicine yourself**
-
-Oral antidiabetics: berberine has evidence in early type 2 diabetes; only with doctor and glucose monitoring.
-
-Brands: It has been considered most appropriate to assign fixed DDDs based on the average use of the different combinations without considering and comparing the strengths of the various components. One UD is the fixed DDD for products dosed as 1 tablet daily whereas two UD is the fixed DDD for products dosed as 2 tablets daily. (WHO-DDD-list)
-
-Avoid: combining berberine with sulfonylureas/insulin (hypoglycaemia)
-
-| Product | Natural formula |
-|---|---|
-| It has been considered most appropriate to assign fixed DDDs based on the average use of the different combinations without considering and comparing the strengths of the various components. One UD is the fixed DDD for products dosed as 1 tablet daily whereas two UD is the fixed DDD for products dosed as 2 tablets daily. | Berberine (Berberis aristata / Coptis chinensis) - **500 mg 2–3 times daily with meals**<br>Psyllium (ispaghula) husk (Plantago ovata) - **3.5–5 g**<br>Ceylon cinnamon (Cinnamomum verum (Ceylon; low coumarin)) - **500 mg twice daily**<br>Fenugreek (Trigonella foenum-graecum) - **5 g twice daily with meals**<br>_Only for mild cases, decided together with a doctor. Never stop the prescribed medicine on your own._ |
 
 ## glibenclamide 5 mg + metformin 500 mg `A10BD02`
 

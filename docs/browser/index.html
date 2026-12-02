@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natural Medicine Formulary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a clinical reference that must be read correctly, calm and exact
+   IDEA a pharmacist's formulary crossed with a herbarium sheet: every medicine gets a sheet with its plant counterpart
+   PICTURE the live status band: all records as one ruled bar by substitution status, doubling as the filter
+   COLOUR white sheet, herbarium green band, signal red for critical, amber for supervised, teal for evidence-based
+   TYPE Literata display + Public Sans text
+   LAYOUT green title band with search; status band; list left, sticky sheet right; phone stacks search, band, sheet, list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1512);--ink:light-dark(#14201a,#e4ece7);--mut:light-dark(#5b6b62,#9bb0a4);--band:light-dark(#173f2b,#0b2418);--line:light-dark(#d9e2dc,#26362d);--card:light-dark(#f4f7f5,#152019);--hi:light-dark(#e8f2ec,#1b2c22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Literata,Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.top{background:var(--band);color:#eef6f0;padding:clamp(22px,3vw,40px) max(5vw,16px) 22px}
+.top h1{font-size:clamp(32px,4.4vw,48px)}
+.top p{margin:8px 0 18px;color:#b9d3c3;max-width:68ch}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;max-width:1240px}
+#q{flex:1 1 320px;font:inherit;font-size:18px;padding:12px 16px;border-radius:10px;border:2px solid #5f9277;background:#fff;color:#14201a;min-height:50px}
+#q:focus,select:focus,button:focus-visible{outline:3px solid #9fe0b8;outline-offset:2px}
+select{font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid #5f9277;background:#0f2e1f;color:#eef6f0;min-height:50px}
+.bandwrap{padding:16px max(5vw,16px) 6px;max-width:calc(1240px + 10vw)}
+#bar{display:flex;height:34px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+#bar button{border:0;padding:0;cursor:pointer;color:#fff;font:600 13px "Public Sans",sans-serif;white-space:nowrap;overflow:hidden;transition:filter .15s}
+#bar button.off{filter:grayscale(1) opacity(.35)}
+#leg{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0;padding:0;list-style:none;font-size:14px;color:var(--mut)}
+#leg li{display:flex;align-items:center;gap:6px;cursor:pointer}
+#leg i{width:12px;height:12px;border-radius:3px;display:inline-block}
+#leg b{color:var(--ink);font-variant-numeric:tabular-nums}
+main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;padding:10px max(5vw,16px) 48px;max-width:calc(1240px + 10vw)}
+#info{font-size:14px;color:var(--mut);margin:6px 0 10px}
+#list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+#list li{border-bottom:1px solid var(--line)}
+#list button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:12px;align-items:start;width:100%;padding:12px 8px;cursor:pointer;min-height:44px}
+#list button:hover,#list button.sel{background:var(--hi)}
+#list button:focus-visible{outline:2px solid #2f8f5b}
+.dot{width:10px;height:10px;border-radius:50%;margin-top:7px}
+.nm{font-weight:600;overflow-wrap:anywhere}
+.sub{font-size:13px;color:var(--mut)}
+.tag{font-size:12px;color:var(--mut);white-space:nowrap;margin-top:3px}
+#more{margin:14px 0;font:600 15px "Public Sans";padding:10px 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;min-height:44px}
+#sheet{position:sticky;top:12px;align-self:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.4vw,30px);max-height:calc(100svh - 24px);overflow:auto}
+#sheet h2{font-size:clamp(24px,2.6vw,34px);overflow-wrap:anywhere}
+.badge{display:inline-block;color:#fff;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;margin:12px 0 4px}
+.lbl{font-size:15px;margin:6px 0 14px}
+.meta{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;font-size:14px;margin:0 0 16px}
+.meta dt{color:var(--mut)}.meta dd{margin:0;overflow-wrap:anywhere}
+h3{font:700 15px "Public Sans";margin:20px 0 8px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--mut);border-bottom:2px solid var(--line);padding:6px 8px}
+td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
+td.amt{font-weight:700}
+.warn{border-left:4px solid #c62a21;background:light-dark(#fdeeee,#2a1514);padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;margin:12px 0}
+.note{border-left:4px solid #c08a12;background:light-dark(#fdf6e6,#2a2210);padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;margin:12px 0}
+ul.av{margin:0;padding-left:20px;font-size:14px}
+.small{font-size:13px;color:var(--mut);margin-top:22px}
+#back{display:none}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}#sheet{position:static;max-height:none;order:-1}#sheet:empty{display:none}#back{display:inline-block;margin-bottom:10px;font:600 15px "Public Sans";padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut);flex:none}#bar button{font-size:0}}
+@media(prefers-reduced-motion:reduce){#bar button{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+<h1>Natural Medicine Formulary</h1>
+<p id="lead">Loading the formulary…</p>
+<form class="ctl" id="f" role="search">
+<input id="q" type="search" placeholder="Medicine, brand, ATC code or plant, e.g. Panadol, metformin, ginger" autocomplete="off" aria-label="Search">
+<select id="ty" aria-label="Record type"><option value="">All records</option><option value="P">Products with strength</option><option value="C">Combinations</option><option value="B">Brands</option><option value="W">WHO substances</option></select>
+<select id="mk" aria-label="Market"><option value="">All markets</option></select>
+</form>
+</header>
+<section class="bandwrap" aria-label="Substitution status">
+<div id="bar" role="group" aria-label="Filter by status"></div>
+<ul id="leg"></ul>
+</section>
+<main>
+<section>
+<div id="info"></div>
+<ul id="list"></ul>
+<button id="more" type="button" hidden>Show more</button>
+</section>
+<article id="sheet" aria-live="polite"></article>
+</main>
+<script>
+{
+const ST=[["identical","Same molecule from a natural source","#13703f"],["is_botanical","The medicine is itself herbal","#4a8f2a"],["functional","Botanical alternative with evidence","#0f7c86"],["supervised_alternative","Mild cases only, with a doctor","#c08a12"],["adjunct_only","Alongside the medicine, never instead","#b59a3a"],["no_equivalent","No reliable botanical equivalent","#7d848d"],["not_applicable","Not applicable (diagnostic, vaccine, IV)","#a9afb7"],["do_not_substitute","Critical: do not substitute","#c62a21"]];
+const TY={P:"Product",C:"Combination",B:"Brand",W:"WHO substance"};
+const MK={US:"United States",GB:"United Kingdom",GR:"Greece",DE:"Germany",FR:"France",IT:"Italy",ES:"Spain",IN:"India",JP:"Japan",AU:"Australia",BR:"Brazil",MX:"Mexico",NL:"Netherlands",SE:"Sweden",CA:"Canada",CH:"Switzerland",NO:"Norway",IE:"Ireland",DK:"Denmark",BE:"Belgium",RU:"Russia","WHO-DDD-list":"WHO DDD list"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+let D=[],byId=new Map(),off=new Set(),hits=[],shown=0,cur=null;
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+function hay(r){return norm([r.n,r.b,r.a,r.g,r.i,(r.f||[]).map(c=>c[0]).join(" ")].join(" "))}
+function search(){
+  const q=norm($("q").value.trim()),ty=$("ty").value,mk=$("mk").value,toks=q.split(/\s+/).filter(Boolean);
+  const res=[];
+  for(const r of D){
+    if(ty&&r.t!==ty)continue;
+    if(mk&&r.m!==mk&&!(r.g||"").includes("("+mk+")"))continue;
+    let sc=0;
+    if(toks.length){
+      if(!toks.every(t=>r._h.includes(t)))continue;
+      const nm=norm(r.b||r.n);
+      sc=nm.startsWith(q)?0:nm.includes(q)?1:2;
+    }
+    res.push([sc,"PCBW".indexOf(r.t),r]);
+  }
+  res.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2].n.localeCompare(b[2].n));
+  const all=res.map(x=>x[2]);
+  drawBar(all);
+  hits=all.filter(r=>!off.has(r.s));shown=0;$("list").innerHTML="";more();
+  $("info").textContent=hits.length.toLocaleString()+" of "+D.length.toLocaleString()+" records"+(off.size?" (status filter on)":"");
+}
+function drawBar(rs){
+  const n=ST.map(()=>0);rs.forEach(r=>n[r.s]++);const tot=rs.length||1;
+  $("bar").innerHTML=ST.map((s,i)=>n[i]?`<button type="button" data-s="${i}" class="${off.has(i)?"off":""}" style="flex:${n[i]} 1 0;background:${s[2]}" title="${esc(s[1])}: ${n[i]}" aria-pressed="${!off.has(i)}">${n[i]/tot>.07?n[i].toLocaleString():""}</button>`:"").join("");
+  $("leg").innerHTML=ST.map((s,i)=>`<li data-s="${i}" style="${off.has(i)?"opacity:.45":""}"><i style="background:${s[2]}"></i>${esc(s[1])} <b>${n[i].toLocaleString()}</b></li>`).join("");
+}
+function more(){
+  const chunk=hits.slice(shown,shown+60);shown+=chunk.length;
+  $("list").insertAdjacentHTML("beforeend",chunk.map(r=>`<li><button type="button" data-i="${esc(r.i)}" class="${cur===r.i?"sel":""}"><span class="dot" style="background:${ST[r.s][2]}"></span><span><span class="nm">${esc(r.b?r.b:r.n)}</span><br><span class="sub">${esc(r.b?r.n.replace(r.b,"").replace(/^\s*\(|\)\s*$/g,"")+" · "+(MK[r.m]||r.m):(r.g||ST[r.s][1]).slice(0,90))}</span></span><span class="tag">${TY[r.t]}<br>${esc(r.a)}</span></button></li>`).join(""));
+  $("more").hidden=shown>=hits.length;
+}
+function sheet(id){
+  const r0=byId.get(id);if(!r0)return;cur=id;
+  const r=r0.t==="B"&&r0.p?byId.get(r0.p)||r0:r0,s=ST[r0.s];
+  document.querySelectorAll("#list button").forEach(b=>b.classList.toggle("sel",b.dataset.i===id));
+  let h=`<button id="back" type="button">Back to results</button><h2>${esc(r0.b||r.n)}</h2>`;
+  if(r0.b)h+=`<div class="sub">${esc(MK[r0.m]||r0.m)} brand · ${esc(r.n)}</div>`;
+  h+=`<span class="badge" style="background:${s[2]}">${esc(s[1])}</span>`;
+  h+=`<dl class="meta"><dt>Record</dt><dd>${esc(r0.i)} · ${TY[r0.t]}</dd><dt>ATC</dt><dd>${esc(r.a)}</dd>`;
+  if(r.x)h+=`<dt>Chemistry</dt><dd>${esc(r.x)}</dd>`;
+  if(r.d)h+=`<dt>WHO daily dose</dt><dd>${esc(r.d)}</dd>`;
+  if(r0.q)h+=`<dt>Strengths</dt><dd>${esc(r0.q)}</dd>`;
+  if(r.g)h+=`<dt>Brands</dt><dd>${esc(r.g)}</dd>`;
+  h+=`</dl>`;
+  if(r.h)h+=`<h3>Active ingredients</h3><ul class="av">${r.h.map(x=>`<li>${esc(x[0])} ${esc(x[1])} <span class="sub">· ${esc(ST[x[2]][1])}</span></li>`).join("")}</ul>`;
+  if(r0.s===7)h+=`<div class="warn"><b>Do not replace this medicine with plants.</b> Stopping or substituting it can cause serious harm. Botanicals below, if any, are listed only as interactions to avoid.</div>`;
+  if(r.f){
+    h+=`<h3>Natural formula (adult dose)</h3><div class="scroll"><table class="stack"><thead><tr><th>Botanical</th><th>Amount per dose</th><th>Route</th><th>Evidence</th><th>Replaces</th></tr></thead><tbody>`+
+    r.f.map(c=>`<tr><td data-l="Botanical">${esc(c[0])}${c[5]?`<div class="sub">${esc(c[5])}</div>`:""}${c[6]?`<div class="sub">${esc(c[6])}</div>`:""}</td><td class="amt" data-l="Amount">${esc(c[1])}</td><td data-l="Route">${esc(c[2])}</td><td data-l="Evidence">${esc(c[3])}</td><td data-l="Replaces">${esc(c[4])}</td></tr>`).join("")+`</tbody></table></div>`;
+  }
+  if(r.c)h+=`<div class="note">${esc(r.c)}</div>`;
+  if(r.k)h+=`<div class="note">${esc(r.k)}</div>`;
+  if(r.v)h+=`<h3>Herbs and supplements to avoid with this medicine</h3><ul class="av">${r.v.map(v=>`<li>${esc(v)}</li>`).join("")}</ul>`;
+  if(r.r)h+=`<h3>Why</h3><p style="font-size:14px;margin:0">${esc(r.r)}</p>`;
+  if(r.e)h+=`<p class="sub">${esc(r.e)}</p>`;
+  if(r.o)h+=`<h3>Natural origin of the molecule</h3><p style="font-size:14px;margin:0">${esc(r.o)}</p>`;
+  h+=`<p class="small">Evidence grades: A = systematic reviews, B = randomised trials, C = traditional use or mixed results, D = negative. Research reference, not medical advice: never change a prescribed medicine without your doctor.</p>`;
+  $("sheet").innerHTML=h;
+  if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);
+  if(matchMedia("(max-width:900px)").matches)$("sheet").scrollIntoView({block:"start"});
+}
+$("list").addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(b)sheet(b.dataset.i)});
+$("sheet").addEventListener("click",e=>{if(e.target.id==="back"){$("sheet").innerHTML="";cur=null;$("list").scrollIntoView({block:"start"})}});
+$("more").addEventListener("click",more);
+const tog=e=>{const el=e.target.closest("[data-s]");if(!el)return;const i=+el.dataset.s;off.has(i)?off.delete(i):off.add(i);search()};
+$("bar").addEventListener("click",tog);$("leg").addEventListener("click",tog);
+let tm;$("q").addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(search,140)});
+$("ty").addEventListener("change",search);$("mk").addEventListener("change",search);
+$("f").addEventListener("submit",e=>e.preventDefault());
+window.addEventListener("hashchange",()=>{const id=location.hash.slice(1);if(byId.has(id))sheet(id)});
+async function load(){
+  const res=await fetch("medicines.json");const rd=res.body.getReader();const parts=[];let got=0;
+  for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$("lead").textContent=`Loading the formulary… ${(got/1048576).toFixed(1)} MB`}
+  const txt=new TextDecoder().decode(await new Blob(parts).arrayBuffer());
+  D=JSON.parse(txt);D.forEach(r=>{r._h=hay(r);byId.set(r.i,r)});
+  const counts={};D.forEach(r=>{if(r.m)counts[r.m]=(counts[r.m]||0)+1});
+  $("mk").insertAdjacentHTML("beforeend",Object.keys(counts).sort((a,b)=>counts[b]-counts[a]).map(k=>`<option value="${esc(k)}">${esc(MK[k]||k)} (${counts[k]})</option>`).join(""));
+  $("lead").textContent=`${D.length.toLocaleString()} medicines, combinations, international brands and WHO substances, each mapped to its botanical counterpart with doses, or marked as one you must not substitute.`;
+  const h=location.hash.slice(1);
+  if(byId.has(h)){search();sheet(h)}else{$("q").value="Panadol";search();sheet("NM-C00001")}
+}
+load().catch(err=>{$("lead").textContent="Could not load the data file: "+err.message});
+}
+</script>
+</body>
+</html>

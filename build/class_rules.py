@@ -77,6 +77,8 @@ rule("A05B", FN, "Liver 'protectives': evidence for botanicals is limited.", [("
 rule("A05", ADJ, "Bile/liver therapy.", [("artichoke", "dyspepsia")])
 rule("A06AB", FN, "Stimulant laxatives: senna is itself the botanical drug.", [("senna", "occasional constipation"),
      ("psyllium", "first-line bulk alternative")], AV_K)
+rule("A06AB58", NOEQ, "Sodium picosulfate + magnesium citrate: bowel cleansing before colonoscopy/surgery - "
+     "only the prescribed product gives an adequate preparation.")
 rule("A06AC", FN, "Bulk-forming laxatives are botanical fibres.", [("psyllium", "constipation"), ("linseed", "constipation")])
 rule("A06AD", FN, "Osmotic laxatives: fibre is the natural first-line alternative for chronic constipation.",
      [("psyllium", "chronic constipation"), ("linseed", "chronic constipation")],

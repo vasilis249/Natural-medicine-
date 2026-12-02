@@ -286,7 +286,7 @@ WHO-A06AB52,who_substance,"bisacodyl, combinations",,,A06AB52,functional,Senna (
 WHO-A06AB53,who_substance,"dantron, combinations",,,A06AB53,functional,Senna (Senna alexandrina): 15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime; Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g,"liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)"
 WHO-A06AB56,who_substance,"senna glycosides, combinations",,,A06AB56,is_botanical,Senna (Senna alexandrina): 15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime; Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g,"liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)"
 WHO-A06AB57,who_substance,"cascara, combinations",,,A06AB57,is_botanical,Senna (Senna alexandrina): 15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime; Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g,"liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)"
-WHO-A06AB58,who_substance,"sodium picosulfate, combinations",,,A06AB58,functional,Senna (Senna alexandrina): 15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime; Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g,"liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)"
+WHO-A06AB58,who_substance,"sodium picosulfate, combinations",,,A06AB58,no_equivalent,,
 WHO-A06AC01,who_substance,ispaghula (psylla seeds),,,A06AC01,is_botanical,Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g; Linseed (flaxseed) (Linum usitatissimum): 10 g 2–3 times daily,
 WHO-A06AC02,who_substance,ethulose,,,A06AC02,functional,Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g; Linseed (flaxseed) (Linum usitatissimum): 10 g 2–3 times daily,
 WHO-A06AC03,who_substance,sterculia,,,A06AC03,is_botanical,Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g; Linseed (flaxseed) (Linum usitatissimum): 10 g 2–3 times daily,
@@ -9760,10 +9760,10 @@ NM-C00110,combination,alverine 60 mg + simethicone 0.3 g,,,A03AX58,functional,Pe
 NM-B02259,brand_product,Meteospasmyl (alverine 60 mg + simethicone 0.3 g),Meteospasmyl,WHO-DDD-list,A03AX58,functional,,
 NM-C00111,combination,palonosetron 0.5 mg + netupitant 300 mg,,,A04AA55,adjunct_only,Ginger (Zingiber officinale): 0.5–1 g dried powder per day in divided doses,
 NM-B02260,brand_product,Akynzeo (palonosetron 0.5 mg + netupitant 300 mg),Akynzeo,WHO-DDD-list,A04AA55,adjunct_only,,
-NM-C00112,combination,"sodium picosulfate 10 mg + magnesium oxide 3.5 g + citric acid, (anhydrous) 10.97 g",,,A06AB58,functional,Senna (Senna alexandrina): 15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime; Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g; Linseed (flaxseed) (Linum usitatissimum): 10 g 2–3 times daily,"liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)"
-NM-B02261,brand_product,"Citrafleet (sodium picosulfate 10 mg + magnesium oxide 3.5 g + citric acid, (anhydrous) 10.97 g)",Citrafleet,WHO-DDD-list,A06AB58,functional,,
-NM-C00113,combination,sodium picosulfate 5 mg + magnesium oxide 3.5 g,,,A06AB58,functional,Senna (Senna alexandrina): 15–30 mg hydroxyanthracene glycosides (sennosides) at bedtime; Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g; Linseed (flaxseed) (Linum usitatissimum): 10 g 2–3 times daily,"liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)"
-NM-B02262,brand_product,Pico-salax (sodium picosulfate 5 mg + magnesium oxide 3.5 g),Pico-salax,WHO-DDD-list,A06AB58,functional,,
+NM-C00112,combination,"sodium picosulfate 10 mg + magnesium oxide 3.5 g + citric acid, (anhydrous) 10.97 g",,,A06AB58,no_equivalent,,"liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)"
+NM-B02261,brand_product,"Citrafleet (sodium picosulfate 10 mg + magnesium oxide 3.5 g + citric acid, (anhydrous) 10.97 g)",Citrafleet,WHO-DDD-list,A06AB58,no_equivalent,,
+NM-C00113,combination,sodium picosulfate 5 mg + magnesium oxide 3.5 g,,,A06AB58,no_equivalent,,"liquorice root (hypokalaemia, raises blood pressure); senna/cascara long-term (hypokalaemia)"
+NM-B02262,brand_product,Pico-salax (sodium picosulfate 5 mg + magnesium oxide 3.5 g),Pico-salax,WHO-DDD-list,A06AB58,no_equivalent,,
 NM-C00114,combination,lactulose 0.35 g + liquid and soft paraffin 0.64 g,,,A06AD61,functional,Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g; Linseed (flaxseed) (Linum usitatissimum): 10 g 2–3 times daily,
 NM-B02263,brand_product,Milaxulose (lactulose 0.35 g + liquid and soft paraffin 0.64 g),Milaxulose,WHO-DDD-list,A06AD61,functional,,
 NM-C00115,combination,macrogol 13.125 g + sodium bicarbonate 178.5 mg,,,A06AD65,functional,Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g; Linseed (flaxseed) (Linum usitatissimum): 10 g 2–3 times daily,
@@ -9774,471 +9774,457 @@ NM-C00117,combination,macrogol 6.563 g + sodium bicarbonate 89.3 mg,,,A06AD65,fu
 NM-B02266,brand_product,Movicol Junior/Paediatric (macrogol 6.563 g + sodium bicarbonate 89.3 mg),Movicol Junior/Paediatric,WHO-DDD-list,A06AD65,functional,,
 NM-C00118,combination,loperamide 2 mg + simeticone 0.125 g,,,A07DA53,functional,"Dried bilberry fruit (Vaccinium myrtillus): per EMA monograph (verify); Medicinal charcoal (Activated charcoal (coconut shell / wood)): 1–2 g 3 times daily (diarrhoea); 50 g (poisoning, hospital); Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g",
 NM-B02267,brand_product,Imodium plus (loperamide 2 mg + simeticone 0.125 g),Imodium plus,WHO-DDD-list,A07DA53,functional,,
-NM-C00119,combination,"lactic acid producing organisms, min. 1 mill bacteria + tablet",,,A07FA01,no_equivalent,,
-NM-B02268,brand_product,"Paraghurt (lactic acid producing organisms, min. 1 mill bacteria + tablet)",Paraghurt,WHO-DDD-list,A07FA01,no_equivalent,,
-NM-C00120,combination,phentermine 3.75 mg + topiramate 23 mg,,,A08AA51,do_not_substitute,,green tea extract capsules (hepatotoxicity); Garcinia cambogia (hepatotoxicity); ephedra (banned); 'herbal slimming' products (often adulterated with sibutramine)
-NM-B02269,brand_product,Qsiva (phentermine 3.75 mg + topiramate 23 mg),Qsiva,WHO-DDD-list,A08AA51,do_not_substitute,,
-NM-C00121,combination,phentermine 7.5 mg + topiramate 46 mg,,,A08AA51,do_not_substitute,,green tea extract capsules (hepatotoxicity); Garcinia cambogia (hepatotoxicity); ephedra (banned); 'herbal slimming' products (often adulterated with sibutramine)
-NM-B02270,brand_product,Qsiva (phentermine 7.5 mg + topiramate 46 mg),Qsiva,WHO-DDD-list,A08AA51,do_not_substitute,,
-NM-C00122,combination,phentermine 11.25 mg + topiramate 69 mg,,,A08AA51,do_not_substitute,,green tea extract capsules (hepatotoxicity); Garcinia cambogia (hepatotoxicity); ephedra (banned); 'herbal slimming' products (often adulterated with sibutramine)
-NM-B02271,brand_product,Qsiva (phentermine 11.25 mg + topiramate 69 mg),Qsiva,WHO-DDD-list,A08AA51,do_not_substitute,,
-NM-C00123,combination,phentermine 15 mg + topiramate 92 mg,,,A08AA51,do_not_substitute,,green tea extract capsules (hepatotoxicity); Garcinia cambogia (hepatotoxicity); ephedra (banned); 'herbal slimming' products (often adulterated with sibutramine)
-NM-B02272,brand_product,Qsiva (phentermine 15 mg + topiramate 92 mg),Qsiva,WHO-DDD-list,A08AA51,do_not_substitute,,
-NM-C00124,combination,bupropion 90 mg + naltrexone 8 mg,,,A08AA62,do_not_substitute,,St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); kudzu self-treatment
-NM-B02273,brand_product,"Mysimba, Contrave (bupropion 90 mg + naltrexone 8 mg)","Mysimba, Contrave",WHO-DDD-list,A08AA62,do_not_substitute,,
-NM-C00125,combination,"multienzymes (lipase, protease etc.)",,,A09AA02,adjunct_only,Artichoke leaf (Cynara cardunculus (scolymus)): 320–640 mg 3 times daily; Fennel / caraway (Foeniculum vulgare / Carum carvi): 1.5–2.5 g as tea 3 times daily,
-NM-B02274,brand_product,"Combizym (multienzymes (lipase, protease etc.))",Combizym,WHO-DDD-list,A09AA02,adjunct_only,,
-NM-C00126,combination,"multienzymes (lipase, protease etc.)",,,A09AA02,adjunct_only,Artichoke leaf (Cynara cardunculus (scolymus)): 320–640 mg 3 times daily; Fennel / caraway (Foeniculum vulgare / Carum carvi): 1.5–2.5 g as tea 3 times daily,
-NM-B02275,brand_product,"Creon 10 000 (multienzymes (lipase, protease etc.))",Creon 10 000,WHO-DDD-list,A09AA02,adjunct_only,,
-NM-C00127,combination,"multienzymes (lipase, protease etc.)",,,A09AA02,adjunct_only,Artichoke leaf (Cynara cardunculus (scolymus)): 320–640 mg 3 times daily; Fennel / caraway (Foeniculum vulgare / Carum carvi): 1.5–2.5 g as tea 3 times daily,
-NM-B02276,brand_product,"Creon forte 25 000, 35 000, 40 000 (multienzymes (lipase, protease etc.))","Creon forte 25 000, 35 000, 40 000",WHO-DDD-list,A09AA02,adjunct_only,,
-NM-C00128,combination,"multienzymes (lipase, protease etc.)",,,A09AA02,adjunct_only,Artichoke leaf (Cynara cardunculus (scolymus)): 320–640 mg 3 times daily; Fennel / caraway (Foeniculum vulgare / Carum carvi): 1.5–2.5 g as tea 3 times daily,
-NM-B02277,brand_product,"Pancrease (multienzymes (lipase, protease etc.))",Pancrease,WHO-DDD-list,A09AA02,adjunct_only,,
-NM-C00129,combination,It has been considered most appropriate to assign fixed DDDs based on the average use of the different combinations without considering and comparing the strengths of the various components. One UD is the fixed DDD for products dosed as 1 tablet daily whereas two UD is the fixed DDD for products dosed as 2 tablets daily.,,,A10BD,supervised_alternative,Berberine (Berberis aristata / Coptis chinensis): 500 mg 2–3 times daily with meals; Psyllium (ispaghula) husk (Plantago ovata): 3.5–5 g; Ceylon cinnamon (Cinnamomum verum (Ceylon; low coumarin)): 500 mg twice daily; Fenugreek (Trigonella foenum-graecum): 5 g twice daily with meals,combining berberine with sulfonylureas/insulin (hypoglycaemia)
-NM-B02278,brand_product,It has been considered most appropriate to assign fixed DDDs based on the average use of the different combinations without considering and comparing the strengths of the various components. One UD is the fixed DDD for products dosed as 1 tablet daily whereas two UD is the fixed DDD for products dosed as 2 tablets daily. (It has been considered most appropriate to assign fixed DDDs based on the average use of the different combinations without considering and comparing the strengths of the various components. One UD is the fixed DDD for products dosed as 1 tablet daily whereas two UD is the fixed DDD for products dosed as 2 tablets daily.),It has been considered most appropriate to assign fixed DDDs based on the average use of the different combinations without considering and comparing the strengths of the various components. One UD is the fixed DDD for products dosed as 1 tablet daily whereas two UD is the fixed DDD for products dosed as 2 tablets daily.,WHO-DDD-list,A10BD,supervised_alternative,,
-NM-C00130,combination,Ca2+ 0.5 g + colecalciferol 440 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 440 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
-NM-B02279,brand_product,Cacit Vitamine D3 (Ca2+ 0.5 g + colecalciferol 440 IU),Cacit Vitamine D3,WHO-DDD-list,A12AX,functional,,
-NM-C00131,combination,Ca2+ 1 g + colecalciferol 880 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 880 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
-NM-B02280,brand_product,Cacit Vitamine D3 (Ca2+ 1 g + colecalciferol 880 IU),Cacit Vitamine D3,WHO-DDD-list,A12AX,functional,,
-NM-C00132,combination,Ca2+ 0.5 g + colecalciferol 200 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 200 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
-NM-B02281,brand_product,Calcichew D3 mite (Ca2+ 0.5 g + colecalciferol 200 IU),Calcichew D3 mite,WHO-DDD-list,A12AX,functional,,
-NM-C00133,combination,Ca2+ 0.5 g + colecalciferol 400 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 400 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
-NM-B02282,brand_product,Calcichew D3 (Ca2+ 0.5 g + colecalciferol 400 IU),Calcichew D3,WHO-DDD-list,A12AX,functional,,
-NM-C00134,combination,Ca2+ 1 g + colecalciferol 800 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 800 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
-NM-B02283,brand_product,Calcichew D3 (Ca2+ 1 g + colecalciferol 800 IU),Calcichew D3,WHO-DDD-list,A12AX,functional,,
-NM-C00135,combination,Ca2+ 0.5 g + colecalciferol 800 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 800 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
-NM-B02284,brand_product,Calcichew D3 forte (Ca2+ 0.5 g + colecalciferol 800 IU),Calcichew D3 forte,WHO-DDD-list,A12AX,functional,,
-NM-C00136,combination,ca2+ 0.6 g + colecalciferol 400 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 400 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
-NM-B02285,brand_product,Caltrate (ca2+ 0.6 g + colecalciferol 400 IU),Caltrate,WHO-DDD-list,A12AX,functional,,
-NM-C00137,combination,potassium 8 mEq (potassium citrate 282 mg + potassium hydrogen carbonate 527 mg,,,A12BA30,do_not_substitute,,
-NM-B02286,brand_product,Sibnayal (potassium 8 mEq (potassium citrate 282 mg + potassium hydrogen carbonate 527 mg),Sibnayal,WHO-DDD-list,A12BA30,do_not_substitute,,
-NM-C00138,combination,potassium 24 mEq (potassium citrate 847 mg + potassium hydrogen carbonate 1582 mg,,,A12BA30,do_not_substitute,,
-NM-B02287,brand_product,Sibnayal (potassium 24 mEq (potassium citrate 847 mg + potassium hydrogen carbonate 1582 mg),Sibnayal,WHO-DDD-list,A12BA30,do_not_substitute,,
-NM-C00139,combination,dipyridamole 0.2 g + acetylsalicylic acid 25 mg,,,B01AC30,do_not_substitute,,ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin
-NM-B02288,brand_product,Asasantin Retard (dipyridamole 0.2 g + acetylsalicylic acid 25 mg),Asasantin Retard,WHO-DDD-list,B01AC30,do_not_substitute,,
-NM-C00140,combination,clopidogrel 75 mg + acetylsalicylic acid 75 mg,,,B01AC30,do_not_substitute,,ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin
-NM-B02289,brand_product,DuoPlavin (clopidogrel 75 mg + acetylsalicylic acid 75 mg),DuoPlavin,WHO-DDD-list,B01AC30,do_not_substitute,,
-NM-C00141,combination,clopidogrel 75 mg + acetylsalicylic acid 100 mg,,,B01AC30,do_not_substitute,,ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin
-NM-B02290,brand_product,DuoPlavin (clopidogrel 75 mg + acetylsalicylic acid 100 mg),DuoPlavin,WHO-DDD-list,B01AC30,do_not_substitute,,
-NM-C00142,combination,acetylsalicylic acid 81 mg + esomeprazole 20 mg,,,B01AC56,do_not_substitute,,ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin
-NM-B02291,brand_product,Axanum (acetylsalicylic acid 81 mg + esomeprazole 20 mg),Axanum,WHO-DDD-list,B01AC56,do_not_substitute,,
-NM-C00143,combination,macitentan 10 mg + tadalafil 40 mg,,,C02KX54,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); 'herbal' erection supplements - frequently adulterated with undeclared sildenafil/tadalafil
-NM-B02292,brand_product,Opsynvi/Yuvanci (macitentan 10 mg + tadalafil 40 mg),Opsynvi/Yuvanci,WHO-DDD-list,C02KX54,do_not_substitute,,
-NM-C00144,combination,conjugated estrogens 0.45 mg + bazedoxifene 20 mg,,,G03CC07,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
-NM-B02293,brand_product,Duavive/Duavee (conjugated estrogens 0.45 mg + bazedoxifene 20 mg),Duavive/Duavee,WHO-DDD-list,G03CC07,do_not_substitute,,
-NM-C00145,combination,follitropin alfa 150 IU + lutropin alfa 75 IU,,,G03GA30,do_not_substitute,,
-NM-B02294,brand_product,Pergoveris (follitropin alfa 150 IU + lutropin alfa 75 IU),Pergoveris,WHO-DDD-list,G03GA30,do_not_substitute,,
-NM-C00146,combination,cyproterone 2 mg + ethinylestradiol 35 mcg,,,G03HB01,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
-NM-B02295,brand_product,Diane (cyproterone 2 mg + ethinylestradiol 35 mcg),Diane,WHO-DDD-list,G03HB01,do_not_substitute,,
-NM-C00147,combination,papaverine 15 mg + phentolamine 0.5 mg,,,G04BE30,no_equivalent,,'herbal' erection supplements - frequently adulterated with undeclared sildenafil/tadalafil; ginkgo; garlic (supplement doses); ginger (>2 g/day)
-NM-B02296,brand_product,Androskat (papaverine 15 mg + phentolamine 0.5 mg),Androskat,WHO-DDD-list,G04BE30,no_equivalent,,
-NM-C00148,combination,phentolamine 1 mg + aviptadil 25 mcg,,,G04BE30,no_equivalent,,ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin
-NM-B02297,brand_product,Invicorp (phentolamine 1 mg + aviptadil 25 mcg),Invicorp,WHO-DDD-list,G04BE30,no_equivalent,,
-NM-C00149,combination,phentolamine 2 mg + aviptadil 25 mcg,,,G04BE30,no_equivalent,,ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin
-NM-B02298,brand_product,Invicorp (phentolamine 2 mg + aviptadil 25 mcg),Invicorp,WHO-DDD-list,G04BE30,no_equivalent,,
-NM-C00150,combination,tamsulosin 0.4 mg + dutasteride 0.5 mg,,,G04CA52,supervised_alternative,Pumpkin seed (Cucurbita pepo): 10 g seed daily; Nettle root (Urtica dioica): 300–600 mg/day (often with saw palmetto); Pygeum (African cherry) (Prunus africana): 100 mg once daily; Saw palmetto (Serenoa repens): 320 mg once daily,
-NM-B02299,brand_product,Combodart (tamsulosin 0.4 mg + dutasteride 0.5 mg),Combodart,WHO-DDD-list,G04CA52,supervised_alternative,,
-NM-C00151,combination,tamsulosin 0.4 mg + dutasteride 0.5 mg,,,G04CA52,supervised_alternative,Pumpkin seed (Cucurbita pepo): 10 g seed daily; Nettle root (Urtica dioica): 300–600 mg/day (often with saw palmetto); Pygeum (African cherry) (Prunus africana): 100 mg once daily; Saw palmetto (Serenoa repens): 320 mg once daily,
-NM-B02300,brand_product,Duodart (tamsulosin 0.4 mg + dutasteride 0.5 mg),Duodart,WHO-DDD-list,G04CA52,supervised_alternative,,
-NM-C00152,combination,tamsulosin 0.4 mg + solifenacin 6 mg,,,G04CA53,supervised_alternative,Pumpkin seed (Cucurbita pepo): 10 g seed daily; Nettle root (Urtica dioica): 300–600 mg/day (often with saw palmetto); Pygeum (African cherry) (Prunus africana): 100 mg once daily; Saw palmetto (Serenoa repens): 320 mg once daily,
-NM-B02301,brand_product,Vesomni (tamsulosin 0.4 mg + solifenacin 6 mg),Vesomni,WHO-DDD-list,G04CA53,supervised_alternative,,
-NM-C00153,combination,relugolix 40 mg + estradiol 1 mg + norethisterone 0.5 mg,,,H01CC54,do_not_substitute,,"St John's wort (CYP3A4/P-gp induction lowers drug levels); high-dose phytoestrogens (red clover, soy isoflavone extracts); black cohosh (consult); rosemary/ginkgo/garlic do not matter; St John's wort DOES cause contraceptive failure"
-NM-B02302,brand_product,Ryeqo/ Myfembree (relugolix 40 mg + estradiol 1 mg + norethisterone 0.5 mg),Ryeqo/ Myfembree,WHO-DDD-list,H01CC54,do_not_substitute,,
-NM-C00154,combination,tetracycline 115.4 mg + chlortetracycline 115.4 mg + demeclocycline 69.2 mg,,,J01AA20,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02303,brand_product,Deteclo (tetracycline 115.4 mg + chlortetracycline 115.4 mg + demeclocycline 69.2 mg),Deteclo,WHO-DDD-list,J01AA20,do_not_substitute,,
-NM-C00155,combination,pivampicillin 0.25 g + pivmecillinam 0.2 g,,,J01CA20,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02304,brand_product,Miraxid (pivampicillin 0.25 g + pivmecillinam 0.2 g),Miraxid,WHO-DDD-list,J01CA20,do_not_substitute,,
-NM-C00156,combination,pivampicillin 0.125 g + pivmecillinam 0.1 g,,,J01CA20,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02305,brand_product,Miraxid mite (pivampicillin 0.125 g + pivmecillinam 0.1 g),Miraxid mite,WHO-DDD-list,J01CA20,do_not_substitute,,
-NM-C00157,combination,Comb. of benzylpenicillin + procain-benzylpenicillin + benzathine benzylpenicillin,,,J01CE30,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02306,brand_product,"Bicillin C-R, Bicillin A-P, Bicillin (Comb. of benzylpenicillin + procain-benzylpenicillin + benzathine benzylpenicillin)","Bicillin C-R, Bicillin A-P, Bicillin",WHO-DDD-list,J01CE30,do_not_substitute,,
-NM-C00158,combination,ampicillin 0.25 g + cloxacillin 0.25 g,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02307,brand_product,Ampiclox (ampicillin 0.25 g + cloxacillin 0.25 g),Ampiclox,WHO-DDD-list,J01CR50,do_not_substitute,,
-NM-C00159,combination,ampicillin 0.66 g + oxacillin 0.33 g,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02308,brand_product,Ampoxium (ampicillin 0.66 g + oxacillin 0.33 g),Ampoxium,WHO-DDD-list,J01CR50,do_not_substitute,,
-NM-C00160,combination,ampicillin 0.125 g + oxacillin 0.125 g,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02309,brand_product,Ampoxium (ampicillin 0.125 g + oxacillin 0.125 g),Ampoxium,WHO-DDD-list,J01CR50,do_not_substitute,,
-NM-C00161,combination,ampicillin 0.25 g + flucloxacillin 0.25 g,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02310,brand_product,Co-fluampicil (ampicillin 0.25 g + flucloxacillin 0.25 g),Co-fluampicil,WHO-DDD-list,J01CR50,do_not_substitute,,
-NM-C00162,combination,ampicillin 250 mg + cloxacillin 250 mg,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02311,brand_product,Viccillin-S (ampicillin 250 mg + cloxacillin 250 mg),Viccillin-S,WHO-DDD-list,J01CR50,do_not_substitute,,
-NM-C00163,combination,ampicillin 500 mg + cloxacillin 500 mg,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02312,brand_product,Viccillin-S (ampicillin 500 mg + cloxacillin 500 mg),Viccillin-S,WHO-DDD-list,J01CR50,do_not_substitute,,
-NM-C00164,combination,ampicillin 125 mg + cloxacillin 125 mg,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02313,brand_product,Viccillin-S (ampicillin 125 mg + cloxacillin 125 mg),Viccillin-S,WHO-DDD-list,J01CR50,do_not_substitute,,
-NM-C00165,combination,amoxicillin 250 mg + cloxacillin 250 mg,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02314,brand_product,Betaclox (amoxicillin 250 mg + cloxacillin 250 mg),Betaclox,WHO-DDD-list,J01CR50,do_not_substitute,,
-NM-C00166,combination,sulfacarbamide 0.167 g + sulfadiazine 0.167 g + sulfadimidine 0.167 g,,,J01EC20,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02315,brand_product,Trisulfamid (sulfacarbamide 0.167 g + sulfadiazine 0.167 g + sulfadimidine 0.167 g),Trisulfamid,WHO-DDD-list,J01EC20,do_not_substitute,,
-NM-C00167,combination,sulfamethoxazole 80 mg + trimethoprim 16 mg,,,J01EE01,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02316,brand_product,"Bactrim, Eusaprim, Trimetoprim-sulfa (sulfamethoxazole 80 mg + trimethoprim 16 mg)","Bactrim, Eusaprim, Trimetoprim-sulfa",WHO-DDD-list,J01EE01,do_not_substitute,,
-NM-C00168,combination,sulfamethoxazole 0.2 g + trimethoprim 40 mg,,,J01EE01,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02317,brand_product,"Bactrim, Eusaprim, Trimetoprim-sulfa (sulfamethoxazole 0.2 g + trimethoprim 40 mg)","Bactrim, Eusaprim, Trimetoprim-sulfa",WHO-DDD-list,J01EE01,do_not_substitute,,
-NM-C00169,combination,sulfamethoxazole 0.4 g + trimethoprim 80 mg,,,J01EE01,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02318,brand_product,"Bactrim, Eusaprim Trimetoprim-sulfa (sulfamethoxazole 0.4 g + trimethoprim 80 mg)","Bactrim, Eusaprim Trimetoprim-sulfa",WHO-DDD-list,J01EE01,do_not_substitute,,
-NM-C00170,combination,sulfadiazine 0.205 g + trimethoprim 45 mg,,,J01EE02,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02319,brand_product,"Triglobe, Trimin Sulfa (sulfadiazine 0.205 g + trimethoprim 45 mg)","Triglobe, Trimin Sulfa",WHO-DDD-list,J01EE02,do_not_substitute,,
-NM-C00171,combination,sulfadiazine 0.41 g + trimethoprim 90 mg,,,J01EE02,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02320,brand_product,"Triglobe, Trimin Sulfa (sulfadiazine 0.41 g + trimethoprim 90 mg)","Triglobe, Trimin Sulfa",WHO-DDD-list,J01EE02,do_not_substitute,,
-NM-C00172,combination,sulfametrole 0.8 g + trimethoprim 0.16 g,,,J01EE03,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02321,brand_product,Lidaprim (sulfametrole 0.8 g + trimethoprim 0.16 g),Lidaprim,WHO-DDD-list,J01EE03,do_not_substitute,,
-NM-C00173,combination,sulfametrole 0.8 g + trimethoprim 0.16 g,,,J01EE03,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02322,brand_product,Lidaprim (sulfametrole 0.8 g + trimethoprim 0.16 g),Lidaprim,WHO-DDD-list,J01EE03,do_not_substitute,,
-NM-C00174,combination,sulfadiazin 0.25 g + tetroxoprim 0.1 g,,,J01EE06,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02323,brand_product,Sterinor (sulfadiazin 0.25 g + tetroxoprim 0.1 g),Sterinor,WHO-DDD-list,J01EE06,do_not_substitute,,
-NM-C00175,combination,sulfamerazin 0.12 g + trimethoprim 80 mg,,,J01EE07,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02324,brand_product,Berlocombin (sulfamerazin 0.12 g + trimethoprim 80 mg),Berlocombin,WHO-DDD-list,J01EE07,do_not_substitute,,
-NM-C00176,combination,spiramycin 1.5 MU + metronidazole 250 mg,,,J01RA04,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02325,brand_product,Bidontogyl (spiramycin 1.5 MU + metronidazole 250 mg),Bidontogyl,WHO-DDD-list,J01RA04,do_not_substitute,,
-NM-C00177,combination,spiramycin 0.75 MU + metronidazole 125 mg,,,J01RA04,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02326,brand_product,Orogyl (spiramycin 0.75 MU + metronidazole 125 mg),Orogyl,WHO-DDD-list,J01RA04,do_not_substitute,,
-NM-C00178,combination,levofloxacin 250 mg + ornidazole 500 mg,,,J01RA05,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02327,brand_product,Duobact (levofloxacin 250 mg + ornidazole 500 mg),Duobact,WHO-DDD-list,J01RA05,do_not_substitute,,
-NM-C00179,combination,azithromycin 1000 mg + fluconazole 150 mg + secnidazole 1000 mg,,,J01RA07,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h; St John's wort (CYP3A4/P-gp induction lowers drug levels); berberine"
-NM-B02328,brand_product,Safocid (azithromycin 1000 mg + fluconazole 150 mg + secnidazole 1000 mg),Safocid,WHO-DDD-list,J01RA07,do_not_substitute,,
-NM-C00180,combination,ofloxacin 200 mg + ornidazole 500 mg,,,J01RA09,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02329,brand_product,Oflox Oz (ofloxacin 200 mg + ornidazole 500 mg),Oflox Oz,WHO-DDD-list,J01RA09,do_not_substitute,,
-NM-C00181,combination,ciprofloxacin 500 mg + metronidazole 200 mg,,,J01RA10,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02330,brand_product,Cipramed (ciprofloxacin 500 mg + metronidazole 200 mg),Cipramed,WHO-DDD-list,J01RA10,do_not_substitute,,
-NM-C00182,combination,ciprofloxacin 500 mg + tinidazole 600 mg,,,J01RA11,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02331,brand_product,Ciprotini (ciprofloxacin 500 mg + tinidazole 600 mg),Ciprotini,WHO-DDD-list,J01RA11,do_not_substitute,,
-NM-C00183,combination,ciprofloxacin 250 mg + tinidazole 300 mg,,,J01RA11,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02332,brand_product,Ciptin (ciprofloxacin 250 mg + tinidazole 300 mg),Ciptin,WHO-DDD-list,J01RA11,do_not_substitute,,
-NM-C00184,combination,ciprofloxacin 500 mg + ornidazole 500 mg,,,J01RA12,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02333,brand_product,Simprasole (ciprofloxacin 500 mg + ornidazole 500 mg),Simprasole,WHO-DDD-list,J01RA12,do_not_substitute,,
-NM-C00185,combination,norfloxacin 400 mg + tinidazole 600 mg,,,J01RA13,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02334,brand_product,Actiflox-T (norfloxacin 400 mg + tinidazole 600 mg),Actiflox-T,WHO-DDD-list,J01RA13,do_not_substitute,,
-NM-C00186,combination,norfloxacin 0.4 g + tinidazole 0.6 g,,,J01RA13,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02335,brand_product,Tricogyn - N/ Norzol (norfloxacin 0.4 g + tinidazole 0.6 g),Tricogyn - N/ Norzol,WHO-DDD-list,J01RA13,do_not_substitute,,
-NM-C00187,combination,cefixime 200 mg + azithromycin 250 mg,,,J01RA16,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02336,brand_product,Zifi-Az (cefixime 200 mg + azithromycin 250 mg),Zifi-Az,WHO-DDD-list,J01RA16,do_not_substitute,,
-NM-C00188,combination,rifampicin 0.3 g + isoniazid 0.15 g,,,J04AM02,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
-NM-B02337,brand_product,Rifinah (rifampicin 0.3 g + isoniazid 0.15 g),Rifinah,WHO-DDD-list,J04AM02,do_not_substitute,,
-NM-C00189,combination,rifampicin 0.15 g + isoniazid 0.1 g,,,J04AM02,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
-NM-B02338,brand_product,Rifinah (rifampicin 0.15 g + isoniazid 0.1 g),Rifinah,WHO-DDD-list,J04AM02,do_not_substitute,,
-NM-C00190,combination,rifampicin 0.15 g + isoniazid 75 mg,,,J04AM02,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
-NM-B02339,brand_product,Rimactazid (rifampicin 0.15 g + isoniazid 75 mg),Rimactazid,WHO-DDD-list,J04AM02,do_not_substitute,,
-NM-C00191,combination,rifampicin 0.12 g + pyrazinamide 0.3 g + isoniazid 50 mg,,,J04AM05,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
-NM-B02340,brand_product,Rifater (rifampicin 0.12 g + pyrazinamide 0.3 g + isoniazid 50 mg),Rifater,WHO-DDD-list,J04AM05,do_not_substitute,,
-NM-C00192,combination,rifampicin 0.15 g + pyrazinamide 0.4 g + isoniazid 75 mg,,,J04AM05,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
-NM-B02341,brand_product,Rimcure (rifampicin 0.15 g + pyrazinamide 0.4 g + isoniazid 75 mg),Rimcure,WHO-DDD-list,J04AM05,do_not_substitute,,
-NM-C00193,combination,rifampicin 225 mg + pyrazinamide 750 mg + isoniazid 150 mg,,,J04AM05,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
-NM-B02342,brand_product,R-cinex (rifampicin 225 mg + pyrazinamide 750 mg + isoniazid 150 mg),R-cinex,WHO-DDD-list,J04AM05,do_not_substitute,,
-NM-C00194,combination,rifampicin 60 mg + pyrazinamide 150 mg + isoniazid 30 mg,,,J04AM05,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
-NM-B02343,brand_product,RHZ 60 (rifampicin 60 mg + pyrazinamide 150 mg + isoniazid 30 mg),RHZ 60,WHO-DDD-list,J04AM05,do_not_substitute,,
-NM-C00195,combination,rifampicin 0.15 g + pyrazinamide 0.4 g + ethambutol 0.275 g + isoniazid 75 mg,,,J04AM06,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
-NM-B02344,brand_product,Rimstar (rifampicin 0.15 g + pyrazinamide 0.4 g + ethambutol 0.275 g + isoniazid 75 mg),Rimstar,WHO-DDD-list,J04AM06,do_not_substitute,,
-NM-C00196,combination,rifampicin 450 mg + pyrazinamide 750 mg + ethambutol 800 mg,,,J04AM06,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
-NM-B02345,brand_product,AK-4 (rifampicin 450 mg + pyrazinamide 750 mg + ethambutol 800 mg),AK-4,WHO-DDD-list,J04AM06,do_not_substitute,,
-NM-C00197,combination,rifampicin 150 mg + ethambutol 275 mg + isoniazid 75 mg,,,J04AM07,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
-NM-B02346,brand_product,3-FDC (rifampicin 150 mg + ethambutol 275 mg + isoniazid 75 mg),3-FDC,WHO-DDD-list,J04AM07,do_not_substitute,,
-NM-C00198,combination,sofosbuvir 400 mg + ledipasvir 90 mg,,,J05AP51,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02347,brand_product,Harvoni (sofosbuvir 400 mg + ledipasvir 90 mg),Harvoni,WHO-DDD-list,J05AP51,do_not_substitute,,
-NM-C00199,combination,sofosbuvir 150 mg + ledipasvir 33.75 mg,,,J05AP51,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02348,brand_product,Harvoni (sofosbuvir 150 mg + ledipasvir 33.75 mg),Harvoni,WHO-DDD-list,J05AP51,do_not_substitute,,
-NM-C00200,combination,sofosbuvir 200 mg + ledipasvir 45 mg,,,J05AP51,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02349,brand_product,Harvoni (sofosbuvir 200 mg + ledipasvir 45 mg),Harvoni,WHO-DDD-list,J05AP51,do_not_substitute,,
-NM-C00201,combination,sofosbuvir 200 mg + ledipasvir 45 mg,,,J05AP51,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02350,brand_product,Harvoni (sofosbuvir 200 mg + ledipasvir 45 mg),Harvoni,WHO-DDD-list,J05AP51,do_not_substitute,,
-NM-C00202,combination,ombitasvir 12.5 mg + paritaprevir 75 mg + ritonavir 50 mg,,,J05AP53,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02351,brand_product,Technivie / Viekirax (ombitasvir 12.5 mg + paritaprevir 75 mg + ritonavir 50 mg),Technivie / Viekirax,WHO-DDD-list,J05AP53,do_not_substitute,,
-NM-C00203,combination,elbasvir 50 mg + grazoprevir 100 mg,,,J05AP54,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02352,brand_product,Zepatier (elbasvir 50 mg + grazoprevir 100 mg),Zepatier,WHO-DDD-list,J05AP54,do_not_substitute,,
-NM-C00204,combination,sofosbuvir 400 mg + velpatasvir 100 mg,,,J05AP55,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02353,brand_product,Epclusa (sofosbuvir 400 mg + velpatasvir 100 mg),Epclusa,WHO-DDD-list,J05AP55,do_not_substitute,,
-NM-C00205,combination,sofosbuvir 150 mg + velpatasvir 37.5 mg,,,J05AP55,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02354,brand_product,Epclusa (sofosbuvir 150 mg + velpatasvir 37.5 mg),Epclusa,WHO-DDD-list,J05AP55,do_not_substitute,,
-NM-C00206,combination,sofosbuvir 200 mg + velpatasvir 50 mg,,,J05AP55,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02355,brand_product,Epclusa (sofosbuvir 200 mg + velpatasvir 50 mg),Epclusa,WHO-DDD-list,J05AP55,do_not_substitute,,
-NM-C00207,combination,sofosbuvir 200 mg + velpatasvir 50 mg,,,J05AP55,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02356,brand_product,Epclusa (sofosbuvir 200 mg + velpatasvir 50 mg),Epclusa,WHO-DDD-list,J05AP55,do_not_substitute,,
-NM-C00208,combination,sofosbuvir 400 mg + velpatasvir 100 mg + voxilaprevir 100 mg,,,J05AP56,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02357,brand_product,Vosevi (sofosbuvir 400 mg + velpatasvir 100 mg + voxilaprevir 100 mg),Vosevi,WHO-DDD-list,J05AP56,do_not_substitute,,
-NM-C00209,combination,glecaprevir 100 mg + pibrentasvir 40 mg,,,J05AP57,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02358,brand_product,Maviret (glecaprevir 100 mg + pibrentasvir 40 mg),Maviret,WHO-DDD-list,J05AP57,do_not_substitute,,
-NM-C00210,combination,glecaprevir 50 mg + pibrentasvir 20 mg,,,J05AP57,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02359,brand_product,Maviret/ Mavyret (glecaprevir 50 mg + pibrentasvir 20 mg),Maviret/ Mavyret,WHO-DDD-list,J05AP57,do_not_substitute,,
-NM-C00211,combination,glecaprevir 100 mg + pibrentasvir 40 mg,,,J05AP57,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02360,brand_product,Maviret/ Mavyret (glecaprevir 100 mg + pibrentasvir 40 mg),Maviret/ Mavyret,WHO-DDD-list,J05AP57,do_not_substitute,,
-NM-C00212,combination,lamivudine 0.15 g + zidovudine 0.3 g,,,J05AR01,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02361,brand_product,Combivir (lamivudine 0.15 g + zidovudine 0.3 g),Combivir,WHO-DDD-list,J05AR01,do_not_substitute,,
-NM-C00213,combination,abacavir 0.6 g + lamivudine 0.3 g,,,J05AR02,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02362,brand_product,Kivexa (abacavir 0.6 g + lamivudine 0.3 g),Kivexa,WHO-DDD-list,J05AR02,do_not_substitute,,
-NM-C00214,combination,emtricitabine 0.2 g + tenofovir disoproxil 0.245 g,,,J05AR03,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02363,brand_product,Truvada (emtricitabine 0.2 g + tenofovir disoproxil 0.245 g),Truvada,WHO-DDD-list,J05AR03,do_not_substitute,,
-NM-C00215,combination,zidovudine 0.3 g + lamivudine 0.15 g + abacavir 0.3 g,,,J05AR04,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02364,brand_product,Trizivir (zidovudine 0.3 g + lamivudine 0.15 g + abacavir 0.3 g),Trizivir,WHO-DDD-list,J05AR04,do_not_substitute,,
-NM-C00216,combination,lamivudine 150 mg + nevirapine 200 mg + zidovudine 300 mg,,,J05AR05,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02365,brand_product,Lamivudine/Nevirapine/ Zidovudine (lamivudine 150 mg + nevirapine 200 mg + zidovudine 300 mg),Lamivudine/Nevirapine/ Zidovudine,WHO-DDD-list,J05AR05,do_not_substitute,,
-NM-C00217,combination,emtricitabine 0.2 g + tenofovir disoproxil 0.245 g + efavirenz 0.6 g,,,J05AR06,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02366,brand_product,Atripla (emtricitabine 0.2 g + tenofovir disoproxil 0.245 g + efavirenz 0.6 g),Atripla,WHO-DDD-list,J05AR06,do_not_substitute,,
-NM-C00218,combination,emtricitabine 0.2 g + tenofovir disoproxil 0.245 g + rilpivirine 0.025 g,,,J05AR08,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02367,brand_product,"Eviplera, Complera (emtricitabine 0.2 g + tenofovir disoproxil 0.245 g + rilpivirine 0.025 g)","Eviplera, Complera",WHO-DDD-list,J05AR08,do_not_substitute,,
-NM-C00219,combination,emtricitabine 200 mg + tenofovir disoproxil 245 mg + elvitegravir 150 mg + cobicistat 150 mg,,,J05AR09,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02368,brand_product,Stribild (emtricitabine 200 mg + tenofovir disoproxil 245 mg + elvitegravir 150 mg + cobicistat 150 mg),Stribild,WHO-DDD-list,J05AR09,do_not_substitute,,
-NM-C00220,combination,lamivudine 300 mg + tenofovir disoproxil 300 mg + efavirenz 600 mg,,,J05AR11,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02369,brand_product,Efavirenz/lamivudine/tenofovir (lamivudine 300 mg + tenofovir disoproxil 300 mg + efavirenz 600 mg),Efavirenz/lamivudine/tenofovir,WHO-DDD-list,J05AR11,do_not_substitute,,
-NM-C00221,combination,lamivudine 300 mg + tenofovir disoproxil 300 mg,,,J05AR12,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02370,brand_product,Lamivudine and Tenofovir (lamivudine 300 mg + tenofovir disoproxil 300 mg),Lamivudine and Tenofovir,WHO-DDD-list,J05AR12,do_not_substitute,,
-NM-C00222,combination,lamivudine 300 mg + abacavir 600 mg + dolutegravir 50 mg,,,J05AR13,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02371,brand_product,Triumeq (lamivudine 300 mg + abacavir 600 mg + dolutegravir 50 mg),Triumeq,WHO-DDD-list,J05AR13,do_not_substitute,,
-NM-C00223,combination,darunavir 800 mg + cobicistat 150,,,J05AR14,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02372,brand_product,Rezolsta/Prezcobix (darunavir 800 mg + cobicistat 150),Rezolsta/Prezcobix,WHO-DDD-list,J05AR14,do_not_substitute,,
-NM-C00224,combination,atazanavir 0.3 g + cobicistat 0.15 g,,,J05AR15,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02373,brand_product,Evotaz (atazanavir 0.3 g + cobicistat 0.15 g),Evotaz,WHO-DDD-list,J05AR15,do_not_substitute,,
-NM-C00225,combination,emtricitabine 200 mg + tenofovir alafenamide 10 mg,,,J05AR17,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02374,brand_product,Descovy (emtricitabine 200 mg + tenofovir alafenamide 10 mg),Descovy,WHO-DDD-list,J05AR17,do_not_substitute,,
-NM-C00226,combination,emtricitabine 200 mg + tenofovir alafenamide 25 mg,,,J05AR17,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02375,brand_product,Descovy (emtricitabine 200 mg + tenofovir alafenamide 25 mg),Descovy,WHO-DDD-list,J05AR17,do_not_substitute,,
-NM-C00227,combination,emtricitabine 200 mg + tenofovir alafenamide 10 mg + elvitegravir 150 mg + cobicistat 150 mg,,,J05AR18,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02376,brand_product,Genvoya (emtricitabine 200 mg + tenofovir alafenamide 10 mg + elvitegravir 150 mg + cobicistat 150 mg),Genvoya,WHO-DDD-list,J05AR18,do_not_substitute,,
-NM-C00228,combination,emtricitabine 200 mg + tenofovir alafenamide 25 mg + rilpivirine 25 mg,,,J05AR19,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02377,brand_product,Odefsey (emtricitabine 200 mg + tenofovir alafenamide 25 mg + rilpivirine 25 mg),Odefsey,WHO-DDD-list,J05AR19,do_not_substitute,,
-NM-C00229,combination,emtricitabine 200 mg + tenofovir alafenamide 25 mg + bictegravir 50 mg,,,J05AR20,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02378,brand_product,Biktarvy (emtricitabine 200 mg + tenofovir alafenamide 25 mg + bictegravir 50 mg),Biktarvy,WHO-DDD-list,J05AR20,do_not_substitute,,
-NM-C00230,combination,emtricitabine 120 mg + tenofovir alafenamide 15 mg + bictegravir 30 mg,,,J05AR20,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02379,brand_product,Biktarvy (emtricitabine 120 mg + tenofovir alafenamide 15 mg + bictegravir 30 mg),Biktarvy,WHO-DDD-list,J05AR20,do_not_substitute,,
-NM-C00231,combination,dolutegravir 50 mg + rilpivirine 25 mg,,,J05AR21,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02380,brand_product,Juluca (dolutegravir 50 mg + rilpivirine 25 mg),Juluca,WHO-DDD-list,J05AR21,do_not_substitute,,
-NM-C00232,combination,emtricitabine 200 mg + tenofovir alafenamide 10 mg + darunavir 800 mg + cobicistat 150 mg,,,J05AR22,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02381,brand_product,Symtuza (emtricitabine 200 mg + tenofovir alafenamide 10 mg + darunavir 800 mg + cobicistat 150 mg),Symtuza,WHO-DDD-list,J05AR22,do_not_substitute,,
-NM-C00233,combination,lamivudine 300 mg + tenofovir disoproxil 245 mg + doravirine 100 mg,,,J05AR24,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02382,brand_product,Delstrigo (lamivudine 300 mg + tenofovir disoproxil 245 mg + doravirine 100 mg),Delstrigo,WHO-DDD-list,J05AR24,do_not_substitute,,
-NM-C00234,combination,lamivudine 300 mg + dolutegravir 50 mg,,,J05AR25,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
-NM-B02383,brand_product,Dovato (lamivudine 300 mg + dolutegravir 50 mg),Dovato,WHO-DDD-list,J05AR25,do_not_substitute,,
-NM-C00235,combination,carisoprodol 0.2 g + paracetamol 0.16 g + caffeine 32 mg,,,M03BA52,adjunct_only,"Paullinia cupana (guarana) seed extract 22% caffeine: 145 mg; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside; Comfrey root (PA-free) (Symphytum officinale): apply 2–4 times daily; Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens): apply thinly 3–4 times daily; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min","valerian, passionflower, kava, hops, lemon balm (additive sedation); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
-NM-B02384,brand_product,Somadril comp (carisoprodol 0.2 g + paracetamol 0.16 g + caffeine 32 mg),Somadril comp,WHO-DDD-list,M03BA52,adjunct_only,,
-NM-C00236,combination,chlormezanone 0.1 g + paracetamol 0.45 g,,,M03BB52,adjunct_only,"Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside; Comfrey root (PA-free) (Symphytum officinale): apply 2–4 times daily; Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens): apply thinly 3–4 times daily; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin)","valerian, passionflower, kava, hops, lemon balm (additive sedation)"
-NM-B02385,brand_product,Lobac (chlormezanone 0.1 g + paracetamol 0.45 g),Lobac,WHO-DDD-list,M03BB52,adjunct_only,,
-NM-C00237,combination,chorzoxazone 0.125 g + acetylsalicylic acid 0.5 g + dextropropoxifene (napsylate) 45 mg,,,M03BB53,adjunct_only,"Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside; Comfrey root (PA-free) (Symphytum officinale): apply 2–4 times daily; Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens): apply thinly 3–4 times daily; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin)","valerian, passionflower, kava, hops, lemon balm (additive sedation)"
-NM-B02386,brand_product,Paraflex Comp (chorzoxazone 0.125 g + acetylsalicylic acid 0.5 g + dextropropoxifene (napsylate) 45 mg),Paraflex Comp,WHO-DDD-list,M03BB53,adjunct_only,,
-NM-C00238,combination,orphenadrine 35 mg + paracetamol 0.45 g,,,M03BC51,adjunct_only,"Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside; Comfrey root (PA-free) (Symphytum officinale): apply 2–4 times daily; Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens): apply thinly 3–4 times daily; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin)","valerian, passionflower, kava, hops, lemon balm (additive sedation)"
-NM-B02387,brand_product,Norgesic (orphenadrine 35 mg + paracetamol 0.45 g),Norgesic,WHO-DDD-list,M03BC51,adjunct_only,,
-NM-C00239,combination,dextropropoxyphene 70 mg + paracetamol 0.4 g,,,N02AC54,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)"
-NM-B02388,brand_product,Aporex (dextropropoxyphene 70 mg + paracetamol 0.4 g),Aporex,WHO-DDD-list,N02AC54,do_not_substitute,,
-NM-C00240,combination,morphine 10 mg + scopolamine 0.4 mg,,,N02AG01,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)"
-NM-B02389,brand_product,Morfin-skopolamin (morphine 10 mg + scopolamine 0.4 mg),Morfin-skopolamin,WHO-DDD-list,N02AG01,do_not_substitute,,
-NM-C00241,combination,ketobemidone 5 mg + dimethylaminodiphenylbutene 25 mg,,,N02AG02,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)"
-NM-B02390,brand_product,Ketogan (ketobemidone 5 mg + dimethylaminodiphenylbutene 25 mg),Ketogan,WHO-DDD-list,N02AG02,do_not_substitute,,
-NM-C00242,combination,ketobemidone 10 mg + dimethylaminodiphenylbutene 50 mg,,,N02AG02,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)"
-NM-B02391,brand_product,Ketogan (ketobemidone 10 mg + dimethylaminodiphenylbutene 50 mg),Ketogan,WHO-DDD-list,N02AG02,do_not_substitute,,
-NM-C00243,combination,codeine 20 mg + paracetamol 1 g,,,N02AJ06,do_not_substitute,,
-NM-B02392,brand_product,Codeine/ paracetamol (codeine 20 mg + paracetamol 1 g),Codeine/ paracetamol,WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00244,combination,codeine 40 mg + paracetamol 0.5 g,,,N02AJ06,do_not_substitute,,
-NM-B02393,brand_product,Codeine/ paracetamol (codeine 40 mg + paracetamol 0.5 g),Codeine/ paracetamol,WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00245,combination,codeine 50 mg + paracetamol 0.5 g,,,N02AJ06,do_not_substitute,,
-NM-B02394,brand_product,Codeine/ paracetamol (codeine 50 mg + paracetamol 0.5 g),Codeine/ paracetamol,WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00246,combination,codeine 30 mg + paracetamol 0.4 g,,,N02AJ06,do_not_substitute,,
-NM-B02395,brand_product,Paralgin forte (codeine 30 mg + paracetamol 0.4 g),Paralgin forte,WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00247,combination,codeine 30 mg + paracetamol 0.4 g,,,N02AJ06,do_not_substitute,,
-NM-B02396,brand_product,Paralgin forte (codeine 30 mg + paracetamol 0.4 g),Paralgin forte,WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00248,combination,codeine 30 mg + paracetamol 0.5 g,,,N02AJ06,do_not_substitute,,
-NM-B02397,brand_product,"Citodon, Parkodin forte, Panocod, Pinex forte (codeine 30 mg + paracetamol 0.5 g)","Citodon, Parkodin forte, Panocod, Pinex forte",WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00249,combination,codeine 30 mg + paracetamol 0.5 g,,,N02AJ06,do_not_substitute,,
-NM-B02398,brand_product,Citodon (codeine 30 mg + paracetamol 0.5 g),Citodon,WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00250,combination,codeine 60 mg + paracetamol 1 g,,,N02AJ06,do_not_substitute,,
-NM-B02399,brand_product,Citodon forte (codeine 60 mg + paracetamol 1 g),Citodon forte,WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00251,combination,codeine 28 mg + paracetamol 325 mg,,,N02AJ06,do_not_substitute,,
-NM-B02400,brand_product,Korylan (codeine 28 mg + paracetamol 325 mg),Korylan,WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00252,combination,codeine 20 mg + paracetamol 500 mg,,,N02AJ06,do_not_substitute,,
-NM-B02401,brand_product,Talvosilen (codeine 20 mg + paracetamol 500 mg),Talvosilen,WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00253,combination,codeine 15 mg + paracetamol 500 mg,,,N02AJ06,do_not_substitute,,
-NM-B02402,brand_product,Co-codamol (codeine 15 mg + paracetamol 500 mg),Co-codamol,WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00254,combination,codeine 10 mg + paracetamol 500 mg,,,N02AJ06,do_not_substitute,,
-NM-B02403,brand_product,Parkódín (codeine 10 mg + paracetamol 500 mg),Parkódín,WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00255,combination,codeine 15 mg + paracetamol 325 mg,,,N02AJ06,do_not_substitute,,
-NM-B02404,brand_product,Dolocatil Codeína (codeine 15 mg + paracetamol 325 mg),Dolocatil Codeína,WHO-DDD-list,N02AJ06,do_not_substitute,,
-NM-C00256,combination,codeine 10 mg + acetylsalicylic acid 500 mg + ascorbic acid 250 mg,,,N02AJ07,do_not_substitute,,
-NM-B02405,brand_product,Dolmen (codeine 10 mg + acetylsalicylic acid 500 mg + ascorbic acid 250 mg),Dolmen,WHO-DDD-list,N02AJ07,do_not_substitute,,
-NM-C00257,combination,codeine 30 mg + ibuprofen 400 mg,,,N02AJ08,do_not_substitute,,willow bark together with NSAIDs (stomach bleeding)
-NM-B02406,brand_product,Astefor (codeine 30 mg + ibuprofen 400 mg),Astefor,WHO-DDD-list,N02AJ08,do_not_substitute,,
-NM-C00258,combination,tramadol 37.5 mg + paracetamol 0.325 g,,,N02AJ13,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)"
-NM-B02407,brand_product,"Ultracet, Zaldiar (tramadol 37.5 mg + paracetamol 0.325 g)","Ultracet, Zaldiar",WHO-DDD-list,N02AJ13,do_not_substitute,,
-NM-C00259,combination,tramadol 75 mg + paracetamol 650 mg,,,N02AJ13,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)"
-NM-B02408,brand_product,Zaldiar retard (tramadol 75 mg + paracetamol 650 mg),Zaldiar retard,WHO-DDD-list,N02AJ13,do_not_substitute,,
-NM-C00260,combination,tramadol 75 mg + dexketoprofen 25 mg,,,N02AJ14,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels); willow bark together with NSAIDs (stomach bleeding)"
-NM-B02409,brand_product,Skudexa/ Enanplus (tramadol 75 mg + dexketoprofen 25 mg),Skudexa/ Enanplus,WHO-DDD-list,N02AJ14,do_not_substitute,,
-NM-C00261,combination,acetylsalicylic acid 0.9 g + metoclopramide 10 mg,,,N02BA51,functional,"Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin); Ginger (Zingiber officinale): 250 mg dried powder at headache onset; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside; Artichoke leaf (Cynara cardunculus (scolymus)): 320–640 mg 3 times daily",
-NM-B02410,brand_product,Migrafin (acetylsalicylic acid 0.9 g + metoclopramide 10 mg),Migrafin,WHO-DDD-list,N02BA51,functional,,
-NM-C00262,combination,acetylsalicylic acid 500 mg + caffeine 50 mg,,,N02BA51,functional,"Paullinia cupana (guarana) seed extract 22% caffeine: 227 mg; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin); Ginger (Zingiber officinale): 250 mg dried powder at headache onset; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside","guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
-NM-B02411,brand_product,Treo (acetylsalicylic acid 500 mg + caffeine 50 mg),Treo,WHO-DDD-list,N02BA51,functional,,
-NM-C00263,combination,paracetamol 250 mg + acetylsalicylic acid 250 mg + caffeine 50 mg,,,N02BE51,functional,"Paullinia cupana (guarana) seed extract 22% caffeine: 227 mg; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin); Ginger (Zingiber officinale): 250 mg dried powder at headache onset; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside","guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
-NM-B02412,brand_product,Paralen (paracetamol 250 mg + acetylsalicylic acid 250 mg + caffeine 50 mg),Paralen,WHO-DDD-list,N02BE51,functional,,
-NM-C00264,combination,paracetamol 500 mg + caffeine 65 mg,,,N02BE51,functional,"Paullinia cupana (guarana) seed extract 22% caffeine: 295 mg; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin); Ginger (Zingiber officinale): 250 mg dried powder at headache onset; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside","guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
-NM-B02413,brand_product,"Arax Extra®, ParacetDuo, Beechams Cold Relief (paracetamol 500 mg + caffeine 65 mg)","Arax Extra®, ParacetDuo, Beechams Cold Relief",WHO-DDD-list,N02BE51,functional,,
-NM-C00265,combination,paracetamol 1000 mg + caffeine 130 mg,,,N02BE51,functional,"Paullinia cupana (guarana) seed extract 22% caffeine: 591 mg; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin); Ginger (Zingiber officinale): 250 mg dried powder at headache onset; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside","guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
-NM-B02414,brand_product,"Arax Extra®, ParacetDuo, Beechams Cold Relief (paracetamol 1000 mg + caffeine 130 mg)","Arax Extra®, ParacetDuo, Beechams Cold Relief",WHO-DDD-list,N02BE51,functional,,
-NM-C00266,combination,paracetamol 1000 mg + 300 mg ibuprofen per vial 300 mg,,,N02BE51,functional,"Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin); Ginger (Zingiber officinale): 250 mg dried powder at headache onset; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside",
-NM-B02415,brand_product,Comboval (paracetamol 1000 mg + 300 mg ibuprofen per vial 300 mg),Comboval,WHO-DDD-list,N02BE51,functional,,
-NM-C00267,combination,delta-9-tetrahydrocannabinol (THC) 2.7 mg + cannabidiol (CBD) 2.5 mg,,,N02BG10,do_not_substitute,,
-NM-B02416,brand_product,Sativex (delta-9-tetrahydrocannabinol (THC) 2.7 mg + cannabidiol (CBD) 2.5 mg),Sativex,WHO-DDD-list,N02BG10,do_not_substitute,,
-NM-C00268,combination,melitracen 10 mg + flupentixol 0.5 mg,,,N06CA02,do_not_substitute,,"St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
-NM-B02417,brand_product,Deanxit (melitracen 10 mg + flupentixol 0.5 mg),Deanxit,WHO-DDD-list,N06CA02,do_not_substitute,,
-NM-C00269,combination,fluoxetine 25 mg + olanzapine 3 mg,,,N06CA03,do_not_substitute,,"St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
-NM-B02418,brand_product,Symbyax (fluoxetine 25 mg + olanzapine 3 mg),Symbyax,WHO-DDD-list,N06CA03,do_not_substitute,,
-NM-C00270,combination,fluoxetine 25 mg + olanzapine 6 mg,,,N06CA03,do_not_substitute,,"St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
-NM-B02419,brand_product,Symbyax (fluoxetine 25 mg + olanzapine 6 mg),Symbyax,WHO-DDD-list,N06CA03,do_not_substitute,,
-NM-C00271,combination,fluoxetine 25 mg + olanzapine 12 mg,,,N06CA03,do_not_substitute,,"St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
-NM-B02420,brand_product,Symbyax (fluoxetine 25 mg + olanzapine 12 mg),Symbyax,WHO-DDD-list,N06CA03,do_not_substitute,,
-NM-C00272,combination,fluoxetine 50 mg + olanzapine 6 mg,,,N06CA03,do_not_substitute,,"St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
-NM-B02421,brand_product,Symbyax (fluoxetine 50 mg + olanzapine 6 mg),Symbyax,WHO-DDD-list,N06CA03,do_not_substitute,,
-NM-C00273,combination,fluoxetine 50 mg + olanzapine 12 mg,,,N06CA03,do_not_substitute,,"St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
-NM-B02422,brand_product,Symbyax (fluoxetine 50 mg + olanzapine 12 mg),Symbyax,WHO-DDD-list,N06CA03,do_not_substitute,,
-NM-C00274,combination,glycopyrronium 0.5 mg + neostigmine 2.5 mg,,,N07AA51,do_not_substitute,,
-NM-B02423,brand_product,Robinul-Neostigmine (glycopyrronium 0.5 mg + neostigmine 2.5 mg),Robinul-Neostigmine,WHO-DDD-list,N07AA51,do_not_substitute,,
-NM-C00275,combination,sodium phenylbutyrate 3 g + ursodoxicoltaurine 1 g,,,N07XX19,do_not_substitute,,
-NM-B02424,brand_product,Albrioza/Relyvrio (sodium phenylbutyrate 3 g + ursodoxicoltaurine 1 g),Albrioza/Relyvrio,WHO-DDD-list,N07XX19,do_not_substitute,,
-NM-C00276,combination,tilbroquinol 0.2 g + and tiliquinol 0.1 g,,,P01AA30,do_not_substitute,,
-NM-B02425,brand_product,Interix (tilbroquinol 0.2 g + and tiliquinol 0.1 g),Interix,WHO-DDD-list,P01AA30,do_not_substitute,,
-NM-C00277,combination,metronidazole 0.4 g + furazolidone 0.1 g,,,P01AB51,do_not_substitute,,
-NM-B02426,brand_product,Metrolex-F (metronidazole 0.4 g + furazolidone 0.1 g),Metrolex-F,WHO-DDD-list,P01AB51,do_not_substitute,,
-NM-C00278,combination,metronidazole 0.4 g + diloxanide 0.5 g,,,P01AB52,do_not_substitute,,
-NM-B02427,brand_product,Entamizole DS (metronidazole 0.4 g + diloxanide 0.5 g),Entamizole DS,WHO-DDD-list,P01AB52,do_not_substitute,,
-NM-C00279,combination,metronidazole 0.2 g + diloxanide 0.25 g,,,P01AB52,do_not_substitute,,
-NM-B02428,brand_product,Entamizole (metronidazole 0.2 g + diloxanide 0.25 g),Entamizole,WHO-DDD-list,P01AB52,do_not_substitute,,
-NM-C00280,combination,metronidazole 0.1 g + diloxanide 0.125 g + 5 ml,,,P01AB52,do_not_substitute,,
-NM-B02429,brand_product,Entamizole (metronidazole 0.1 g + diloxanide 0.125 g + 5 ml),Entamizole,WHO-DDD-list,P01AB52,do_not_substitute,,
-NM-C00281,combination,atovaquone 0.25 g + proguanil hydrochloride 0.1 g,,,P01BB51,do_not_substitute,,
-NM-B02430,brand_product,Malarone (atovaquone 0.25 g + proguanil hydrochloride 0.1 g),Malarone,WHO-DDD-list,P01BB51,do_not_substitute,,
-NM-C00282,combination,atovaquone 62.5 mg + proguanil hydrochloride 25 mg,,,P01BB51,do_not_substitute,,
-NM-B02431,brand_product,Malarone junior (atovaquone 62.5 mg + proguanil hydrochloride 25 mg),Malarone junior,WHO-DDD-list,P01BB51,do_not_substitute,,
-NM-C00283,combination,proguanil 0.2 g + chloroquine 0.1 g,,,P01BB52,do_not_substitute,,
-NM-B02432,brand_product,Savarine (proguanil 0.2 g + chloroquine 0.1 g),Savarine,WHO-DDD-list,P01BB52,do_not_substitute,,
-NM-C00284,combination,artesunate 0.6 g + mefloquine 0.75 g,,,P01BF02,do_not_substitute,,
-NM-B02433,brand_product,Artequin (artesunate 0.6 g + mefloquine 0.75 g),Artequin,WHO-DDD-list,P01BF02,do_not_substitute,,
-NM-C00285,combination,artesunate 0.3 g + mefloquine 0.375 g,,,P01BF02,do_not_substitute,,
-NM-B02434,brand_product,Artequin (artesunate 0.3 g + mefloquine 0.375 g),Artequin,WHO-DDD-list,P01BF02,do_not_substitute,,
-NM-C00286,combination,artesunate 50 mg + mefloquine 0.125 g,,,P01BF02,do_not_substitute,,
-NM-B02435,brand_product,Artequin pediatrique (artesunate 50 mg + mefloquine 0.125 g),Artequin pediatrique,WHO-DDD-list,P01BF02,do_not_substitute,,
-NM-C00287,combination,artesunate 25 mg + amodiaquine 67.5 mg,,,P01BF03,do_not_substitute,,
-NM-B02436,brand_product,Coarsucam (artesunate 25 mg + amodiaquine 67.5 mg),Coarsucam,WHO-DDD-list,P01BF03,do_not_substitute,,
-NM-C00288,combination,artesunate 50 mg + amodiaquine 0.135 g,,,P01BF03,do_not_substitute,,
-NM-B02437,brand_product,Coarsucam (artesunate 50 mg + amodiaquine 0.135 g),Coarsucam,WHO-DDD-list,P01BF03,do_not_substitute,,
-NM-C00289,combination,artesunate 0.1 g + amodiaquine 0.27 g,,,P01BF03,do_not_substitute,,
-NM-B02438,brand_product,Coarsucam (artesunate 0.1 g + amodiaquine 0.27 g),Coarsucam,WHO-DDD-list,P01BF03,do_not_substitute,,
-NM-C00290,combination,artesunate 0.2 g + sulfalene 0.5 g + pyrimethamine 25 mg,,,P01BF04,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02439,brand_product,Asu-Denk fixed dose / Co-Arinate Adulte (artesunate 0.2 g + sulfalene 0.5 g + pyrimethamine 25 mg),Asu-Denk fixed dose / Co-Arinate Adulte,WHO-DDD-list,P01BF04,do_not_substitute,,
-NM-C00291,combination,artesunate 0.1 g + sulfalene 0.25 g + pyrimethamine 12.5 mg,,,P01BF04,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
-NM-B02440,brand_product,Co-Arinate Enfant (artesunate 0.1 g + sulfalene 0.25 g + pyrimethamine 12.5 mg),Co-Arinate Enfant,WHO-DDD-list,P01BF04,do_not_substitute,,
-NM-C00292,combination,artenimol (dihydroartemisinin) 20 mg + piperaquine 160 mg,,,P01BF05,do_not_substitute,,
-NM-B02441,brand_product,Eurartesim (artenimol (dihydroartemisinin) 20 mg + piperaquine 160 mg),Eurartesim,WHO-DDD-list,P01BF05,do_not_substitute,,
-NM-C00293,combination,artenimol (dihydroartemisinin) 40 mg + piperaquine 320 mg,,,P01BF05,do_not_substitute,,
-NM-B02442,brand_product,Eurartesim (artenimol (dihydroartemisinin) 40 mg + piperaquine 320 mg),Eurartesim,WHO-DDD-list,P01BF05,do_not_substitute,,
-NM-C00294,combination,artemisinin 62.5 mg + piperaquine 0.375 g,,,P01BF07,do_not_substitute,,
-NM-B02443,brand_product,Artequick (artemisinin 62.5 mg + piperaquine 0.375 g),Artequick,WHO-DDD-list,P01BF07,do_not_substitute,,
-NM-C00295,combination,artemisinin 0.125 g + naphthoquine 50 mg,,,P01BF08,do_not_substitute,,
-NM-B02444,brand_product,Arco (artemisinin 0.125 g + naphthoquine 50 mg),Arco,WHO-DDD-list,P01BF08,do_not_substitute,,
-NM-C00296,combination,artesunate 60 mg + sulfadoxine 0.5 g + pyrimethamine 25 mg,,,P01BF09,do_not_substitute,,
-NM-B02445,brand_product,Alaxin plus (artesunate 60 mg + sulfadoxine 0.5 g + pyrimethamine 25 mg),Alaxin plus,WHO-DDD-list,P01BF09,do_not_substitute,,
-NM-C00297,combination,fluticasone propionate 50 mcg + azelastine 137 mcg,,,R01AD58,functional,"1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)): 200 mg 3 times daily; Butterbur (PA-free extract) (Petasites hybridus): Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily",
-NM-B02446,brand_product,Dymista (fluticasone propionate 50 mcg + azelastine 137 mcg),Dymista,WHO-DDD-list,R01AD58,functional,,
-NM-C00298,combination,mometasone 25 mcg + 600 mcg olopatadine 600 mcg,,,R01AD59,functional,"1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)): 200 mg 3 times daily; Butterbur (PA-free extract) (Petasites hybridus): Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily",
-NM-B02447,brand_product,Ryaltris (mometasone 25 mcg + 600 mcg olopatadine 600 mcg),Ryaltris,WHO-DDD-list,R01AD59,functional,,
-NM-C00299,combination,salmeterol 50 mcg + fluticasone 0.1 mg,,,R03AK06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02448,brand_product,Seretide (salmeterol 50 mcg + fluticasone 0.1 mg),Seretide,WHO-DDD-list,R03AK06,do_not_substitute,,
-NM-C00300,combination,salmeterol 50 mcg + fluticasone 0.25 mg,,,R03AK06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02449,brand_product,Seretide (salmeterol 50 mcg + fluticasone 0.25 mg),Seretide,WHO-DDD-list,R03AK06,do_not_substitute,,
-NM-C00301,combination,salmeterol 50 mcg + fluticasone 0.5 mg,,,R03AK06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02450,brand_product,Seretide (salmeterol 50 mcg + fluticasone 0.5 mg),Seretide,WHO-DDD-list,R03AK06,do_not_substitute,,
-NM-C00302,combination,salmeterol 25 mcg + fluticasone 50 mcg,,,R03AK06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02451,brand_product,Seretide (salmeterol 25 mcg + fluticasone 50 mcg),Seretide,WHO-DDD-list,R03AK06,do_not_substitute,,
-NM-C00303,combination,salmeterol 25 mcg + fluticasone 0.125 mg,,,R03AK06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02452,brand_product,Seretide (salmeterol 25 mcg + fluticasone 0.125 mg),Seretide,WHO-DDD-list,R03AK06,do_not_substitute,,
-NM-C00304,combination,salmeterol 25 mcg + fluticasone 0.25 mg,,,R03AK06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02453,brand_product,Seretide (salmeterol 25 mcg + fluticasone 0.25 mg),Seretide,WHO-DDD-list,R03AK06,do_not_substitute,,
-NM-C00305,combination,formoterol 4.5 mcg + budesonide 80 mcg,,,R03AK07,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02454,brand_product,Symbicort mite (formoterol 4.5 mcg + budesonide 80 mcg),Symbicort mite,WHO-DDD-list,R03AK07,do_not_substitute,,
-NM-C00306,combination,formoterol 4.5 mcg + budesonide 0.16 mg,,,R03AK07,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02455,brand_product,Symbicort (formoterol 4.5 mcg + budesonide 0.16 mg),Symbicort,WHO-DDD-list,R03AK07,do_not_substitute,,
-NM-C00307,combination,formoterol 9 mcg + budesonide 0.32 mg,,,R03AK07,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02456,brand_product,Symbicort forte (formoterol 9 mcg + budesonide 0.32 mg),Symbicort forte,WHO-DDD-list,R03AK07,do_not_substitute,,
-NM-C00308,combination,formoterol 6 mcg + beclometasone 0.1 mg,,,R03AK08,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02457,brand_product,Foster (formoterol 6 mcg + beclometasone 0.1 mg),Foster,WHO-DDD-list,R03AK08,do_not_substitute,,
-NM-C00309,combination,formoterol 6 mcg + beclometasone 0.2 mg,,,R03AK08,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02458,brand_product,Foster / Fostair (formoterol 6 mcg + beclometasone 0.2 mg),Foster / Fostair,WHO-DDD-list,R03AK08,do_not_substitute,,
-NM-C00310,combination,fluticasone furoate 92 mcg + vilanterol 22 mcg,,,R03AK10,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02459,brand_product,Relvar Ellipta (fluticasone furoate 92 mcg + vilanterol 22 mcg),Relvar Ellipta,WHO-DDD-list,R03AK10,do_not_substitute,,
-NM-C00311,combination,fluticasone furoate 100 mcg + vilanterol 25 mcg,,,R03AK10,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02460,brand_product,Breo Ellipta (fluticasone furoate 100 mcg + vilanterol 25 mcg),Breo Ellipta,WHO-DDD-list,R03AK10,do_not_substitute,,
-NM-C00312,combination,fluticasone furoate 184 mcg + vilanterol 22 mcg,,,R03AK10,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02461,brand_product,Relvar Ellipta (fluticasone furoate 184 mcg + vilanterol 22 mcg),Relvar Ellipta,WHO-DDD-list,R03AK10,do_not_substitute,,
-NM-C00313,combination,fluticasone furoate 200 mcg + vilanterol 25 mcg,,,R03AK10,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02462,brand_product,Breo Ellipta (fluticasone furoate 200 mcg + vilanterol 25 mcg),Breo Ellipta,WHO-DDD-list,R03AK10,do_not_substitute,,
-NM-C00314,combination,formoterol 5 mcg + fluticasone 50 mcg,,,R03AK11,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02463,brand_product,Flutiform/ Iffeza (formoterol 5 mcg + fluticasone 50 mcg),Flutiform/ Iffeza,WHO-DDD-list,R03AK11,do_not_substitute,,
-NM-C00315,combination,formoterol 5 mcg + fluticasone 125 mcg,,,R03AK11,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02464,brand_product,Flutiform/ Iffeza (formoterol 5 mcg + fluticasone 125 mcg),Flutiform/ Iffeza,WHO-DDD-list,R03AK11,do_not_substitute,,
-NM-C00316,combination,formoterol 10 mcg + fluticasone 250 mcg,,,R03AK11,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02465,brand_product,Flutiform/ Iffeza (formoterol 10 mcg + fluticasone 250 mcg),Flutiform/ Iffeza,WHO-DDD-list,R03AK11,do_not_substitute,,
-NM-C00317,combination,salbutamol 100 mcg + beclometasone 250 mcg,,,R03AK13,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02466,brand_product,Clenil Compositum (salbutamol 100 mcg + beclometasone 250 mcg),Clenil Compositum,WHO-DDD-list,R03AK13,do_not_substitute,,
-NM-C00318,combination,salbutamol 100 mcg + beclometasone 50 mcg,,,R03AK13,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02467,brand_product,Clenil Compositum (salbutamol 100 mcg + beclometasone 50 mcg),Clenil Compositum,WHO-DDD-list,R03AK13,do_not_substitute,,
-NM-C00319,combination,salbutamol 1.6 mg + beclometasone 0.8 mg,,,R03AK13,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02468,brand_product,Clenil Compositum (salbutamol 1.6 mg + beclometasone 0.8 mg),Clenil Compositum,WHO-DDD-list,R03AK13,do_not_substitute,,
-NM-C00320,combination,indacaterol 125 mcg + mometasone 62.5 mcg,,,R03AK14,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02469,brand_product,Bemrist Breezhaler (indacaterol 125 mcg + mometasone 62.5 mcg),Bemrist Breezhaler,WHO-DDD-list,R03AK14,do_not_substitute,,
-NM-C00321,combination,indacaterol 125 mcg + mometasone 127.5 mcg,,,R03AK14,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02470,brand_product,Bemrist Breezhaler (indacaterol 125 mcg + mometasone 127.5 mcg),Bemrist Breezhaler,WHO-DDD-list,R03AK14,do_not_substitute,,
-NM-C00322,combination,indacaterol 125 mcg + mometasone 260 mcg,,,R03AK14,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02471,brand_product,Bemrist Breezhaler (indacaterol 125 mcg + mometasone 260 mcg),Bemrist Breezhaler,WHO-DDD-list,R03AK14,do_not_substitute,,
-NM-C00323,combination,fenoterol 50 mcg + ipratropium bromide 20 mcg,,,R03AL01,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02472,brand_product,Berodual (fenoterol 50 mcg + ipratropium bromide 20 mcg),Berodual,WHO-DDD-list,R03AL01,do_not_substitute,,
-NM-C00324,combination,fenoterol 1.25 mg + ipratropium bromide 0.5 mg,,,R03AL01,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02473,brand_product,"Duovent UDVs , Berodual (fenoterol 1.25 mg + ipratropium bromide 0.5 mg)","Duovent UDVs , Berodual",WHO-DDD-list,R03AL01,do_not_substitute,,
-NM-C00325,combination,fenoterol 0.5 mg + ipratropium bromide 0.25 mg,,,R03AL01,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02474,brand_product,Berodual (fenoterol 0.5 mg + ipratropium bromide 0.25 mg),Berodual,WHO-DDD-list,R03AL01,do_not_substitute,,
-NM-C00326,combination,salbutamol 0.12 mg + ipratropium bromide 20 mcg,,,R03AL02,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02475,brand_product,Combivent (salbutamol 0.12 mg + ipratropium bromide 20 mcg),Combivent,WHO-DDD-list,R03AL02,do_not_substitute,,
-NM-C00327,combination,salbutamol 2.5 mg + ipratropium bromide 0.5 mg + vial:2.5 ml,,,R03AL02,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02476,brand_product,Combivent Unit Dose (salbutamol 2.5 mg + ipratropium bromide 0.5 mg + vial:2.5 ml),Combivent Unit Dose,WHO-DDD-list,R03AL02,do_not_substitute,,
-NM-C00328,combination,vilanterol 22 mcg + umeclidinium 55 mcg,,,R03AL03,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02477,brand_product,Anoro/Laventair (vilanterol 22 mcg + umeclidinium 55 mcg),Anoro/Laventair,WHO-DDD-list,R03AL03,do_not_substitute,,
-NM-C00329,combination,vilanterol 25 mcg + umeclidinium 62.5 mcg,,,R03AL03,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02478,brand_product,Anoro Ellipta (vilanterol 25 mcg + umeclidinium 62.5 mcg),Anoro Ellipta,WHO-DDD-list,R03AL03,do_not_substitute,,
-NM-C00330,combination,indacaterol 85 mcg + glycopyrronium bromide 43 mcg,,,R03AL04,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02479,brand_product,Ultibro Breezhaler (indacaterol 85 mcg + glycopyrronium bromide 43 mcg),Ultibro Breezhaler,WHO-DDD-list,R03AL04,do_not_substitute,,
-NM-C00331,combination,formoterol 12 mcg + aclidinium bromide 340 mcg,,,R03AL05,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02480,brand_product,Duaklir Genuair (formoterol 12 mcg + aclidinium bromide 340 mcg),Duaklir Genuair,WHO-DDD-list,R03AL05,do_not_substitute,,
-NM-C00332,combination,olodaterol 2.5 mcg + tiotropium bromide 2.5 mcg,,,R03AL06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02481,brand_product,Spiolto / Stiolto Respimat (olodaterol 2.5 mcg + tiotropium bromide 2.5 mcg),Spiolto / Stiolto Respimat,WHO-DDD-list,R03AL06,do_not_substitute,,
-NM-C00333,combination,formoterol 5 mcg + glycopyrronium bromide 9 mcg,,,R03AL07,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02482,brand_product,Bevespi Aerosphere (formoterol 5 mcg + glycopyrronium bromide 9 mcg),Bevespi Aerosphere,WHO-DDD-list,R03AL07,do_not_substitute,,
-NM-C00334,combination,vilanterol 22 mcg + umeclidinium bromide 55 mcg + fluticasone furoate 92 mcg,,,R03AL08,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02483,brand_product,Trelegy Ellipta (vilanterol 22 mcg + umeclidinium bromide 55 mcg + fluticasone furoate 92 mcg),Trelegy Ellipta,WHO-DDD-list,R03AL08,do_not_substitute,,
-NM-C00335,combination,formoterol 5 mcg + glycopyrronium 9 mcg + beclometasone 87 mcg,,,R03AL09,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02484,brand_product,Trimbow (formoterol 5 mcg + glycopyrronium 9 mcg + beclometasone 87 mcg),Trimbow,WHO-DDD-list,R03AL09,do_not_substitute,,
-NM-C00336,combination,formoterol 5 mcg + glycopyrronium 9 mcg + beclometasone 172 mcg,,,R03AL09,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02485,brand_product,Trimbow (formoterol 5 mcg + glycopyrronium 9 mcg + beclometasone 172 mcg),Trimbow,WHO-DDD-list,R03AL09,do_not_substitute,,
-NM-C00337,combination,formoterol 5 mcg + glycopyrronium bromide 9 mcg + budesonide 160 mg,,,R03AL11,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02486,brand_product,Breztri /Trixeo (formoterol 5 mcg + glycopyrronium bromide 9 mcg + budesonide 160 mg),Breztri /Trixeo,WHO-DDD-list,R03AL11,do_not_substitute,,
-NM-C00338,combination,indacaterol 114 mcg + glycopyrronium bromide 46 mcg + mometasone 136 mcg,,,R03AL12,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
-NM-B02487,brand_product,Enerzair Breezhaler (indacaterol 114 mcg + glycopyrronium bromide 46 mcg + mometasone 136 mcg),Enerzair Breezhaler,WHO-DDD-list,R03AL12,do_not_substitute,,
-NM-C00339,combination,doxylamine 10 mg + pyridoxine (vit B6) 10 mg,,,R06AA59,no_equivalent,,
-NM-B02488,brand_product,Xonvea (doxylamine 10 mg + pyridoxine (vit B6) 10 mg),Xonvea,WHO-DDD-list,R06AA59,no_equivalent,,
-NM-C00340,combination,doxylamine 20 mg + pyridoxine (vit B6) 20 mg,,,R06AA59,no_equivalent,,
-NM-B02489,brand_product,Embagyn (doxylamine 20 mg + pyridoxine (vit B6) 20 mg),Embagyn,WHO-DDD-list,R06AA59,no_equivalent,,
-NM-C00341,combination,ivacaftor 125 mg + lumacaftor 200 mg,,,R07AX30,do_not_substitute,,
-NM-B02490,brand_product,Orkambi (ivacaftor 125 mg + lumacaftor 200 mg),Orkambi,WHO-DDD-list,R07AX30,do_not_substitute,,
-NM-C00342,combination,ivacaftor 125 mg + lumacaftor 100 mg,,,R07AX30,do_not_substitute,,
-NM-B02491,brand_product,Orkambi (ivacaftor 125 mg + lumacaftor 100 mg),Orkambi,WHO-DDD-list,R07AX30,do_not_substitute,,
-NM-C00343,combination,ivacaftor 125 mg + lumacaftor 100 mg,,,R07AX30,do_not_substitute,,
-NM-B02492,brand_product,Orkambi (ivacaftor 125 mg + lumacaftor 100 mg),Orkambi,WHO-DDD-list,R07AX30,do_not_substitute,,
-NM-C00344,combination,ivacaftor 188 mg + lumacaftor 150 mg,,,R07AX30,do_not_substitute,,
-NM-B02493,brand_product,Orkambi (ivacaftor 188 mg + lumacaftor 150 mg),Orkambi,WHO-DDD-list,R07AX30,do_not_substitute,,
-NM-C00345,combination,ivacaftor 94 mg + lumacaftor 75 mg,,,R07AX30,do_not_substitute,,
-NM-B02494,brand_product,Orkambi (ivacaftor 94 mg + lumacaftor 75 mg),Orkambi,WHO-DDD-list,R07AX30,do_not_substitute,,
-NM-C00346,combination,ivacaftor 75 mg + tezacaftor 50 mg,,,R07AX31,do_not_substitute,,
-NM-B02495,brand_product,Symkevi (ivacaftor 75 mg + tezacaftor 50 mg),Symkevi,WHO-DDD-list,R07AX31,do_not_substitute,,
-NM-C00347,combination,ivacaftor 150 mg + tezacaftor 100 mg,,,R07AX31,do_not_substitute,,
-NM-B02496,brand_product,Symkevi (ivacaftor 150 mg + tezacaftor 100 mg),Symkevi,WHO-DDD-list,R07AX31,do_not_substitute,,
-NM-C00348,combination,ivacaftor 75 mg + tezacaftor 50 mg + elexacaftor 100 mg,,,R07AX32,do_not_substitute,,
-NM-B02497,brand_product,Kaftrio (ivacaftor 75 mg + tezacaftor 50 mg + elexacaftor 100 mg),Kaftrio,WHO-DDD-list,R07AX32,do_not_substitute,,
-NM-C00349,combination,ivacaftor 37.5 mg + tezacaftor 25 mg + elexacaftor 50 mg,,,R07AX32,do_not_substitute,,
-NM-B02498,brand_product,Kaftrio (ivacaftor 37.5 mg + tezacaftor 25 mg + elexacaftor 50 mg),Kaftrio,WHO-DDD-list,R07AX32,do_not_substitute,,
-NM-C00350,combination,ivacaftor 60 mg + tezacaftor 40 mg + elexacaftor 80 mg,,,R07AX32,do_not_substitute,,
-NM-B02499,brand_product,Kaftrio (ivacaftor 60 mg + tezacaftor 40 mg + elexacaftor 80 mg),Kaftrio,WHO-DDD-list,R07AX32,do_not_substitute,,
-NM-C00351,combination,ivacaftor 75 mg + tezacaftor 50 mg + elexacaftor 100 mg,,,R07AX32,do_not_substitute,,
-NM-B02500,brand_product,Kaftrio (ivacaftor 75 mg + tezacaftor 50 mg + elexacaftor 100 mg),Kaftrio,WHO-DDD-list,R07AX32,do_not_substitute,,
-NM-C00352,combination,calcium acetate 435 mg + magnesium carbonate 235 mg,,,V03AE04,do_not_substitute,,peppermint oil (relaxes oesophageal sphincter - worsens reflux)
-NM-B02501,brand_product,Osvaren (calcium acetate 435 mg + magnesium carbonate 235 mg),Osvaren,WHO-DDD-list,V03AE04,do_not_substitute,,
+NM-C00119,combination,phentermine 3.75 mg + topiramate 23 mg,,,A08AA51,do_not_substitute,,green tea extract capsules (hepatotoxicity); Garcinia cambogia (hepatotoxicity); ephedra (banned); 'herbal slimming' products (often adulterated with sibutramine)
+NM-B02268,brand_product,Qsiva (phentermine 3.75 mg + topiramate 23 mg),Qsiva,WHO-DDD-list,A08AA51,do_not_substitute,,
+NM-C00120,combination,phentermine 7.5 mg + topiramate 46 mg,,,A08AA51,do_not_substitute,,green tea extract capsules (hepatotoxicity); Garcinia cambogia (hepatotoxicity); ephedra (banned); 'herbal slimming' products (often adulterated with sibutramine)
+NM-B02269,brand_product,Qsiva (phentermine 7.5 mg + topiramate 46 mg),Qsiva,WHO-DDD-list,A08AA51,do_not_substitute,,
+NM-C00121,combination,phentermine 11.25 mg + topiramate 69 mg,,,A08AA51,do_not_substitute,,green tea extract capsules (hepatotoxicity); Garcinia cambogia (hepatotoxicity); ephedra (banned); 'herbal slimming' products (often adulterated with sibutramine)
+NM-B02270,brand_product,Qsiva (phentermine 11.25 mg + topiramate 69 mg),Qsiva,WHO-DDD-list,A08AA51,do_not_substitute,,
+NM-C00122,combination,phentermine 15 mg + topiramate 92 mg,,,A08AA51,do_not_substitute,,green tea extract capsules (hepatotoxicity); Garcinia cambogia (hepatotoxicity); ephedra (banned); 'herbal slimming' products (often adulterated with sibutramine)
+NM-B02271,brand_product,Qsiva (phentermine 15 mg + topiramate 92 mg),Qsiva,WHO-DDD-list,A08AA51,do_not_substitute,,
+NM-C00123,combination,bupropion 90 mg + naltrexone 8 mg,,,A08AA62,do_not_substitute,,St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); kudzu self-treatment
+NM-B02272,brand_product,"Mysimba, Contrave (bupropion 90 mg + naltrexone 8 mg)","Mysimba, Contrave",WHO-DDD-list,A08AA62,do_not_substitute,,
+NM-C00124,combination,Ca2+ 0.5 g + colecalciferol 440 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 440 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
+NM-B02273,brand_product,Cacit Vitamine D3 (Ca2+ 0.5 g + colecalciferol 440 IU),Cacit Vitamine D3,WHO-DDD-list,A12AX,functional,,
+NM-C00125,combination,Ca2+ 1 g + colecalciferol 880 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 880 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
+NM-B02274,brand_product,Cacit Vitamine D3 (Ca2+ 1 g + colecalciferol 880 IU),Cacit Vitamine D3,WHO-DDD-list,A12AX,functional,,
+NM-C00126,combination,Ca2+ 0.5 g + colecalciferol 200 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 200 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
+NM-B02275,brand_product,Calcichew D3 mite (Ca2+ 0.5 g + colecalciferol 200 IU),Calcichew D3 mite,WHO-DDD-list,A12AX,functional,,
+NM-C00127,combination,Ca2+ 0.5 g + colecalciferol 400 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 400 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
+NM-B02276,brand_product,Calcichew D3 (Ca2+ 0.5 g + colecalciferol 400 IU),Calcichew D3,WHO-DDD-list,A12AX,functional,,
+NM-C00128,combination,Ca2+ 1 g + colecalciferol 800 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 800 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
+NM-B02277,brand_product,Calcichew D3 (Ca2+ 1 g + colecalciferol 800 IU),Calcichew D3,WHO-DDD-list,A12AX,functional,,
+NM-C00129,combination,Ca2+ 0.5 g + colecalciferol 800 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 800 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
+NM-B02278,brand_product,Calcichew D3 forte (Ca2+ 0.5 g + colecalciferol 800 IU),Calcichew D3 forte,WHO-DDD-list,A12AX,functional,,
+NM-C00130,combination,ca2+ 0.6 g + colecalciferol 400 IU,,,A12AX,functional,Lichen (Cladonia spp.) vitamin D3: 400 IU; Calcified red algae calcium (Lithothamnion spp. (red algae)): dose calculated from target calcium,
+NM-B02279,brand_product,Caltrate (ca2+ 0.6 g + colecalciferol 400 IU),Caltrate,WHO-DDD-list,A12AX,functional,,
+NM-C00131,combination,potassium 8 mEq (potassium citrate 282 mg + potassium hydrogen carbonate 527 mg,,,A12BA30,do_not_substitute,,
+NM-B02280,brand_product,Sibnayal (potassium 8 mEq (potassium citrate 282 mg + potassium hydrogen carbonate 527 mg),Sibnayal,WHO-DDD-list,A12BA30,do_not_substitute,,
+NM-C00132,combination,potassium 24 mEq (potassium citrate 847 mg + potassium hydrogen carbonate 1582 mg,,,A12BA30,do_not_substitute,,
+NM-B02281,brand_product,Sibnayal (potassium 24 mEq (potassium citrate 847 mg + potassium hydrogen carbonate 1582 mg),Sibnayal,WHO-DDD-list,A12BA30,do_not_substitute,,
+NM-C00133,combination,dipyridamole 0.2 g + acetylsalicylic acid 25 mg,,,B01AC30,do_not_substitute,,ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin
+NM-B02282,brand_product,Asasantin Retard (dipyridamole 0.2 g + acetylsalicylic acid 25 mg),Asasantin Retard,WHO-DDD-list,B01AC30,do_not_substitute,,
+NM-C00134,combination,clopidogrel 75 mg + acetylsalicylic acid 75 mg,,,B01AC30,do_not_substitute,,ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin
+NM-B02283,brand_product,DuoPlavin (clopidogrel 75 mg + acetylsalicylic acid 75 mg),DuoPlavin,WHO-DDD-list,B01AC30,do_not_substitute,,
+NM-C00135,combination,clopidogrel 75 mg + acetylsalicylic acid 100 mg,,,B01AC30,do_not_substitute,,ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin
+NM-B02284,brand_product,DuoPlavin (clopidogrel 75 mg + acetylsalicylic acid 100 mg),DuoPlavin,WHO-DDD-list,B01AC30,do_not_substitute,,
+NM-C00136,combination,acetylsalicylic acid 81 mg + esomeprazole 20 mg,,,B01AC56,do_not_substitute,,ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin
+NM-B02285,brand_product,Axanum (acetylsalicylic acid 81 mg + esomeprazole 20 mg),Axanum,WHO-DDD-list,B01AC56,do_not_substitute,,
+NM-C00137,combination,macitentan 10 mg + tadalafil 40 mg,,,C02KX54,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); 'herbal' erection supplements - frequently adulterated with undeclared sildenafil/tadalafil
+NM-B02286,brand_product,Opsynvi/Yuvanci (macitentan 10 mg + tadalafil 40 mg),Opsynvi/Yuvanci,WHO-DDD-list,C02KX54,do_not_substitute,,
+NM-C00138,combination,conjugated estrogens 0.45 mg + bazedoxifene 20 mg,,,G03CC07,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
+NM-B02287,brand_product,Duavive/Duavee (conjugated estrogens 0.45 mg + bazedoxifene 20 mg),Duavive/Duavee,WHO-DDD-list,G03CC07,do_not_substitute,,
+NM-C00139,combination,follitropin alfa 150 IU + lutropin alfa 75 IU,,,G03GA30,do_not_substitute,,
+NM-B02288,brand_product,Pergoveris (follitropin alfa 150 IU + lutropin alfa 75 IU),Pergoveris,WHO-DDD-list,G03GA30,do_not_substitute,,
+NM-C00140,combination,cyproterone 2 mg + ethinylestradiol 35 mcg,,,G03HB01,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
+NM-B02289,brand_product,Diane (cyproterone 2 mg + ethinylestradiol 35 mcg),Diane,WHO-DDD-list,G03HB01,do_not_substitute,,
+NM-C00141,combination,papaverine 15 mg + phentolamine 0.5 mg,,,G04BE30,no_equivalent,,'herbal' erection supplements - frequently adulterated with undeclared sildenafil/tadalafil; ginkgo; garlic (supplement doses); ginger (>2 g/day)
+NM-B02290,brand_product,Androskat (papaverine 15 mg + phentolamine 0.5 mg),Androskat,WHO-DDD-list,G04BE30,no_equivalent,,
+NM-C00142,combination,phentolamine 1 mg + aviptadil 25 mcg,,,G04BE30,no_equivalent,,ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin
+NM-B02291,brand_product,Invicorp (phentolamine 1 mg + aviptadil 25 mcg),Invicorp,WHO-DDD-list,G04BE30,no_equivalent,,
+NM-C00143,combination,phentolamine 2 mg + aviptadil 25 mcg,,,G04BE30,no_equivalent,,ginkgo; garlic (supplement doses); ginger (>2 g/day); turmeric/curcumin
+NM-B02292,brand_product,Invicorp (phentolamine 2 mg + aviptadil 25 mcg),Invicorp,WHO-DDD-list,G04BE30,no_equivalent,,
+NM-C00144,combination,tamsulosin 0.4 mg + dutasteride 0.5 mg,,,G04CA52,supervised_alternative,Pumpkin seed (Cucurbita pepo): 10 g seed daily; Nettle root (Urtica dioica): 300–600 mg/day (often with saw palmetto); Pygeum (African cherry) (Prunus africana): 100 mg once daily; Saw palmetto (Serenoa repens): 320 mg once daily,
+NM-B02293,brand_product,Combodart (tamsulosin 0.4 mg + dutasteride 0.5 mg),Combodart,WHO-DDD-list,G04CA52,supervised_alternative,,
+NM-C00145,combination,tamsulosin 0.4 mg + dutasteride 0.5 mg,,,G04CA52,supervised_alternative,Pumpkin seed (Cucurbita pepo): 10 g seed daily; Nettle root (Urtica dioica): 300–600 mg/day (often with saw palmetto); Pygeum (African cherry) (Prunus africana): 100 mg once daily; Saw palmetto (Serenoa repens): 320 mg once daily,
+NM-B02294,brand_product,Duodart (tamsulosin 0.4 mg + dutasteride 0.5 mg),Duodart,WHO-DDD-list,G04CA52,supervised_alternative,,
+NM-C00146,combination,tamsulosin 0.4 mg + solifenacin 6 mg,,,G04CA53,supervised_alternative,Pumpkin seed (Cucurbita pepo): 10 g seed daily; Nettle root (Urtica dioica): 300–600 mg/day (often with saw palmetto); Pygeum (African cherry) (Prunus africana): 100 mg once daily; Saw palmetto (Serenoa repens): 320 mg once daily,
+NM-B02295,brand_product,Vesomni (tamsulosin 0.4 mg + solifenacin 6 mg),Vesomni,WHO-DDD-list,G04CA53,supervised_alternative,,
+NM-C00147,combination,relugolix 40 mg + estradiol 1 mg + norethisterone 0.5 mg,,,H01CC54,do_not_substitute,,"St John's wort (CYP3A4/P-gp induction lowers drug levels); high-dose phytoestrogens (red clover, soy isoflavone extracts); black cohosh (consult); rosemary/ginkgo/garlic do not matter; St John's wort DOES cause contraceptive failure"
+NM-B02296,brand_product,Ryeqo/ Myfembree (relugolix 40 mg + estradiol 1 mg + norethisterone 0.5 mg),Ryeqo/ Myfembree,WHO-DDD-list,H01CC54,do_not_substitute,,
+NM-C00148,combination,tetracycline 115.4 mg + chlortetracycline 115.4 mg + demeclocycline 69.2 mg,,,J01AA20,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02297,brand_product,Deteclo (tetracycline 115.4 mg + chlortetracycline 115.4 mg + demeclocycline 69.2 mg),Deteclo,WHO-DDD-list,J01AA20,do_not_substitute,,
+NM-C00149,combination,pivampicillin 0.25 g + pivmecillinam 0.2 g,,,J01CA20,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02298,brand_product,Miraxid (pivampicillin 0.25 g + pivmecillinam 0.2 g),Miraxid,WHO-DDD-list,J01CA20,do_not_substitute,,
+NM-C00150,combination,pivampicillin 0.125 g + pivmecillinam 0.1 g,,,J01CA20,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02299,brand_product,Miraxid mite (pivampicillin 0.125 g + pivmecillinam 0.1 g),Miraxid mite,WHO-DDD-list,J01CA20,do_not_substitute,,
+NM-C00151,combination,ampicillin 0.25 g + cloxacillin 0.25 g,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02300,brand_product,Ampiclox (ampicillin 0.25 g + cloxacillin 0.25 g),Ampiclox,WHO-DDD-list,J01CR50,do_not_substitute,,
+NM-C00152,combination,ampicillin 0.66 g + oxacillin 0.33 g,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02301,brand_product,Ampoxium (ampicillin 0.66 g + oxacillin 0.33 g),Ampoxium,WHO-DDD-list,J01CR50,do_not_substitute,,
+NM-C00153,combination,ampicillin 0.125 g + oxacillin 0.125 g,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02302,brand_product,Ampoxium (ampicillin 0.125 g + oxacillin 0.125 g),Ampoxium,WHO-DDD-list,J01CR50,do_not_substitute,,
+NM-C00154,combination,ampicillin 0.25 g + flucloxacillin 0.25 g,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02303,brand_product,Co-fluampicil (ampicillin 0.25 g + flucloxacillin 0.25 g),Co-fluampicil,WHO-DDD-list,J01CR50,do_not_substitute,,
+NM-C00155,combination,ampicillin 250 mg + cloxacillin 250 mg,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02304,brand_product,Viccillin-S (ampicillin 250 mg + cloxacillin 250 mg),Viccillin-S,WHO-DDD-list,J01CR50,do_not_substitute,,
+NM-C00156,combination,ampicillin 500 mg + cloxacillin 500 mg,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02305,brand_product,Viccillin-S (ampicillin 500 mg + cloxacillin 500 mg),Viccillin-S,WHO-DDD-list,J01CR50,do_not_substitute,,
+NM-C00157,combination,ampicillin 125 mg + cloxacillin 125 mg,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02306,brand_product,Viccillin-S (ampicillin 125 mg + cloxacillin 125 mg),Viccillin-S,WHO-DDD-list,J01CR50,do_not_substitute,,
+NM-C00158,combination,amoxicillin 250 mg + cloxacillin 250 mg,,,J01CR50,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02307,brand_product,Betaclox (amoxicillin 250 mg + cloxacillin 250 mg),Betaclox,WHO-DDD-list,J01CR50,do_not_substitute,,
+NM-C00159,combination,sulfacarbamide 0.167 g + sulfadiazine 0.167 g + sulfadimidine 0.167 g,,,J01EC20,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02308,brand_product,Trisulfamid (sulfacarbamide 0.167 g + sulfadiazine 0.167 g + sulfadimidine 0.167 g),Trisulfamid,WHO-DDD-list,J01EC20,do_not_substitute,,
+NM-C00160,combination,sulfamethoxazole 80 mg + trimethoprim 16 mg,,,J01EE01,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02309,brand_product,"Bactrim, Eusaprim, Trimetoprim-sulfa (sulfamethoxazole 80 mg + trimethoprim 16 mg)","Bactrim, Eusaprim, Trimetoprim-sulfa",WHO-DDD-list,J01EE01,do_not_substitute,,
+NM-C00161,combination,sulfamethoxazole 0.2 g + trimethoprim 40 mg,,,J01EE01,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02310,brand_product,"Bactrim, Eusaprim, Trimetoprim-sulfa (sulfamethoxazole 0.2 g + trimethoprim 40 mg)","Bactrim, Eusaprim, Trimetoprim-sulfa",WHO-DDD-list,J01EE01,do_not_substitute,,
+NM-C00162,combination,sulfamethoxazole 0.4 g + trimethoprim 80 mg,,,J01EE01,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02311,brand_product,"Bactrim, Eusaprim Trimetoprim-sulfa (sulfamethoxazole 0.4 g + trimethoprim 80 mg)","Bactrim, Eusaprim Trimetoprim-sulfa",WHO-DDD-list,J01EE01,do_not_substitute,,
+NM-C00163,combination,sulfadiazine 0.205 g + trimethoprim 45 mg,,,J01EE02,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02312,brand_product,"Triglobe, Trimin Sulfa (sulfadiazine 0.205 g + trimethoprim 45 mg)","Triglobe, Trimin Sulfa",WHO-DDD-list,J01EE02,do_not_substitute,,
+NM-C00164,combination,sulfadiazine 0.41 g + trimethoprim 90 mg,,,J01EE02,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02313,brand_product,"Triglobe, Trimin Sulfa (sulfadiazine 0.41 g + trimethoprim 90 mg)","Triglobe, Trimin Sulfa",WHO-DDD-list,J01EE02,do_not_substitute,,
+NM-C00165,combination,sulfametrole 0.8 g + trimethoprim 0.16 g,,,J01EE03,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02314,brand_product,Lidaprim (sulfametrole 0.8 g + trimethoprim 0.16 g),Lidaprim,WHO-DDD-list,J01EE03,do_not_substitute,,
+NM-C00166,combination,sulfametrole 0.8 g + trimethoprim 0.16 g,,,J01EE03,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02315,brand_product,Lidaprim (sulfametrole 0.8 g + trimethoprim 0.16 g),Lidaprim,WHO-DDD-list,J01EE03,do_not_substitute,,
+NM-C00167,combination,sulfadiazin 0.25 g + tetroxoprim 0.1 g,,,J01EE06,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02316,brand_product,Sterinor (sulfadiazin 0.25 g + tetroxoprim 0.1 g),Sterinor,WHO-DDD-list,J01EE06,do_not_substitute,,
+NM-C00168,combination,sulfamerazin 0.12 g + trimethoprim 80 mg,,,J01EE07,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02317,brand_product,Berlocombin (sulfamerazin 0.12 g + trimethoprim 80 mg),Berlocombin,WHO-DDD-list,J01EE07,do_not_substitute,,
+NM-C00169,combination,spiramycin 1.5 MU + metronidazole 250 mg,,,J01RA04,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02318,brand_product,Bidontogyl (spiramycin 1.5 MU + metronidazole 250 mg),Bidontogyl,WHO-DDD-list,J01RA04,do_not_substitute,,
+NM-C00170,combination,spiramycin 0.75 MU + metronidazole 125 mg,,,J01RA04,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02319,brand_product,Orogyl (spiramycin 0.75 MU + metronidazole 125 mg),Orogyl,WHO-DDD-list,J01RA04,do_not_substitute,,
+NM-C00171,combination,levofloxacin 250 mg + ornidazole 500 mg,,,J01RA05,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02320,brand_product,Duobact (levofloxacin 250 mg + ornidazole 500 mg),Duobact,WHO-DDD-list,J01RA05,do_not_substitute,,
+NM-C00172,combination,azithromycin 1000 mg + fluconazole 150 mg + secnidazole 1000 mg,,,J01RA07,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h; St John's wort (CYP3A4/P-gp induction lowers drug levels); berberine"
+NM-B02321,brand_product,Safocid (azithromycin 1000 mg + fluconazole 150 mg + secnidazole 1000 mg),Safocid,WHO-DDD-list,J01RA07,do_not_substitute,,
+NM-C00173,combination,ofloxacin 200 mg + ornidazole 500 mg,,,J01RA09,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02322,brand_product,Oflox Oz (ofloxacin 200 mg + ornidazole 500 mg),Oflox Oz,WHO-DDD-list,J01RA09,do_not_substitute,,
+NM-C00174,combination,ciprofloxacin 500 mg + metronidazole 200 mg,,,J01RA10,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02323,brand_product,Cipramed (ciprofloxacin 500 mg + metronidazole 200 mg),Cipramed,WHO-DDD-list,J01RA10,do_not_substitute,,
+NM-C00175,combination,ciprofloxacin 500 mg + tinidazole 600 mg,,,J01RA11,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02324,brand_product,Ciprotini (ciprofloxacin 500 mg + tinidazole 600 mg),Ciprotini,WHO-DDD-list,J01RA11,do_not_substitute,,
+NM-C00176,combination,ciprofloxacin 250 mg + tinidazole 300 mg,,,J01RA11,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02325,brand_product,Ciptin (ciprofloxacin 250 mg + tinidazole 300 mg),Ciptin,WHO-DDD-list,J01RA11,do_not_substitute,,
+NM-C00177,combination,ciprofloxacin 500 mg + ornidazole 500 mg,,,J01RA12,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02326,brand_product,Simprasole (ciprofloxacin 500 mg + ornidazole 500 mg),Simprasole,WHO-DDD-list,J01RA12,do_not_substitute,,
+NM-C00178,combination,norfloxacin 400 mg + tinidazole 600 mg,,,J01RA13,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02327,brand_product,Actiflox-T (norfloxacin 400 mg + tinidazole 600 mg),Actiflox-T,WHO-DDD-list,J01RA13,do_not_substitute,,
+NM-C00179,combination,norfloxacin 0.4 g + tinidazole 0.6 g,,,J01RA13,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02328,brand_product,Tricogyn - N/ Norzol (norfloxacin 0.4 g + tinidazole 0.6 g),Tricogyn - N/ Norzol,WHO-DDD-list,J01RA13,do_not_substitute,,
+NM-C00180,combination,cefixime 200 mg + azithromycin 250 mg,,,J01RA16,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02329,brand_product,Zifi-Az (cefixime 200 mg + azithromycin 250 mg),Zifi-Az,WHO-DDD-list,J01RA16,do_not_substitute,,
+NM-C00181,combination,rifampicin 0.3 g + isoniazid 0.15 g,,,J04AM02,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
+NM-B02330,brand_product,Rifinah (rifampicin 0.3 g + isoniazid 0.15 g),Rifinah,WHO-DDD-list,J04AM02,do_not_substitute,,
+NM-C00182,combination,rifampicin 0.15 g + isoniazid 0.1 g,,,J04AM02,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
+NM-B02331,brand_product,Rifinah (rifampicin 0.15 g + isoniazid 0.1 g),Rifinah,WHO-DDD-list,J04AM02,do_not_substitute,,
+NM-C00183,combination,rifampicin 0.15 g + isoniazid 75 mg,,,J04AM02,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
+NM-B02332,brand_product,Rimactazid (rifampicin 0.15 g + isoniazid 75 mg),Rimactazid,WHO-DDD-list,J04AM02,do_not_substitute,,
+NM-C00184,combination,rifampicin 0.12 g + pyrazinamide 0.3 g + isoniazid 50 mg,,,J04AM05,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
+NM-B02333,brand_product,Rifater (rifampicin 0.12 g + pyrazinamide 0.3 g + isoniazid 50 mg),Rifater,WHO-DDD-list,J04AM05,do_not_substitute,,
+NM-C00185,combination,rifampicin 0.15 g + pyrazinamide 0.4 g + isoniazid 75 mg,,,J04AM05,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
+NM-B02334,brand_product,Rimcure (rifampicin 0.15 g + pyrazinamide 0.4 g + isoniazid 75 mg),Rimcure,WHO-DDD-list,J04AM05,do_not_substitute,,
+NM-C00186,combination,rifampicin 225 mg + pyrazinamide 750 mg + isoniazid 150 mg,,,J04AM05,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
+NM-B02335,brand_product,R-cinex (rifampicin 225 mg + pyrazinamide 750 mg + isoniazid 150 mg),R-cinex,WHO-DDD-list,J04AM05,do_not_substitute,,
+NM-C00187,combination,rifampicin 60 mg + pyrazinamide 150 mg + isoniazid 30 mg,,,J04AM05,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
+NM-B02336,brand_product,RHZ 60 (rifampicin 60 mg + pyrazinamide 150 mg + isoniazid 30 mg),RHZ 60,WHO-DDD-list,J04AM05,do_not_substitute,,
+NM-C00188,combination,rifampicin 0.15 g + pyrazinamide 0.4 g + ethambutol 0.275 g + isoniazid 75 mg,,,J04AM06,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
+NM-B02337,brand_product,Rimstar (rifampicin 0.15 g + pyrazinamide 0.4 g + ethambutol 0.275 g + isoniazid 75 mg),Rimstar,WHO-DDD-list,J04AM06,do_not_substitute,,
+NM-C00189,combination,rifampicin 450 mg + pyrazinamide 750 mg + ethambutol 800 mg,,,J04AM06,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
+NM-B02338,brand_product,AK-4 (rifampicin 450 mg + pyrazinamide 750 mg + ethambutol 800 mg),AK-4,WHO-DDD-list,J04AM06,do_not_substitute,,
+NM-C00190,combination,rifampicin 150 mg + ethambutol 275 mg + isoniazid 75 mg,,,J04AM07,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels)
+NM-B02339,brand_product,3-FDC (rifampicin 150 mg + ethambutol 275 mg + isoniazid 75 mg),3-FDC,WHO-DDD-list,J04AM07,do_not_substitute,,
+NM-C00191,combination,sofosbuvir 400 mg + ledipasvir 90 mg,,,J05AP51,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02340,brand_product,Harvoni (sofosbuvir 400 mg + ledipasvir 90 mg),Harvoni,WHO-DDD-list,J05AP51,do_not_substitute,,
+NM-C00192,combination,sofosbuvir 150 mg + ledipasvir 33.75 mg,,,J05AP51,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02341,brand_product,Harvoni (sofosbuvir 150 mg + ledipasvir 33.75 mg),Harvoni,WHO-DDD-list,J05AP51,do_not_substitute,,
+NM-C00193,combination,sofosbuvir 200 mg + ledipasvir 45 mg,,,J05AP51,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02342,brand_product,Harvoni (sofosbuvir 200 mg + ledipasvir 45 mg),Harvoni,WHO-DDD-list,J05AP51,do_not_substitute,,
+NM-C00194,combination,sofosbuvir 200 mg + ledipasvir 45 mg,,,J05AP51,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02343,brand_product,Harvoni (sofosbuvir 200 mg + ledipasvir 45 mg),Harvoni,WHO-DDD-list,J05AP51,do_not_substitute,,
+NM-C00195,combination,ombitasvir 12.5 mg + paritaprevir 75 mg + ritonavir 50 mg,,,J05AP53,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02344,brand_product,Technivie / Viekirax (ombitasvir 12.5 mg + paritaprevir 75 mg + ritonavir 50 mg),Technivie / Viekirax,WHO-DDD-list,J05AP53,do_not_substitute,,
+NM-C00196,combination,elbasvir 50 mg + grazoprevir 100 mg,,,J05AP54,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02345,brand_product,Zepatier (elbasvir 50 mg + grazoprevir 100 mg),Zepatier,WHO-DDD-list,J05AP54,do_not_substitute,,
+NM-C00197,combination,sofosbuvir 400 mg + velpatasvir 100 mg,,,J05AP55,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02346,brand_product,Epclusa (sofosbuvir 400 mg + velpatasvir 100 mg),Epclusa,WHO-DDD-list,J05AP55,do_not_substitute,,
+NM-C00198,combination,sofosbuvir 150 mg + velpatasvir 37.5 mg,,,J05AP55,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02347,brand_product,Epclusa (sofosbuvir 150 mg + velpatasvir 37.5 mg),Epclusa,WHO-DDD-list,J05AP55,do_not_substitute,,
+NM-C00199,combination,sofosbuvir 200 mg + velpatasvir 50 mg,,,J05AP55,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02348,brand_product,Epclusa (sofosbuvir 200 mg + velpatasvir 50 mg),Epclusa,WHO-DDD-list,J05AP55,do_not_substitute,,
+NM-C00200,combination,sofosbuvir 200 mg + velpatasvir 50 mg,,,J05AP55,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02349,brand_product,Epclusa (sofosbuvir 200 mg + velpatasvir 50 mg),Epclusa,WHO-DDD-list,J05AP55,do_not_substitute,,
+NM-C00201,combination,sofosbuvir 400 mg + velpatasvir 100 mg + voxilaprevir 100 mg,,,J05AP56,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02350,brand_product,Vosevi (sofosbuvir 400 mg + velpatasvir 100 mg + voxilaprevir 100 mg),Vosevi,WHO-DDD-list,J05AP56,do_not_substitute,,
+NM-C00202,combination,glecaprevir 100 mg + pibrentasvir 40 mg,,,J05AP57,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02351,brand_product,Maviret (glecaprevir 100 mg + pibrentasvir 40 mg),Maviret,WHO-DDD-list,J05AP57,do_not_substitute,,
+NM-C00203,combination,glecaprevir 50 mg + pibrentasvir 20 mg,,,J05AP57,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02352,brand_product,Maviret/ Mavyret (glecaprevir 50 mg + pibrentasvir 20 mg),Maviret/ Mavyret,WHO-DDD-list,J05AP57,do_not_substitute,,
+NM-C00204,combination,glecaprevir 100 mg + pibrentasvir 40 mg,,,J05AP57,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02353,brand_product,Maviret/ Mavyret (glecaprevir 100 mg + pibrentasvir 40 mg),Maviret/ Mavyret,WHO-DDD-list,J05AP57,do_not_substitute,,
+NM-C00205,combination,lamivudine 0.15 g + zidovudine 0.3 g,,,J05AR01,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02354,brand_product,Combivir (lamivudine 0.15 g + zidovudine 0.3 g),Combivir,WHO-DDD-list,J05AR01,do_not_substitute,,
+NM-C00206,combination,abacavir 0.6 g + lamivudine 0.3 g,,,J05AR02,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02355,brand_product,Kivexa (abacavir 0.6 g + lamivudine 0.3 g),Kivexa,WHO-DDD-list,J05AR02,do_not_substitute,,
+NM-C00207,combination,emtricitabine 0.2 g + tenofovir disoproxil 0.245 g,,,J05AR03,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02356,brand_product,Truvada (emtricitabine 0.2 g + tenofovir disoproxil 0.245 g),Truvada,WHO-DDD-list,J05AR03,do_not_substitute,,
+NM-C00208,combination,zidovudine 0.3 g + lamivudine 0.15 g + abacavir 0.3 g,,,J05AR04,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02357,brand_product,Trizivir (zidovudine 0.3 g + lamivudine 0.15 g + abacavir 0.3 g),Trizivir,WHO-DDD-list,J05AR04,do_not_substitute,,
+NM-C00209,combination,lamivudine 150 mg + nevirapine 200 mg + zidovudine 300 mg,,,J05AR05,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02358,brand_product,Lamivudine/Nevirapine/ Zidovudine (lamivudine 150 mg + nevirapine 200 mg + zidovudine 300 mg),Lamivudine/Nevirapine/ Zidovudine,WHO-DDD-list,J05AR05,do_not_substitute,,
+NM-C00210,combination,emtricitabine 0.2 g + tenofovir disoproxil 0.245 g + efavirenz 0.6 g,,,J05AR06,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02359,brand_product,Atripla (emtricitabine 0.2 g + tenofovir disoproxil 0.245 g + efavirenz 0.6 g),Atripla,WHO-DDD-list,J05AR06,do_not_substitute,,
+NM-C00211,combination,emtricitabine 0.2 g + tenofovir disoproxil 0.245 g + rilpivirine 0.025 g,,,J05AR08,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02360,brand_product,"Eviplera, Complera (emtricitabine 0.2 g + tenofovir disoproxil 0.245 g + rilpivirine 0.025 g)","Eviplera, Complera",WHO-DDD-list,J05AR08,do_not_substitute,,
+NM-C00212,combination,emtricitabine 200 mg + tenofovir disoproxil 245 mg + elvitegravir 150 mg + cobicistat 150 mg,,,J05AR09,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02361,brand_product,Stribild (emtricitabine 200 mg + tenofovir disoproxil 245 mg + elvitegravir 150 mg + cobicistat 150 mg),Stribild,WHO-DDD-list,J05AR09,do_not_substitute,,
+NM-C00213,combination,lamivudine 300 mg + tenofovir disoproxil 300 mg + efavirenz 600 mg,,,J05AR11,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02362,brand_product,Efavirenz/lamivudine/tenofovir (lamivudine 300 mg + tenofovir disoproxil 300 mg + efavirenz 600 mg),Efavirenz/lamivudine/tenofovir,WHO-DDD-list,J05AR11,do_not_substitute,,
+NM-C00214,combination,lamivudine 300 mg + tenofovir disoproxil 300 mg,,,J05AR12,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02363,brand_product,Lamivudine and Tenofovir (lamivudine 300 mg + tenofovir disoproxil 300 mg),Lamivudine and Tenofovir,WHO-DDD-list,J05AR12,do_not_substitute,,
+NM-C00215,combination,lamivudine 300 mg + abacavir 600 mg + dolutegravir 50 mg,,,J05AR13,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02364,brand_product,Triumeq (lamivudine 300 mg + abacavir 600 mg + dolutegravir 50 mg),Triumeq,WHO-DDD-list,J05AR13,do_not_substitute,,
+NM-C00216,combination,darunavir 800 mg + cobicistat 150,,,J05AR14,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02365,brand_product,Rezolsta/Prezcobix (darunavir 800 mg + cobicistat 150),Rezolsta/Prezcobix,WHO-DDD-list,J05AR14,do_not_substitute,,
+NM-C00217,combination,atazanavir 0.3 g + cobicistat 0.15 g,,,J05AR15,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02366,brand_product,Evotaz (atazanavir 0.3 g + cobicistat 0.15 g),Evotaz,WHO-DDD-list,J05AR15,do_not_substitute,,
+NM-C00218,combination,emtricitabine 200 mg + tenofovir alafenamide 10 mg,,,J05AR17,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02367,brand_product,Descovy (emtricitabine 200 mg + tenofovir alafenamide 10 mg),Descovy,WHO-DDD-list,J05AR17,do_not_substitute,,
+NM-C00219,combination,emtricitabine 200 mg + tenofovir alafenamide 25 mg,,,J05AR17,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02368,brand_product,Descovy (emtricitabine 200 mg + tenofovir alafenamide 25 mg),Descovy,WHO-DDD-list,J05AR17,do_not_substitute,,
+NM-C00220,combination,emtricitabine 200 mg + tenofovir alafenamide 10 mg + elvitegravir 150 mg + cobicistat 150 mg,,,J05AR18,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02369,brand_product,Genvoya (emtricitabine 200 mg + tenofovir alafenamide 10 mg + elvitegravir 150 mg + cobicistat 150 mg),Genvoya,WHO-DDD-list,J05AR18,do_not_substitute,,
+NM-C00221,combination,emtricitabine 200 mg + tenofovir alafenamide 25 mg + rilpivirine 25 mg,,,J05AR19,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02370,brand_product,Odefsey (emtricitabine 200 mg + tenofovir alafenamide 25 mg + rilpivirine 25 mg),Odefsey,WHO-DDD-list,J05AR19,do_not_substitute,,
+NM-C00222,combination,emtricitabine 200 mg + tenofovir alafenamide 25 mg + bictegravir 50 mg,,,J05AR20,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02371,brand_product,Biktarvy (emtricitabine 200 mg + tenofovir alafenamide 25 mg + bictegravir 50 mg),Biktarvy,WHO-DDD-list,J05AR20,do_not_substitute,,
+NM-C00223,combination,emtricitabine 120 mg + tenofovir alafenamide 15 mg + bictegravir 30 mg,,,J05AR20,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02372,brand_product,Biktarvy (emtricitabine 120 mg + tenofovir alafenamide 15 mg + bictegravir 30 mg),Biktarvy,WHO-DDD-list,J05AR20,do_not_substitute,,
+NM-C00224,combination,dolutegravir 50 mg + rilpivirine 25 mg,,,J05AR21,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02373,brand_product,Juluca (dolutegravir 50 mg + rilpivirine 25 mg),Juluca,WHO-DDD-list,J05AR21,do_not_substitute,,
+NM-C00225,combination,emtricitabine 200 mg + tenofovir alafenamide 10 mg + darunavir 800 mg + cobicistat 150 mg,,,J05AR22,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02374,brand_product,Symtuza (emtricitabine 200 mg + tenofovir alafenamide 10 mg + darunavir 800 mg + cobicistat 150 mg),Symtuza,WHO-DDD-list,J05AR22,do_not_substitute,,
+NM-C00226,combination,lamivudine 300 mg + tenofovir disoproxil 245 mg + doravirine 100 mg,,,J05AR24,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02375,brand_product,Delstrigo (lamivudine 300 mg + tenofovir disoproxil 245 mg + doravirine 100 mg),Delstrigo,WHO-DDD-list,J05AR24,do_not_substitute,,
+NM-C00227,combination,lamivudine 300 mg + dolutegravir 50 mg,,,J05AR25,do_not_substitute,,St John's wort (CYP3A4/P-gp induction lowers drug levels); garlic supplements (saquinavir); echinacea (HIV)
+NM-B02376,brand_product,Dovato (lamivudine 300 mg + dolutegravir 50 mg),Dovato,WHO-DDD-list,J05AR25,do_not_substitute,,
+NM-C00228,combination,carisoprodol 0.2 g + paracetamol 0.16 g + caffeine 32 mg,,,M03BA52,adjunct_only,"Paullinia cupana (guarana) seed extract 22% caffeine: 145 mg; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside; Comfrey root (PA-free) (Symphytum officinale): apply 2–4 times daily; Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens): apply thinly 3–4 times daily; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min","valerian, passionflower, kava, hops, lemon balm (additive sedation); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
+NM-B02377,brand_product,Somadril comp (carisoprodol 0.2 g + paracetamol 0.16 g + caffeine 32 mg),Somadril comp,WHO-DDD-list,M03BA52,adjunct_only,,
+NM-C00229,combination,chlormezanone 0.1 g + paracetamol 0.45 g,,,M03BB52,adjunct_only,"Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside; Comfrey root (PA-free) (Symphytum officinale): apply 2–4 times daily; Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens): apply thinly 3–4 times daily; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin)","valerian, passionflower, kava, hops, lemon balm (additive sedation)"
+NM-B02378,brand_product,Lobac (chlormezanone 0.1 g + paracetamol 0.45 g),Lobac,WHO-DDD-list,M03BB52,adjunct_only,,
+NM-C00230,combination,chorzoxazone 0.125 g + acetylsalicylic acid 0.5 g + dextropropoxifene (napsylate) 45 mg,,,M03BB53,adjunct_only,"Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside; Comfrey root (PA-free) (Symphytum officinale): apply 2–4 times daily; Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens): apply thinly 3–4 times daily; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin)","valerian, passionflower, kava, hops, lemon balm (additive sedation)"
+NM-B02379,brand_product,Paraflex Comp (chorzoxazone 0.125 g + acetylsalicylic acid 0.5 g + dextropropoxifene (napsylate) 45 mg),Paraflex Comp,WHO-DDD-list,M03BB53,adjunct_only,,
+NM-C00231,combination,orphenadrine 35 mg + paracetamol 0.45 g,,,M03BC51,adjunct_only,"Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside; Comfrey root (PA-free) (Symphytum officinale): apply 2–4 times daily; Capsicum (capsaicin cream) (Capsicum annuum / C. frutescens): apply thinly 3–4 times daily; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin)","valerian, passionflower, kava, hops, lemon balm (additive sedation)"
+NM-B02380,brand_product,Norgesic (orphenadrine 35 mg + paracetamol 0.45 g),Norgesic,WHO-DDD-list,M03BC51,adjunct_only,,
+NM-C00232,combination,dextropropoxyphene 70 mg + paracetamol 0.4 g,,,N02AC54,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)"
+NM-B02381,brand_product,Aporex (dextropropoxyphene 70 mg + paracetamol 0.4 g),Aporex,WHO-DDD-list,N02AC54,do_not_substitute,,
+NM-C00233,combination,morphine 10 mg + scopolamine 0.4 mg,,,N02AG01,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)"
+NM-B02382,brand_product,Morfin-skopolamin (morphine 10 mg + scopolamine 0.4 mg),Morfin-skopolamin,WHO-DDD-list,N02AG01,do_not_substitute,,
+NM-C00234,combination,ketobemidone 5 mg + dimethylaminodiphenylbutene 25 mg,,,N02AG02,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)"
+NM-B02383,brand_product,Ketogan (ketobemidone 5 mg + dimethylaminodiphenylbutene 25 mg),Ketogan,WHO-DDD-list,N02AG02,do_not_substitute,,
+NM-C00235,combination,ketobemidone 10 mg + dimethylaminodiphenylbutene 50 mg,,,N02AG02,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)"
+NM-B02384,brand_product,Ketogan (ketobemidone 10 mg + dimethylaminodiphenylbutene 50 mg),Ketogan,WHO-DDD-list,N02AG02,do_not_substitute,,
+NM-C00236,combination,codeine 20 mg + paracetamol 1 g,,,N02AJ06,do_not_substitute,,
+NM-B02385,brand_product,Codeine/ paracetamol (codeine 20 mg + paracetamol 1 g),Codeine/ paracetamol,WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00237,combination,codeine 40 mg + paracetamol 0.5 g,,,N02AJ06,do_not_substitute,,
+NM-B02386,brand_product,Codeine/ paracetamol (codeine 40 mg + paracetamol 0.5 g),Codeine/ paracetamol,WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00238,combination,codeine 50 mg + paracetamol 0.5 g,,,N02AJ06,do_not_substitute,,
+NM-B02387,brand_product,Codeine/ paracetamol (codeine 50 mg + paracetamol 0.5 g),Codeine/ paracetamol,WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00239,combination,codeine 30 mg + paracetamol 0.4 g,,,N02AJ06,do_not_substitute,,
+NM-B02388,brand_product,Paralgin forte (codeine 30 mg + paracetamol 0.4 g),Paralgin forte,WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00240,combination,codeine 30 mg + paracetamol 0.4 g,,,N02AJ06,do_not_substitute,,
+NM-B02389,brand_product,Paralgin forte (codeine 30 mg + paracetamol 0.4 g),Paralgin forte,WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00241,combination,codeine 30 mg + paracetamol 0.5 g,,,N02AJ06,do_not_substitute,,
+NM-B02390,brand_product,"Citodon, Parkodin forte, Panocod, Pinex forte (codeine 30 mg + paracetamol 0.5 g)","Citodon, Parkodin forte, Panocod, Pinex forte",WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00242,combination,codeine 30 mg + paracetamol 0.5 g,,,N02AJ06,do_not_substitute,,
+NM-B02391,brand_product,Citodon (codeine 30 mg + paracetamol 0.5 g),Citodon,WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00243,combination,codeine 60 mg + paracetamol 1 g,,,N02AJ06,do_not_substitute,,
+NM-B02392,brand_product,Citodon forte (codeine 60 mg + paracetamol 1 g),Citodon forte,WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00244,combination,codeine 28 mg + paracetamol 325 mg,,,N02AJ06,do_not_substitute,,
+NM-B02393,brand_product,Korylan (codeine 28 mg + paracetamol 325 mg),Korylan,WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00245,combination,codeine 20 mg + paracetamol 500 mg,,,N02AJ06,do_not_substitute,,
+NM-B02394,brand_product,Talvosilen (codeine 20 mg + paracetamol 500 mg),Talvosilen,WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00246,combination,codeine 15 mg + paracetamol 500 mg,,,N02AJ06,do_not_substitute,,
+NM-B02395,brand_product,Co-codamol (codeine 15 mg + paracetamol 500 mg),Co-codamol,WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00247,combination,codeine 10 mg + paracetamol 500 mg,,,N02AJ06,do_not_substitute,,
+NM-B02396,brand_product,Parkódín (codeine 10 mg + paracetamol 500 mg),Parkódín,WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00248,combination,codeine 15 mg + paracetamol 325 mg,,,N02AJ06,do_not_substitute,,
+NM-B02397,brand_product,Dolocatil Codeína (codeine 15 mg + paracetamol 325 mg),Dolocatil Codeína,WHO-DDD-list,N02AJ06,do_not_substitute,,
+NM-C00249,combination,codeine 10 mg + acetylsalicylic acid 500 mg + ascorbic acid 250 mg,,,N02AJ07,do_not_substitute,,
+NM-B02398,brand_product,Dolmen (codeine 10 mg + acetylsalicylic acid 500 mg + ascorbic acid 250 mg),Dolmen,WHO-DDD-list,N02AJ07,do_not_substitute,,
+NM-C00250,combination,codeine 30 mg + ibuprofen 400 mg,,,N02AJ08,do_not_substitute,,willow bark together with NSAIDs (stomach bleeding)
+NM-B02399,brand_product,Astefor (codeine 30 mg + ibuprofen 400 mg),Astefor,WHO-DDD-list,N02AJ08,do_not_substitute,,
+NM-C00251,combination,tramadol 37.5 mg + paracetamol 0.325 g,,,N02AJ13,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)"
+NM-B02400,brand_product,"Ultracet, Zaldiar (tramadol 37.5 mg + paracetamol 0.325 g)","Ultracet, Zaldiar",WHO-DDD-list,N02AJ13,do_not_substitute,,
+NM-C00252,combination,tramadol 75 mg + paracetamol 650 mg,,,N02AJ13,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels)"
+NM-B02401,brand_product,Zaldiar retard (tramadol 75 mg + paracetamol 650 mg),Zaldiar retard,WHO-DDD-list,N02AJ13,do_not_substitute,,
+NM-C00253,combination,tramadol 75 mg + dexketoprofen 25 mg,,,N02AJ14,do_not_substitute,,"valerian, passionflower, kava, hops, lemon balm (additive sedation); kratom (opioid-like, addictive); St John's wort (alters oxycodone/fentanyl levels); willow bark together with NSAIDs (stomach bleeding)"
+NM-B02402,brand_product,Skudexa/ Enanplus (tramadol 75 mg + dexketoprofen 25 mg),Skudexa/ Enanplus,WHO-DDD-list,N02AJ14,do_not_substitute,,
+NM-C00254,combination,acetylsalicylic acid 0.9 g + metoclopramide 10 mg,,,N02BA51,functional,"Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin); Ginger (Zingiber officinale): 250 mg dried powder at headache onset; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside; Artichoke leaf (Cynara cardunculus (scolymus)): 320–640 mg 3 times daily",
+NM-B02403,brand_product,Migrafin (acetylsalicylic acid 0.9 g + metoclopramide 10 mg),Migrafin,WHO-DDD-list,N02BA51,functional,,
+NM-C00255,combination,acetylsalicylic acid 500 mg + caffeine 50 mg,,,N02BA51,functional,"Paullinia cupana (guarana) seed extract 22% caffeine: 227 mg; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin); Ginger (Zingiber officinale): 250 mg dried powder at headache onset; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside","guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
+NM-B02404,brand_product,Treo (acetylsalicylic acid 500 mg + caffeine 50 mg),Treo,WHO-DDD-list,N02BA51,functional,,
+NM-C00256,combination,paracetamol 250 mg + acetylsalicylic acid 250 mg + caffeine 50 mg,,,N02BE51,functional,"Paullinia cupana (guarana) seed extract 22% caffeine: 227 mg; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin); Ginger (Zingiber officinale): 250 mg dried powder at headache onset; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside","guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
+NM-B02405,brand_product,Paralen (paracetamol 250 mg + acetylsalicylic acid 250 mg + caffeine 50 mg),Paralen,WHO-DDD-list,N02BE51,functional,,
+NM-C00257,combination,paracetamol 500 mg + caffeine 65 mg,,,N02BE51,functional,"Paullinia cupana (guarana) seed extract 22% caffeine: 295 mg; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin); Ginger (Zingiber officinale): 250 mg dried powder at headache onset; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside","guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
+NM-B02406,brand_product,"Arax Extra®, ParacetDuo, Beechams Cold Relief (paracetamol 500 mg + caffeine 65 mg)","Arax Extra®, ParacetDuo, Beechams Cold Relief",WHO-DDD-list,N02BE51,functional,,
+NM-C00258,combination,paracetamol 1000 mg + caffeine 130 mg,,,N02BE51,functional,"Paullinia cupana (guarana) seed extract 22% caffeine: 591 mg; Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin); Ginger (Zingiber officinale): 250 mg dried powder at headache onset; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside","guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
+NM-B02407,brand_product,"Arax Extra®, ParacetDuo, Beechams Cold Relief (paracetamol 1000 mg + caffeine 130 mg)","Arax Extra®, ParacetDuo, Beechams Cold Relief",WHO-DDD-list,N02BE51,functional,,
+NM-C00259,combination,paracetamol 1000 mg + 300 mg ibuprofen per vial 300 mg,,,N02BE51,functional,"Peppermint oil 10% (cutaneous) (Mentha x piperita): apply thinly to forehead and temples, repeat after 15 and 30 min; Willow bark (Salix alba / S. purpurea / S. fragilis): 800 mg (=120 mg salicin); Ginger (Zingiber officinale): 250 mg dried powder at headache onset; Devil's claw (Harpagophytum procumbens): extract equal to 50 mg harpagoside",
+NM-B02408,brand_product,Comboval (paracetamol 1000 mg + 300 mg ibuprofen per vial 300 mg),Comboval,WHO-DDD-list,N02BE51,functional,,
+NM-C00260,combination,delta-9-tetrahydrocannabinol (THC) 2.7 mg + cannabidiol (CBD) 2.5 mg,,,N02BG10,do_not_substitute,,
+NM-B02409,brand_product,Sativex (delta-9-tetrahydrocannabinol (THC) 2.7 mg + cannabidiol (CBD) 2.5 mg),Sativex,WHO-DDD-list,N02BG10,do_not_substitute,,
+NM-C00261,combination,melitracen 10 mg + flupentixol 0.5 mg,,,N06CA02,do_not_substitute,,"St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
+NM-B02410,brand_product,Deanxit (melitracen 10 mg + flupentixol 0.5 mg),Deanxit,WHO-DDD-list,N06CA02,do_not_substitute,,
+NM-C00262,combination,fluoxetine 25 mg + olanzapine 3 mg,,,N06CA03,do_not_substitute,,"St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
+NM-B02411,brand_product,Symbyax (fluoxetine 25 mg + olanzapine 3 mg),Symbyax,WHO-DDD-list,N06CA03,do_not_substitute,,
+NM-C00263,combination,fluoxetine 25 mg + olanzapine 6 mg,,,N06CA03,do_not_substitute,,"St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
+NM-B02412,brand_product,Symbyax (fluoxetine 25 mg + olanzapine 6 mg),Symbyax,WHO-DDD-list,N06CA03,do_not_substitute,,
+NM-C00264,combination,fluoxetine 25 mg + olanzapine 12 mg,,,N06CA03,do_not_substitute,,"St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
+NM-B02413,brand_product,Symbyax (fluoxetine 25 mg + olanzapine 12 mg),Symbyax,WHO-DDD-list,N06CA03,do_not_substitute,,
+NM-C00265,combination,fluoxetine 50 mg + olanzapine 6 mg,,,N06CA03,do_not_substitute,,"St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
+NM-B02414,brand_product,Symbyax (fluoxetine 50 mg + olanzapine 6 mg),Symbyax,WHO-DDD-list,N06CA03,do_not_substitute,,
+NM-C00266,combination,fluoxetine 50 mg + olanzapine 12 mg,,,N06CA03,do_not_substitute,,"St John's wort or saffron TOGETHER with an antidepressant (serotonin syndrome); St John's wort (CYP3A4/P-gp induction lowers drug levels); guarana, ephedra, bitter orange (synephrine), high-dose caffeine"
+NM-B02415,brand_product,Symbyax (fluoxetine 50 mg + olanzapine 12 mg),Symbyax,WHO-DDD-list,N06CA03,do_not_substitute,,
+NM-C00267,combination,glycopyrronium 0.5 mg + neostigmine 2.5 mg,,,N07AA51,do_not_substitute,,
+NM-B02416,brand_product,Robinul-Neostigmine (glycopyrronium 0.5 mg + neostigmine 2.5 mg),Robinul-Neostigmine,WHO-DDD-list,N07AA51,do_not_substitute,,
+NM-C00268,combination,sodium phenylbutyrate 3 g + ursodoxicoltaurine 1 g,,,N07XX19,do_not_substitute,,
+NM-B02417,brand_product,Albrioza/Relyvrio (sodium phenylbutyrate 3 g + ursodoxicoltaurine 1 g),Albrioza/Relyvrio,WHO-DDD-list,N07XX19,do_not_substitute,,
+NM-C00269,combination,tilbroquinol 0.2 g + and tiliquinol 0.1 g,,,P01AA30,do_not_substitute,,
+NM-B02418,brand_product,Interix (tilbroquinol 0.2 g + and tiliquinol 0.1 g),Interix,WHO-DDD-list,P01AA30,do_not_substitute,,
+NM-C00270,combination,metronidazole 0.4 g + furazolidone 0.1 g,,,P01AB51,do_not_substitute,,
+NM-B02419,brand_product,Metrolex-F (metronidazole 0.4 g + furazolidone 0.1 g),Metrolex-F,WHO-DDD-list,P01AB51,do_not_substitute,,
+NM-C00271,combination,metronidazole 0.4 g + diloxanide 0.5 g,,,P01AB52,do_not_substitute,,
+NM-B02420,brand_product,Entamizole DS (metronidazole 0.4 g + diloxanide 0.5 g),Entamizole DS,WHO-DDD-list,P01AB52,do_not_substitute,,
+NM-C00272,combination,metronidazole 0.2 g + diloxanide 0.25 g,,,P01AB52,do_not_substitute,,
+NM-B02421,brand_product,Entamizole (metronidazole 0.2 g + diloxanide 0.25 g),Entamizole,WHO-DDD-list,P01AB52,do_not_substitute,,
+NM-C00273,combination,metronidazole 0.1 g + diloxanide 0.125 g + 5 ml,,,P01AB52,do_not_substitute,,
+NM-B02422,brand_product,Entamizole (metronidazole 0.1 g + diloxanide 0.125 g + 5 ml),Entamizole,WHO-DDD-list,P01AB52,do_not_substitute,,
+NM-C00274,combination,atovaquone 0.25 g + proguanil hydrochloride 0.1 g,,,P01BB51,do_not_substitute,,
+NM-B02423,brand_product,Malarone (atovaquone 0.25 g + proguanil hydrochloride 0.1 g),Malarone,WHO-DDD-list,P01BB51,do_not_substitute,,
+NM-C00275,combination,atovaquone 62.5 mg + proguanil hydrochloride 25 mg,,,P01BB51,do_not_substitute,,
+NM-B02424,brand_product,Malarone junior (atovaquone 62.5 mg + proguanil hydrochloride 25 mg),Malarone junior,WHO-DDD-list,P01BB51,do_not_substitute,,
+NM-C00276,combination,proguanil 0.2 g + chloroquine 0.1 g,,,P01BB52,do_not_substitute,,
+NM-B02425,brand_product,Savarine (proguanil 0.2 g + chloroquine 0.1 g),Savarine,WHO-DDD-list,P01BB52,do_not_substitute,,
+NM-C00277,combination,artesunate 0.6 g + mefloquine 0.75 g,,,P01BF02,do_not_substitute,,
+NM-B02426,brand_product,Artequin (artesunate 0.6 g + mefloquine 0.75 g),Artequin,WHO-DDD-list,P01BF02,do_not_substitute,,
+NM-C00278,combination,artesunate 0.3 g + mefloquine 0.375 g,,,P01BF02,do_not_substitute,,
+NM-B02427,brand_product,Artequin (artesunate 0.3 g + mefloquine 0.375 g),Artequin,WHO-DDD-list,P01BF02,do_not_substitute,,
+NM-C00279,combination,artesunate 50 mg + mefloquine 0.125 g,,,P01BF02,do_not_substitute,,
+NM-B02428,brand_product,Artequin pediatrique (artesunate 50 mg + mefloquine 0.125 g),Artequin pediatrique,WHO-DDD-list,P01BF02,do_not_substitute,,
+NM-C00280,combination,artesunate 25 mg + amodiaquine 67.5 mg,,,P01BF03,do_not_substitute,,
+NM-B02429,brand_product,Coarsucam (artesunate 25 mg + amodiaquine 67.5 mg),Coarsucam,WHO-DDD-list,P01BF03,do_not_substitute,,
+NM-C00281,combination,artesunate 50 mg + amodiaquine 0.135 g,,,P01BF03,do_not_substitute,,
+NM-B02430,brand_product,Coarsucam (artesunate 50 mg + amodiaquine 0.135 g),Coarsucam,WHO-DDD-list,P01BF03,do_not_substitute,,
+NM-C00282,combination,artesunate 0.1 g + amodiaquine 0.27 g,,,P01BF03,do_not_substitute,,
+NM-B02431,brand_product,Coarsucam (artesunate 0.1 g + amodiaquine 0.27 g),Coarsucam,WHO-DDD-list,P01BF03,do_not_substitute,,
+NM-C00283,combination,artesunate 0.2 g + sulfalene 0.5 g + pyrimethamine 25 mg,,,P01BF04,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02432,brand_product,Asu-Denk fixed dose / Co-Arinate Adulte (artesunate 0.2 g + sulfalene 0.5 g + pyrimethamine 25 mg),Asu-Denk fixed dose / Co-Arinate Adulte,WHO-DDD-list,P01BF04,do_not_substitute,,
+NM-C00284,combination,artesunate 0.1 g + sulfalene 0.25 g + pyrimethamine 12.5 mg,,,P01BF04,do_not_substitute,,"calcium/algal calcium, iron, magnesium, charcoal, psyllium: separate by 2–4 h"
+NM-B02433,brand_product,Co-Arinate Enfant (artesunate 0.1 g + sulfalene 0.25 g + pyrimethamine 12.5 mg),Co-Arinate Enfant,WHO-DDD-list,P01BF04,do_not_substitute,,
+NM-C00285,combination,artenimol (dihydroartemisinin) 20 mg + piperaquine 160 mg,,,P01BF05,do_not_substitute,,
+NM-B02434,brand_product,Eurartesim (artenimol (dihydroartemisinin) 20 mg + piperaquine 160 mg),Eurartesim,WHO-DDD-list,P01BF05,do_not_substitute,,
+NM-C00286,combination,artenimol (dihydroartemisinin) 40 mg + piperaquine 320 mg,,,P01BF05,do_not_substitute,,
+NM-B02435,brand_product,Eurartesim (artenimol (dihydroartemisinin) 40 mg + piperaquine 320 mg),Eurartesim,WHO-DDD-list,P01BF05,do_not_substitute,,
+NM-C00287,combination,artemisinin 62.5 mg + piperaquine 0.375 g,,,P01BF07,do_not_substitute,,
+NM-B02436,brand_product,Artequick (artemisinin 62.5 mg + piperaquine 0.375 g),Artequick,WHO-DDD-list,P01BF07,do_not_substitute,,
+NM-C00288,combination,artemisinin 0.125 g + naphthoquine 50 mg,,,P01BF08,do_not_substitute,,
+NM-B02437,brand_product,Arco (artemisinin 0.125 g + naphthoquine 50 mg),Arco,WHO-DDD-list,P01BF08,do_not_substitute,,
+NM-C00289,combination,artesunate 60 mg + sulfadoxine 0.5 g + pyrimethamine 25 mg,,,P01BF09,do_not_substitute,,
+NM-B02438,brand_product,Alaxin plus (artesunate 60 mg + sulfadoxine 0.5 g + pyrimethamine 25 mg),Alaxin plus,WHO-DDD-list,P01BF09,do_not_substitute,,
+NM-C00290,combination,fluticasone propionate 50 mcg + azelastine 137 mcg,,,R01AD58,functional,"1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)): 200 mg 3 times daily; Butterbur (PA-free extract) (Petasites hybridus): Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily",
+NM-B02439,brand_product,Dymista (fluticasone propionate 50 mcg + azelastine 137 mcg),Dymista,WHO-DDD-list,R01AD58,functional,,
+NM-C00291,combination,mometasone 25 mcg + 600 mcg olopatadine 600 mcg,,,R01AD59,functional,"1,8-Cineole (eucalyptol) (Eucalyptus globulus (1,8-cineole)): 200 mg 3 times daily; Butterbur (PA-free extract) (Petasites hybridus): Ze 339 leaf extract: 1 tablet (8 mg petasines) 3 times daily",
+NM-B02440,brand_product,Ryaltris (mometasone 25 mcg + 600 mcg olopatadine 600 mcg),Ryaltris,WHO-DDD-list,R01AD59,functional,,
+NM-C00292,combination,salmeterol 50 mcg + fluticasone 0.1 mg,,,R03AK06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02441,brand_product,Seretide (salmeterol 50 mcg + fluticasone 0.1 mg),Seretide,WHO-DDD-list,R03AK06,do_not_substitute,,
+NM-C00293,combination,salmeterol 50 mcg + fluticasone 0.25 mg,,,R03AK06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02442,brand_product,Seretide (salmeterol 50 mcg + fluticasone 0.25 mg),Seretide,WHO-DDD-list,R03AK06,do_not_substitute,,
+NM-C00294,combination,salmeterol 50 mcg + fluticasone 0.5 mg,,,R03AK06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02443,brand_product,Seretide (salmeterol 50 mcg + fluticasone 0.5 mg),Seretide,WHO-DDD-list,R03AK06,do_not_substitute,,
+NM-C00295,combination,salmeterol 25 mcg + fluticasone 50 mcg,,,R03AK06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02444,brand_product,Seretide (salmeterol 25 mcg + fluticasone 50 mcg),Seretide,WHO-DDD-list,R03AK06,do_not_substitute,,
+NM-C00296,combination,salmeterol 25 mcg + fluticasone 0.125 mg,,,R03AK06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02445,brand_product,Seretide (salmeterol 25 mcg + fluticasone 0.125 mg),Seretide,WHO-DDD-list,R03AK06,do_not_substitute,,
+NM-C00297,combination,salmeterol 25 mcg + fluticasone 0.25 mg,,,R03AK06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02446,brand_product,Seretide (salmeterol 25 mcg + fluticasone 0.25 mg),Seretide,WHO-DDD-list,R03AK06,do_not_substitute,,
+NM-C00298,combination,formoterol 4.5 mcg + budesonide 80 mcg,,,R03AK07,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02447,brand_product,Symbicort mite (formoterol 4.5 mcg + budesonide 80 mcg),Symbicort mite,WHO-DDD-list,R03AK07,do_not_substitute,,
+NM-C00299,combination,formoterol 4.5 mcg + budesonide 0.16 mg,,,R03AK07,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02448,brand_product,Symbicort (formoterol 4.5 mcg + budesonide 0.16 mg),Symbicort,WHO-DDD-list,R03AK07,do_not_substitute,,
+NM-C00300,combination,formoterol 9 mcg + budesonide 0.32 mg,,,R03AK07,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02449,brand_product,Symbicort forte (formoterol 9 mcg + budesonide 0.32 mg),Symbicort forte,WHO-DDD-list,R03AK07,do_not_substitute,,
+NM-C00301,combination,formoterol 6 mcg + beclometasone 0.1 mg,,,R03AK08,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02450,brand_product,Foster (formoterol 6 mcg + beclometasone 0.1 mg),Foster,WHO-DDD-list,R03AK08,do_not_substitute,,
+NM-C00302,combination,formoterol 6 mcg + beclometasone 0.2 mg,,,R03AK08,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02451,brand_product,Foster / Fostair (formoterol 6 mcg + beclometasone 0.2 mg),Foster / Fostair,WHO-DDD-list,R03AK08,do_not_substitute,,
+NM-C00303,combination,fluticasone furoate 92 mcg + vilanterol 22 mcg,,,R03AK10,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02452,brand_product,Relvar Ellipta (fluticasone furoate 92 mcg + vilanterol 22 mcg),Relvar Ellipta,WHO-DDD-list,R03AK10,do_not_substitute,,
+NM-C00304,combination,fluticasone furoate 100 mcg + vilanterol 25 mcg,,,R03AK10,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02453,brand_product,Breo Ellipta (fluticasone furoate 100 mcg + vilanterol 25 mcg),Breo Ellipta,WHO-DDD-list,R03AK10,do_not_substitute,,
+NM-C00305,combination,fluticasone furoate 184 mcg + vilanterol 22 mcg,,,R03AK10,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02454,brand_product,Relvar Ellipta (fluticasone furoate 184 mcg + vilanterol 22 mcg),Relvar Ellipta,WHO-DDD-list,R03AK10,do_not_substitute,,
+NM-C00306,combination,fluticasone furoate 200 mcg + vilanterol 25 mcg,,,R03AK10,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02455,brand_product,Breo Ellipta (fluticasone furoate 200 mcg + vilanterol 25 mcg),Breo Ellipta,WHO-DDD-list,R03AK10,do_not_substitute,,
+NM-C00307,combination,formoterol 5 mcg + fluticasone 50 mcg,,,R03AK11,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02456,brand_product,Flutiform/ Iffeza (formoterol 5 mcg + fluticasone 50 mcg),Flutiform/ Iffeza,WHO-DDD-list,R03AK11,do_not_substitute,,
+NM-C00308,combination,formoterol 5 mcg + fluticasone 125 mcg,,,R03AK11,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02457,brand_product,Flutiform/ Iffeza (formoterol 5 mcg + fluticasone 125 mcg),Flutiform/ Iffeza,WHO-DDD-list,R03AK11,do_not_substitute,,
+NM-C00309,combination,formoterol 10 mcg + fluticasone 250 mcg,,,R03AK11,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02458,brand_product,Flutiform/ Iffeza (formoterol 10 mcg + fluticasone 250 mcg),Flutiform/ Iffeza,WHO-DDD-list,R03AK11,do_not_substitute,,
+NM-C00310,combination,salbutamol 100 mcg + beclometasone 250 mcg,,,R03AK13,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02459,brand_product,Clenil Compositum (salbutamol 100 mcg + beclometasone 250 mcg),Clenil Compositum,WHO-DDD-list,R03AK13,do_not_substitute,,
+NM-C00311,combination,salbutamol 100 mcg + beclometasone 50 mcg,,,R03AK13,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02460,brand_product,Clenil Compositum (salbutamol 100 mcg + beclometasone 50 mcg),Clenil Compositum,WHO-DDD-list,R03AK13,do_not_substitute,,
+NM-C00312,combination,salbutamol 1.6 mg + beclometasone 0.8 mg,,,R03AK13,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02461,brand_product,Clenil Compositum (salbutamol 1.6 mg + beclometasone 0.8 mg),Clenil Compositum,WHO-DDD-list,R03AK13,do_not_substitute,,
+NM-C00313,combination,indacaterol 125 mcg + mometasone 62.5 mcg,,,R03AK14,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02462,brand_product,Bemrist Breezhaler (indacaterol 125 mcg + mometasone 62.5 mcg),Bemrist Breezhaler,WHO-DDD-list,R03AK14,do_not_substitute,,
+NM-C00314,combination,indacaterol 125 mcg + mometasone 127.5 mcg,,,R03AK14,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02463,brand_product,Bemrist Breezhaler (indacaterol 125 mcg + mometasone 127.5 mcg),Bemrist Breezhaler,WHO-DDD-list,R03AK14,do_not_substitute,,
+NM-C00315,combination,indacaterol 125 mcg + mometasone 260 mcg,,,R03AK14,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02464,brand_product,Bemrist Breezhaler (indacaterol 125 mcg + mometasone 260 mcg),Bemrist Breezhaler,WHO-DDD-list,R03AK14,do_not_substitute,,
+NM-C00316,combination,fenoterol 50 mcg + ipratropium bromide 20 mcg,,,R03AL01,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02465,brand_product,Berodual (fenoterol 50 mcg + ipratropium bromide 20 mcg),Berodual,WHO-DDD-list,R03AL01,do_not_substitute,,
+NM-C00317,combination,fenoterol 1.25 mg + ipratropium bromide 0.5 mg,,,R03AL01,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02466,brand_product,"Duovent UDVs , Berodual (fenoterol 1.25 mg + ipratropium bromide 0.5 mg)","Duovent UDVs , Berodual",WHO-DDD-list,R03AL01,do_not_substitute,,
+NM-C00318,combination,fenoterol 0.5 mg + ipratropium bromide 0.25 mg,,,R03AL01,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02467,brand_product,Berodual (fenoterol 0.5 mg + ipratropium bromide 0.25 mg),Berodual,WHO-DDD-list,R03AL01,do_not_substitute,,
+NM-C00319,combination,salbutamol 0.12 mg + ipratropium bromide 20 mcg,,,R03AL02,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02468,brand_product,Combivent (salbutamol 0.12 mg + ipratropium bromide 20 mcg),Combivent,WHO-DDD-list,R03AL02,do_not_substitute,,
+NM-C00320,combination,salbutamol 2.5 mg + ipratropium bromide 0.5 mg + vial:2.5 ml,,,R03AL02,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02469,brand_product,Combivent Unit Dose (salbutamol 2.5 mg + ipratropium bromide 0.5 mg + vial:2.5 ml),Combivent Unit Dose,WHO-DDD-list,R03AL02,do_not_substitute,,
+NM-C00321,combination,vilanterol 22 mcg + umeclidinium 55 mcg,,,R03AL03,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02470,brand_product,Anoro/Laventair (vilanterol 22 mcg + umeclidinium 55 mcg),Anoro/Laventair,WHO-DDD-list,R03AL03,do_not_substitute,,
+NM-C00322,combination,vilanterol 25 mcg + umeclidinium 62.5 mcg,,,R03AL03,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02471,brand_product,Anoro Ellipta (vilanterol 25 mcg + umeclidinium 62.5 mcg),Anoro Ellipta,WHO-DDD-list,R03AL03,do_not_substitute,,
+NM-C00323,combination,indacaterol 85 mcg + glycopyrronium bromide 43 mcg,,,R03AL04,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02472,brand_product,Ultibro Breezhaler (indacaterol 85 mcg + glycopyrronium bromide 43 mcg),Ultibro Breezhaler,WHO-DDD-list,R03AL04,do_not_substitute,,
+NM-C00324,combination,formoterol 12 mcg + aclidinium bromide 340 mcg,,,R03AL05,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02473,brand_product,Duaklir Genuair (formoterol 12 mcg + aclidinium bromide 340 mcg),Duaklir Genuair,WHO-DDD-list,R03AL05,do_not_substitute,,
+NM-C00325,combination,olodaterol 2.5 mcg + tiotropium bromide 2.5 mcg,,,R03AL06,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02474,brand_product,Spiolto / Stiolto Respimat (olodaterol 2.5 mcg + tiotropium bromide 2.5 mcg),Spiolto / Stiolto Respimat,WHO-DDD-list,R03AL06,do_not_substitute,,
+NM-C00326,combination,formoterol 5 mcg + glycopyrronium bromide 9 mcg,,,R03AL07,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02475,brand_product,Bevespi Aerosphere (formoterol 5 mcg + glycopyrronium bromide 9 mcg),Bevespi Aerosphere,WHO-DDD-list,R03AL07,do_not_substitute,,
+NM-C00327,combination,vilanterol 22 mcg + umeclidinium bromide 55 mcg + fluticasone furoate 92 mcg,,,R03AL08,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02476,brand_product,Trelegy Ellipta (vilanterol 22 mcg + umeclidinium bromide 55 mcg + fluticasone furoate 92 mcg),Trelegy Ellipta,WHO-DDD-list,R03AL08,do_not_substitute,,
+NM-C00328,combination,formoterol 5 mcg + glycopyrronium 9 mcg + beclometasone 87 mcg,,,R03AL09,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02477,brand_product,Trimbow (formoterol 5 mcg + glycopyrronium 9 mcg + beclometasone 87 mcg),Trimbow,WHO-DDD-list,R03AL09,do_not_substitute,,
+NM-C00329,combination,formoterol 5 mcg + glycopyrronium 9 mcg + beclometasone 172 mcg,,,R03AL09,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02478,brand_product,Trimbow (formoterol 5 mcg + glycopyrronium 9 mcg + beclometasone 172 mcg),Trimbow,WHO-DDD-list,R03AL09,do_not_substitute,,
+NM-C00330,combination,formoterol 5 mcg + glycopyrronium bromide 9 mcg + budesonide 160 mg,,,R03AL11,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02479,brand_product,Breztri /Trixeo (formoterol 5 mcg + glycopyrronium bromide 9 mcg + budesonide 160 mg),Breztri /Trixeo,WHO-DDD-list,R03AL11,do_not_substitute,,
+NM-C00331,combination,indacaterol 114 mcg + glycopyrronium bromide 46 mcg + mometasone 136 mcg,,,R03AL12,do_not_substitute,,echinacea/chamomile in Asteraceae-allergic asthmatics
+NM-B02480,brand_product,Enerzair Breezhaler (indacaterol 114 mcg + glycopyrronium bromide 46 mcg + mometasone 136 mcg),Enerzair Breezhaler,WHO-DDD-list,R03AL12,do_not_substitute,,
+NM-C00332,combination,doxylamine 10 mg + pyridoxine (vit B6) 10 mg,,,R06AA59,no_equivalent,,
+NM-B02481,brand_product,Xonvea (doxylamine 10 mg + pyridoxine (vit B6) 10 mg),Xonvea,WHO-DDD-list,R06AA59,no_equivalent,,
+NM-C00333,combination,doxylamine 20 mg + pyridoxine (vit B6) 20 mg,,,R06AA59,no_equivalent,,
+NM-B02482,brand_product,Embagyn (doxylamine 20 mg + pyridoxine (vit B6) 20 mg),Embagyn,WHO-DDD-list,R06AA59,no_equivalent,,
+NM-C00334,combination,ivacaftor 125 mg + lumacaftor 200 mg,,,R07AX30,do_not_substitute,,
+NM-B02483,brand_product,Orkambi (ivacaftor 125 mg + lumacaftor 200 mg),Orkambi,WHO-DDD-list,R07AX30,do_not_substitute,,
+NM-C00335,combination,ivacaftor 125 mg + lumacaftor 100 mg,,,R07AX30,do_not_substitute,,
+NM-B02484,brand_product,Orkambi (ivacaftor 125 mg + lumacaftor 100 mg),Orkambi,WHO-DDD-list,R07AX30,do_not_substitute,,
+NM-C00336,combination,ivacaftor 125 mg + lumacaftor 100 mg,,,R07AX30,do_not_substitute,,
+NM-B02485,brand_product,Orkambi (ivacaftor 125 mg + lumacaftor 100 mg),Orkambi,WHO-DDD-list,R07AX30,do_not_substitute,,
+NM-C00337,combination,ivacaftor 188 mg + lumacaftor 150 mg,,,R07AX30,do_not_substitute,,
+NM-B02486,brand_product,Orkambi (ivacaftor 188 mg + lumacaftor 150 mg),Orkambi,WHO-DDD-list,R07AX30,do_not_substitute,,
+NM-C00338,combination,ivacaftor 94 mg + lumacaftor 75 mg,,,R07AX30,do_not_substitute,,
+NM-B02487,brand_product,Orkambi (ivacaftor 94 mg + lumacaftor 75 mg),Orkambi,WHO-DDD-list,R07AX30,do_not_substitute,,
+NM-C00339,combination,ivacaftor 75 mg + tezacaftor 50 mg,,,R07AX31,do_not_substitute,,
+NM-B02488,brand_product,Symkevi (ivacaftor 75 mg + tezacaftor 50 mg),Symkevi,WHO-DDD-list,R07AX31,do_not_substitute,,
+NM-C00340,combination,ivacaftor 150 mg + tezacaftor 100 mg,,,R07AX31,do_not_substitute,,
+NM-B02489,brand_product,Symkevi (ivacaftor 150 mg + tezacaftor 100 mg),Symkevi,WHO-DDD-list,R07AX31,do_not_substitute,,
+NM-C00341,combination,ivacaftor 75 mg + tezacaftor 50 mg + elexacaftor 100 mg,,,R07AX32,do_not_substitute,,
+NM-B02490,brand_product,Kaftrio (ivacaftor 75 mg + tezacaftor 50 mg + elexacaftor 100 mg),Kaftrio,WHO-DDD-list,R07AX32,do_not_substitute,,
+NM-C00342,combination,ivacaftor 37.5 mg + tezacaftor 25 mg + elexacaftor 50 mg,,,R07AX32,do_not_substitute,,
+NM-B02491,brand_product,Kaftrio (ivacaftor 37.5 mg + tezacaftor 25 mg + elexacaftor 50 mg),Kaftrio,WHO-DDD-list,R07AX32,do_not_substitute,,
+NM-C00343,combination,ivacaftor 60 mg + tezacaftor 40 mg + elexacaftor 80 mg,,,R07AX32,do_not_substitute,,
+NM-B02492,brand_product,Kaftrio (ivacaftor 60 mg + tezacaftor 40 mg + elexacaftor 80 mg),Kaftrio,WHO-DDD-list,R07AX32,do_not_substitute,,
+NM-C00344,combination,ivacaftor 75 mg + tezacaftor 50 mg + elexacaftor 100 mg,,,R07AX32,do_not_substitute,,
+NM-B02493,brand_product,Kaftrio (ivacaftor 75 mg + tezacaftor 50 mg + elexacaftor 100 mg),Kaftrio,WHO-DDD-list,R07AX32,do_not_substitute,,
+NM-C00345,combination,calcium acetate 435 mg + magnesium carbonate 235 mg,,,V03AE04,do_not_substitute,,peppermint oil (relaxes oesophageal sphincter - worsens reflux)
+NM-B02494,brand_product,Osvaren (calcium acetate 435 mg + magnesium carbonate 235 mg),Osvaren,WHO-DDD-list,V03AE04,do_not_substitute,,

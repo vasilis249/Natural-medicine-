@@ -285,6 +285,8 @@ def main():
 
     def resolve(name, hint):
         n = name.lower()
+        if n == "acetylsalicylic acid" and hint and hint[0] in "BC":
+            return "B01AC06"  # antiplatelet use in cardiovascular combinations
         cands = by_name.get(n, [])
         if cands:
             pref = [c for c in cands if hint and c.startswith(hint[:4])] or \
@@ -411,6 +413,8 @@ def main():
                 ings.append((m.group(1).strip(" ,(") or part, float(m.group(2)), m.group(3)))
             elif part.strip():
                 ings.append((part.strip(), None, ""))
+        if not any(v is not None for _, v, _ in ings):
+            continue  # explanatory note rows in the WHO list, not products
         brand = r["brand_name"].strip()
         combo_record(r["atc_code"], ings, r["dosage_form"].split(",")[0].strip(),
                      [("WHO-DDD-list", brand)] if brand and brand != "NA" else [], "WHO DDD combinations list")
